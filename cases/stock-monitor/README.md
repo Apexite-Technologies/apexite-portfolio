@@ -2,6 +2,9 @@
 
 **Статус / Status:** Рабочий прототип / Working prototype
 
+![Stock Monitor on mobile (DEMO data)](screenshots/mobile.png)
+
+
 ## RU
 **Что это и зачем.** Контроль остатков по филиалам: импорт CSV, фильтры, отчёт об ошибках, экспорт.
 

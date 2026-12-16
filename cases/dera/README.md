@@ -2,6 +2,9 @@
 
 **Статус / Status:** Работает / Working
 
+![Dera: mobile view](screenshots/hero.png)
+
+
 **Ссылка / Link:** https://dera.apexite.site/
 
 ## RU

@@ -9,7 +9,7 @@
 
 **Стек.** Python
 
-**Где код и как запустить.** Код будет добавлен.
+**Где код и как запустить.** Исходники — по запросу.
 
 ## EN
 **What it is and why.** A generator for a vertical promo reel about a restaurant AI administrator: chat and booking screens, sound effects, voice-over, cover.
@@ -18,4 +18,4 @@
 
 **Stack.** Python
 
-**Code and how to run.** Code will be added.
+**Code and how to run.** Source is available on request.

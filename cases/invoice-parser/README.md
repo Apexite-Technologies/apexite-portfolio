@@ -2,6 +2,11 @@
 
 **Статус / Status:** Работает / Working
 
+![Sample invoice used for testing (fictional data)](screenshots/sample-invoice.png)
+
+![Demo reel cover: “Поставка приехала” / delivery arrived](screenshots/reel-cover.jpg)
+
+
 ## RU
 **Что это и зачем.** Загружаете PDF-счёт, инструмент читает его через Gemini (поставщик, номер, дата, валюта, сумма) и записывает данные в таблицу Google Sheets «Apexide — Invoice Review». Ищет дубли и делает базовую проверку. Принимает также фото счетов.
 

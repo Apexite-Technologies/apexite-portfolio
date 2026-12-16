@@ -2,6 +2,9 @@
 
 **Статус / Status:** Демо / Demo
 
+![Restaurant CRM demo (fictional data)](screenshots/crm.png)
+
+
 ## RU
 **Что это и зачем.** Демо CRM ресторана для видео-презентации: заявки, меню, рассылки, панель владельца.
 

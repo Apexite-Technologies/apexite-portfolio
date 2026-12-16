@@ -2,6 +2,11 @@
 
 **Статус / Status:** Демо / пилот / Demo / pilot
 
+**Живое демо / Live demo:** [Enterprise OS](https://mangal.apexite.site/)
+
+![HoReCa Intelligence: AI Stock Monitor dashboard (DEMO data)](screenshots/dashboard.png)
+
+
 ## RU
 **Что это и зачем.** Аналитика для ресторанов: архитектура и демо.
 

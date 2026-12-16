@@ -2,6 +2,9 @@
 
 **Статус / Status:** Личный прототип / Personal prototype
 
+![FinPilot AI: expenses, limits and balance (example data)](screenshots/app.png)
+
+
 ## RU
 **Что это и зачем.** Мобильное веб-приложение (один HTML-файл) для учёта расходов: пишешь трату обычным текстом, приложение разбирает её по категориям и следит за лимитами и долгами.
 
