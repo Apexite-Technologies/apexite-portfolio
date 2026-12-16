@@ -24,6 +24,7 @@ This is the APEXITE agency portfolio: live websites, AI agents, prototypes and d
 | [APEXITE website / сайт apexite.site](cases/apexite-site/) | Работает / Live | HTML, CSS, vanilla JS, Node.js (build), Cloudflare Workers, Google Sheets, Gemini API |
 | [AI consultant widget / AI-консультант на сайте](cases/ai-consultant/) | Работает / Live | Vanilla JS, Cloudflare Workers, Gemini API |
 | [Зёрнышки — online Arabic school for kids](cases/zernyshki/) | Работает у клиента / In production | HTML, CSS, JavaScript, Google Sheets |
+| [Dera — магазин автомобильных чехлов / car seat cover store](cases/dera/) | Работает / Working | HTML, CSS, JavaScript, Cloudflare Workers |
 | [Narin Stone — landing page](cases/narin-stone/) | Работает (собственный проект) / Live (own project) | HTML, CSS, Cloudflare Workers, Python |
 | [E-commerce lead funnel — форма → CRM → email](cases/ecommerce-lead-funnel/) | Сделано для клиента (анонимно) / Client work (anonymized) | Make, Klaviyo, HTML-форма / HTML form |
 
@@ -46,7 +47,6 @@ This is the APEXITE agency portfolio: live websites, AI agents, prototypes and d
 | [MJGen AI — лендинги и офферы для барбершопов / landing and outreach generator](cases/mjgen-ai/) | Работает / Working tool | HTML, Tailwind, JavaScript, Gemini |
 | [TeePublic POD — генератор дизайнов / design generator](cases/teepublic-pod/) | Внутренний инструмент / Internal tool | n8n, OpenAI (GPT-4o, Image) |
 | [FinPilot AI — личный учёт финансов / personal finance tracker](cases/finpilot-ai/) | Личный прототип / Personal prototype | HTML, JavaScript, Gemini API, Google Apps Script |
-| [Car seat covers store — site prototype](cases/car-seat-covers-store/) | Прототип / Prototype | HTML, CSS, JavaScript |
 
 ### 🎨 Демо / Demos
 
