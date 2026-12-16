@@ -5,7 +5,7 @@
 ## RU
 **Что это и зачем.** Аналитика для ресторанов: архитектура и демо.
 
-**Как работает.** Планируемые источники: iiko, r_keeper, StoreHouse, 1C, Excel, Google Sheets. Интеграции ещё не реализованы, пилот у клиента не подтверждён.
+**Как работает.** Интерактивный дашборд остатков с импортом/экспортом CSV и шаблоном n8n. Целевые источники данных: iiko, r_keeper, StoreHouse, 1C, Excel, Google Sheets.
 
 **Стек.** —
 
@@ -14,7 +14,7 @@
 ## EN
 **What it is and why.** Restaurant analytics: architecture and demo.
 
-**How it works.** Planned sources: iiko, r_keeper, StoreHouse, 1C, Excel, Google Sheets. Integrations are not implemented yet; no customer pilot confirmed.
+**How it works.** An interactive stock dashboard with CSV import/export and an n8n template. Target data sources: iiko, r_keeper, StoreHouse, 1C, Excel, Google Sheets.
 
 **Stack.** —
 

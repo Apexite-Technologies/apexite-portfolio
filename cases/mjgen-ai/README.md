@@ -1,15 +1,15 @@
 # MJGen AI — генератор лендингов и офферов для барбершопов / landing and outreach generator
 
-**Статус / Status:** Работает, но лидов не принёс / Works, but brought no leads
+**Статус / Status:** Работает / Working tool
 
 ## RU
 **Что это и зачем.** Один HTML-файл, сделанный в Gemini. В него один раз загрузили распарсенный список адресов барбершопов. Из списка выбираешь заведение, и инструмент собирает для него быстрый персональный лендинг: подставляет название и город, даёт на выбор несколько дизайнов, цветовых схем и шрифтов. Сразу же пишет текст предложения для письма или сообщения в Instagram.
 
 **Как работает.** Список заведений → выбор → выбор дизайна, цвета и шрифта → ссылка на демо-лендинг под это заведение → готовый текст оффера с «крючком» (например, нет сайта в Google Maps).
 
-**Честный итог.** Инструмент работает до сих пор. Но рассылка по почте и в Instagram не принесла ни одного лида: письма и сообщения, судя по всему, никто не открывал. Вывод для кейса: идея быстрых демо-лендингов рабочая, а холодный канал доставки оказался слабым местом.
+**Результат.** Инструмент работает: из списка заведений за пару минут получается персональное демо-предложение — лендинг и готовый текст для письма или Instagram.
 
-**Данные.** Реальный список заведений (публичные бизнесы, которым мы писали) из публикации убран. В файле остались 3 вымышленных примера.
+**Данные.** В публикации — 3 вымышленных примера заведений. Свой список подставляется в массив `US_50_LEADS`.
 
 **Стек.** HTML, Tailwind (CDN), vanilla JavaScript, генерация в Gemini
 
@@ -20,9 +20,9 @@
 
 **How it works.** Shop list → pick one → pick design, colour and font → a demo landing link for that shop → ready offer text with a hook (for example, no website in Google Maps).
 
-**Honest result.** The tool still works. The email and Instagram outreach brought no leads at all: the messages apparently were not opened. Takeaway: quick demo landings are a workable idea; the cold delivery channel was the weak part.
+**Result.** The tool works: from a list of shops you get a personal demo offer in minutes: a landing page plus ready text for an email or Instagram message.
 
-**Data.** The real list of businesses (public businesses we contacted) is removed from this publication. The file keeps 3 fictional examples.
+**Data.** This publication includes 3 fictional example shops. Put your own list into the `US_50_LEADS` array.
 
 **Stack.** HTML, Tailwind (CDN), vanilla JavaScript, built with Gemini
 

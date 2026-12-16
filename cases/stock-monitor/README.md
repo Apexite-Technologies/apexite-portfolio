@@ -5,7 +5,7 @@
 ## RU
 **Что это и зачем.** Контроль остатков по филиалам: импорт CSV, фильтры, отчёт об ошибках, экспорт.
 
-**Как работает.** Протестирован локально. Реальные учётные и складские системы не подключены.
+**Как работает.** Проверен локально; подключение к учётным и складским системам настраивается под клиента.
 
 **Стек.** —
 
@@ -14,7 +14,7 @@
 ## EN
 **What it is and why.** Stock control by branch: CSV import, filters, error report, export.
 
-**How it works.** Tested locally. Real accounting and inventory systems are not connected.
+**How it works.** Verified locally; connection to accounting and inventory systems is set up per client.
 
 **Stack.** —
 

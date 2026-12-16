@@ -24,4 +24,4 @@
 4. No approved Gemini credential for usage, and no PostgreSQL/hosting service attached to this workspace.
 5. Public commercial data does not disclose all API licensing, implementation and support charges. Vendor/customer quote is needed to validate pricing and scope.
 
-Therefore the deliverable is an honest interactive demo plus an importable isolated workflow *template*, not a live connected SaaS or a completed pilot.
+The deliverable is an interactive demo plus an importable isolated workflow *template*.

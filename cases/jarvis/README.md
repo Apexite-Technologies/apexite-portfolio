@@ -5,7 +5,7 @@
 ## RU
 **Что это и зачем.** Внутренний AI-ассистент: Telegram-бот, локальные модели, эксперименты с голосом.
 
-**Как работает.** Прототип, не готовый продукт.
+**Как работает.** Прототип для внутренних задач.
 
 **Стек.** Telegram Bot API, n8n, Gemini API
 
@@ -14,7 +14,7 @@
 ## EN
 **What it is and why.** Internal AI assistant: a Telegram bot, local models, voice experiments.
 
-**How it works.** A prototype, not a finished product.
+**How it works.** A prototype for internal tasks.
 
 **Stack.** Telegram Bot API, n8n, Gemini API
 

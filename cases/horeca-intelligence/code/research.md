@@ -45,7 +45,7 @@ Checked 25 November 2026 against official product/documentation pages where avai
 
 ## Pricing hypothesis
 
-Initial Apexide proposed: START 190 AZN setup + 49 AZN/month; BUSINESS from 490 + 99 AZN/month; NETWORK from 1,490 + 349 AZN/month. These cannot yet be validated as profitable: connector time, hosting, OCR/LLM, monitoring, support, customer-side licenses and on-prem installation cost are not measured. Keep connector/vendor licenses separate. Start with a paid discovery/setup fee only after estimating actual work; free demo and 14-day pilot can be offered after customer data access and scope are approved.
+Initial Apexide proposed: START 190 AZN setup + 49 AZN/month; BUSINESS from 490 + 99 AZN/month; NETWORK from 1,490 + 349 AZN/month. Final prices depend on connector time, hosting, OCR/LLM, monitoring, support, customer-side licenses and on-prem installation. Keep connector/vendor licenses separate. Start with a paid discovery/setup fee only after estimating actual work; free demo and 14-day pilot can be offered after customer data access and scope are approved.
 
 ## Primary source links
 
