@@ -1,0 +1,6624 @@
+{
+ "categories": [
+  {
+   "slug": "website-development",
+   "order": 1,
+   "title": {
+    "ru": "Разработка сайтов",
+    "en": "Website development",
+    "az": "Sayt hazırlanması"
+   },
+   "summary": {
+    "ru": "Сайты, лендинги и каталоги, которые объясняют ваш бизнес и приводят заявки.",
+    "en": "Websites, landing pages and catalogues that explain your business and bring in requests.",
+    "az": "Biznesinizi izah edən və müraciət gətirən saytlar, lendinqlər və kataloqlar."
+   }
+  },
+  {
+   "slug": "ai-agents",
+   "order": 2,
+   "title": {
+    "ru": "AI-агенты",
+    "en": "AI agents",
+    "az": "AI agentlər"
+   },
+   "summary": {
+    "ru": "AI-агенты отвечают клиентам, собирают данные и передают сложные вопросы людям.",
+    "en": "AI agents answer customers, collect details and hand complex questions to people.",
+    "az": "AI agentlər müştərilərə cavab verir, məlumat toplayır və mürəkkəb sualları insanlara ötürür."
+   }
+  },
+  {
+   "slug": "business-automation",
+   "order": 3,
+   "title": {
+    "ru": "Автоматизация бизнеса",
+    "en": "Business automation",
+    "az": "Biznesin avtomatlaşdırılması"
+   },
+   "summary": {
+    "ru": "Убираем ручные повторяющиеся операции с помощью n8n, Make и AI.",
+    "en": "We remove repetitive manual work with n8n, Make and AI.",
+    "az": "n8n, Make və AI ilə təkrarlanan əl işini aradan qaldırırıq."
+   }
+  },
+  {
+   "slug": "api-crm-integrations",
+   "order": 4,
+   "title": {
+    "ru": "Интеграции API и CRM",
+    "en": "API & CRM integrations",
+    "az": "API və CRM inteqrasiyaları"
+   },
+   "summary": {
+    "ru": "Связываем CRM, таблицы, мессенджеры и другие системы через официальные API.",
+    "en": "We connect CRMs, spreadsheets, messengers and other systems via official APIs.",
+    "az": "CRM, cədvəllər, messencerlər və digər sistemləri rəsmi API-lər vasitəsilə birləşdiririk."
+   }
+  },
+  {
+   "slug": "business-intelligence",
+   "order": 5,
+   "title": {
+    "ru": "Бизнес-аналитика",
+    "en": "Business intelligence",
+    "az": "Biznes analitika"
+   },
+   "summary": {
+    "ru": "Дашборды и отчёты, которые показывают, что происходит в бизнесе.",
+    "en": "Dashboards and reports that show what's happening in your business.",
+    "az": "Biznesdə nə baş verdiyini göstərən dashboard-lar və hesabatlar."
+   }
+  },
+  {
+   "slug": "document-automation",
+   "order": 6,
+   "title": {
+    "ru": "Автоматизация документов",
+    "en": "Document automation",
+    "az": "Sənədlərin avtomatlaşdırılması"
+   },
+   "summary": {
+    "ru": "Распознавание счетов и накладных с записью данных в таблицу.",
+    "en": "Reading invoices and delivery notes and recording the data in a spreadsheet.",
+    "az": "Hesab-faktura və qaimələrin tanınması və məlumatların cədvələ yazılması."
+   }
+  },
+  {
+   "slug": "ai-media-marketing",
+   "order": 7,
+   "title": {
+    "ru": "AI-медиа и маркетинг",
+    "en": "AI media & marketing",
+    "az": "AI media və marketinq"
+   },
+   "summary": {
+    "ru": "Контент и реклама с помощью AI: без музыки, без лиц, с учётом халяль-требований.",
+    "en": "AI-assisted content and ads: no music, no faces, halal requirements respected.",
+    "az": "AI ilə kontent və reklam: musiqisiz, üzsüz, halal tələblərinə uyğun."
+   }
+  },
+  {
+   "slug": "maintenance-consulting",
+   "order": 8,
+   "title": {
+    "ru": "Поддержка и консалтинг",
+    "en": "Maintenance & consulting",
+    "az": "Dəstək və konsaltinq"
+   },
+   "summary": {
+    "ru": "Поддержка, аудит и консультации по AI, автоматизациям и интеграциям.",
+    "en": "Support, audits and consulting for AI, automations and integrations.",
+    "az": "AI, avtomatlaşdırma və inteqrasiyalar üzrə dəstək, audit və konsaltinq."
+   }
+  }
+ ],
+ "services": [
+  {
+   "slug": "business-websites",
+   "category": "website-development",
+   "order": 1,
+   "published": true,
+   "title": {
+    "ru": "Сайты для бизнеса",
+    "en": "Business websites",
+    "az": "Biznes saytları"
+   },
+   "short": {
+    "ru": "Сайт, который объясняет ваш бизнес и приводит заявки.",
+    "en": "A website that explains your business and brings in requests.",
+    "az": "Biznesinizi izah edən və müraciət gətirən sayt."
+   },
+   "pain": {
+    "ru": "Клиенты не находят информацию о вас или уходят к конкурентам, потому что сайта нет или он устарел.",
+    "en": "Customers can't find information about you, or leave for competitors, because you have no website or an outdated one.",
+    "az": "Saytınız olmadığı və ya köhnəldiyi üçün müştərilər sizin haqqınızda məlumat tapmır və rəqiblərə gedir."
+   },
+   "solution": {
+    "ru": "Делаем понятный сайт с услугами, ценами или запросом цены, контактами и формой заявки.",
+    "en": "We build a clear site with your services, prices or a quote request, contacts and a lead form.",
+    "az": "Xidmətlər, qiymətlər və ya qiymət sorğusu, əlaqə və müraciət forması olan aydın sayt hazırlayırıq."
+   },
+   "features": {
+    "ru": [
+     "Структура под ваши услуги",
+     "Адаптивная вёрстка для телефона",
+     "Форма заявки и кнопка WhatsApp",
+     "Базовое SEO и мета-данные"
+    ],
+    "en": [
+     "Structure built around your services",
+     "Mobile-first responsive layout",
+     "Lead form and WhatsApp button",
+     "Basic SEO and metadata"
+    ],
+    "az": [
+     "Xidmətlərinizə uyğun struktur",
+     "Telefon üçün adaptiv dizayn",
+     "Müraciət forması və WhatsApp düyməsi",
+     "Əsas SEO və meta-məlumatlar"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Готовый сайт на вашем домене",
+     "Тексты и структура страниц",
+     "Инструкция по обновлению"
+    ],
+    "en": [
+     "Live website on your domain",
+     "Page structure and copy",
+     "Update guide"
+    ],
+    "az": [
+     "Domeninizdə hazır sayt",
+     "Səhifələrin strukturu və mətnləri",
+     "Yeniləmə təlimatı"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "Cloudflare",
+    "Google Analytics"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "zernyshki",
+    "lucio-the-barber"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "landing-pages",
+   "category": "website-development",
+   "order": 2,
+   "published": true,
+   "title": {
+    "ru": "Лендинги",
+    "en": "Landing pages",
+    "az": "Lendinq səhifələr"
+   },
+   "short": {
+    "ru": "Одна страница под одно предложение или рекламную кампанию.",
+    "en": "One page for one offer or ad campaign.",
+    "az": "Bir təklif və ya reklam kampaniyası üçün bir səhifə."
+   },
+   "pain": {
+    "ru": "Реклама ведёт на общий сайт, и посетитель теряется, не оставив заявку.",
+    "en": "Ads send people to a general site, where they get lost and leave without a request.",
+    "az": "Reklam ümumi sayta aparır, ziyarətçi azır və müraciət etmədən çıxır."
+   },
+   "solution": {
+    "ru": "Делаем лендинг с одним предложением, понятной выгодой и одним действием: оставить заявку.",
+    "en": "We build a landing page with one offer, a clear benefit and one action: send a request.",
+    "az": "Bir təklif, aydın fayda və bir hərəkətlə — müraciət göndərmək — lendinq hazırlayırıq."
+   },
+   "features": {
+    "ru": [
+     "Один оффер и один призыв к действию",
+     "Быстрая загрузка",
+     "Учёт UTM-меток в заявке",
+     "Адаптивная вёрстка"
+    ],
+    "en": [
+     "One offer, one call to action",
+     "Fast loading",
+     "UTM tags captured with each request",
+     "Responsive layout"
+    ],
+    "az": [
+     "Bir təklif və bir çağırış",
+     "Sürətli yüklənmə",
+     "Müraciətdə UTM etiketləri",
+     "Adaptiv dizayn"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Лендинг на вашем домене или поддомене",
+     "Форма заявки",
+     "Настроенные мета-данные"
+    ],
+    "en": [
+     "Landing page on your domain or subdomain",
+     "Lead form",
+     "Configured metadata"
+    ],
+    "az": [
+     "Domen və ya subdomendə lendinq",
+     "Müraciət forması",
+     "Meta-məlumatlar"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "Cloudflare",
+    "UTM"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "narin-stone"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "corporate-websites",
+   "category": "website-development",
+   "order": 3,
+   "published": true,
+   "title": {
+    "ru": "Корпоративные сайты",
+    "en": "Corporate websites",
+    "az": "Korporativ saytlar"
+   },
+   "short": {
+    "ru": "Многостраничный сайт компании с разделами услуг, о компании и контактами.",
+    "en": "A multi-page company website with services, about and contact sections.",
+    "az": "Xidmətlər, şirkət haqqında və əlaqə bölmələri olan çoxsəhifəli şirkət saytı."
+   },
+   "pain": {
+    "ru": "Партнёры и клиенты проверяют компанию в интернете и не находят ничего солидного.",
+    "en": "Partners and customers look you up online and find nothing that inspires confidence.",
+    "az": "Tərəfdaşlar və müştərilər şirkəti internetdə yoxlayır və etibarlı heç nə tapmır."
+   },
+   "solution": {
+    "ru": "Создаём сайт со структурой разделов, страницами услуг и понятной навигацией.",
+    "en": "We build a site with a clear section structure, service pages and simple navigation.",
+    "az": "Bölmə strukturu, xidmət səhifələri və sadə naviqasiya ilə sayt yaradırıq."
+   },
+   "features": {
+    "ru": [
+     "Раздел услуг и отдельные страницы",
+     "Страница о компании и контакты",
+     "Структурированные данные для поиска",
+     "Мультиязычность по запросу"
+    ],
+    "en": [
+     "Services section with individual pages",
+     "About and contact pages",
+     "Structured data for search",
+     "Multiple languages on request"
+    ],
+    "az": [
+     "Xidmətlər bölməsi və ayrıca səhifələr",
+     "Şirkət haqqında və əlaqə",
+     "Axtarış üçün strukturlaşdırılmış məlumat",
+     "Tələbə görə çoxdillilik"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Многостраничный сайт",
+     "Карта сайта и robots.txt",
+     "Передача доступа владельцу"
+    ],
+    "en": [
+     "Multi-page website",
+     "Sitemap and robots.txt",
+     "Access handed over to you"
+    ],
+    "az": [
+     "Çoxsəhifəli sayt",
+     "Sayt xəritəsi və robots.txt",
+     "Girişin sahibinə verilməsi"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "Cloudflare",
+    "JSON-LD"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "barbershop-websites",
+   "category": "website-development",
+   "order": 4,
+   "published": true,
+   "title": {
+    "ru": "Сайты для барбершопов",
+    "en": "Barbershop websites",
+    "az": "Bərbərxana saytları"
+   },
+   "short": {
+    "ru": "Сайт для барбершопа: услуги, мастера, цены и запись.",
+    "en": "A barbershop website: services, barbers, prices and booking.",
+    "az": "Bərbərxana saytı: xidmətlər, ustalar, qiymətlər və qeydiyyat."
+   },
+   "pain": {
+    "ru": "Клиенты спрашивают цены и свободное время в директ, и администратор тратит на это часы.",
+    "en": "Customers ask for prices and free slots in DMs, and staff spend hours answering.",
+    "az": "Müştərilər qiymət və boş vaxtı direktdə soruşur, administrator buna saatlar sərf edir."
+   },
+   "solution": {
+    "ru": "Делаем сайт с услугами, мастерами, работами и быстрым путём к записи через WhatsApp или форму.",
+    "en": "We build a site with services, barbers, portfolio and a quick path to booking via WhatsApp or a form.",
+    "az": "Xidmətlər, ustalar, işlər və WhatsApp və ya forma ilə tez qeydiyyat olan sayt hazırlayırıq."
+   },
+   "features": {
+    "ru": [
+     "Прайс и описание услуг",
+     "Мастера и примеры работ",
+     "Кнопка записи",
+     "Карта и часы работы"
+    ],
+    "en": [
+     "Price list and service descriptions",
+     "Barbers and portfolio",
+     "Booking button",
+     "Map and opening hours"
+    ],
+    "az": [
+     "Qiymət siyahısı və xidmətlər",
+     "Ustalar və iş nümunələri",
+     "Qeydiyyat düyməsi",
+     "Xəritə və iş saatları"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Сайт барбершопа",
+     "Блок записи",
+     "Инструкция по обновлению прайса"
+    ],
+    "en": [
+     "Barbershop website",
+     "Booking block",
+     "Guide for updating prices"
+    ],
+    "az": [
+     "Bərbərxana saytı",
+     "Qeydiyyat bloku",
+     "Qiymətləri yeniləmə təlimatı"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "WhatsApp",
+    "Google Maps"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "lucio-the-barber",
+    "barber-flow"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "beauty-salon-websites",
+   "category": "website-development",
+   "order": 5,
+   "published": true,
+   "title": {
+    "ru": "Сайты для салонов красоты",
+    "en": "Beauty salon websites",
+    "az": "Gözəllik salonu saytları"
+   },
+   "short": {
+    "ru": "Сайт салона красоты с услугами, ценами и записью.",
+    "en": "A beauty salon website with services, prices and booking.",
+    "az": "Xidmətlər, qiymətlər və qeydiyyat ilə gözəllik salonu saytı."
+   },
+   "pain": {
+    "ru": "Запись идёт через переписку, клиенты ждут ответа и уходят в другой салон.",
+    "en": "Bookings happen in chat, customers wait for a reply and go to another salon.",
+    "az": "Qeydiyyat yazışma ilə gedir, müştəri cavab gözləyir və başqa salona gedir."
+   },
+   "solution": {
+    "ru": "Делаем сайт с каталогом услуг, мастерами и понятной записью.",
+    "en": "We build a site with a service catalogue, specialists and a simple booking flow.",
+    "az": "Xidmət kataloqu, ustalar və sadə qeydiyyat olan sayt hazırlayırıq."
+   },
+   "features": {
+    "ru": [
+     "Каталог услуг по категориям",
+     "Мастера и их услуги",
+     "Онлайн-запись или запись через WhatsApp",
+     "Контент без лиц по запросу"
+    ],
+    "en": [
+     "Service catalogue by category",
+     "Specialists and their services",
+     "Online or WhatsApp booking",
+     "Faceless visuals on request"
+    ],
+    "az": [
+     "Kateqoriyalar üzrə xidmət kataloqu",
+     "Ustalar və xidmətləri",
+     "Onlayn və ya WhatsApp ilə qeydiyyat",
+     "Tələbə görə üzsüz vizuallar"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Сайт салона",
+     "Сценарий записи",
+     "Инструкция по обновлению услуг"
+    ],
+    "en": [
+     "Salon website",
+     "Booking flow",
+     "Guide for updating services"
+    ],
+    "az": [
+     "Salon saytı",
+     "Qeydiyyat ssenarisi",
+     "Xidmətləri yeniləmə təlimatı"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "WhatsApp",
+    "Google Maps"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "aura-halal-studio"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ecommerce-websites",
+   "category": "website-development",
+   "order": 6,
+   "published": true,
+   "title": {
+    "ru": "Интернет-магазины",
+    "en": "E-commerce websites",
+    "az": "İnternet mağazalar"
+   },
+   "short": {
+    "ru": "Интернет-магазин с каталогом, корзиной и оформлением заказа.",
+    "en": "An online store with a catalogue, cart and checkout.",
+    "az": "Kataloq, səbət və sifariş rəsmiləşdirilməsi olan internet mağaza."
+   },
+   "pain": {
+    "ru": "Заказы принимаются вручную в мессенджерах, товары и остатки путаются.",
+    "en": "Orders are taken manually in messengers, and products and stock get mixed up.",
+    "az": "Sifarişlər messencerlərdə əl ilə qəbul edilir, mallar və qalıqlar qarışır."
+   },
+   "solution": {
+    "ru": "Делаем магазин с каталогом, карточками товаров и оформлением заказа; оплату подключаем там, где сервис это официально поддерживает.",
+    "en": "We build a store with a catalogue, product pages and checkout; payments are connected where the provider officially supports it.",
+    "az": "Kataloq, məhsul səhifələri və sifarişlə mağaza qururuq; ödənişi xidmət rəsmi dəstəklədiyi yerdə qoşuruq."
+   },
+   "features": {
+    "ru": [
+     "Каталог и карточки товаров",
+     "Корзина и оформление заказа",
+     "Уведомления о новых заказах",
+     "Подключение оплаты по согласованию"
+    ],
+    "en": [
+     "Catalogue and product pages",
+     "Cart and checkout",
+     "New-order notifications",
+     "Payment connection as agreed"
+    ],
+    "az": [
+     "Kataloq və məhsul kartları",
+     "Səbət və sifariş",
+     "Yeni sifariş bildirişləri",
+     "Razılaşmaya görə ödəniş qoşulması"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Интернет-магазин",
+     "Настроенный приём заказов",
+     "Инструкция по добавлению товаров"
+    ],
+    "en": [
+     "Online store",
+     "Order intake set up",
+     "Guide for adding products"
+    ],
+    "az": [
+     "İnternet mağaza",
+     "Sifariş qəbulu",
+     "Məhsul əlavə etmə təlimatı"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "Google Sheets",
+    "WhatsApp"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "product-catalogues",
+   "category": "website-development",
+   "order": 7,
+   "published": true,
+   "title": {
+    "ru": "Каталоги товаров",
+    "en": "Product catalogues",
+    "az": "Məhsul kataloqları"
+   },
+   "short": {
+    "ru": "Онлайн-каталог товаров без корзины: смотреть, выбирать, запрашивать.",
+    "en": "An online product catalogue without a cart: browse, choose, enquire.",
+    "az": "Səbətsiz onlayn məhsul kataloqu: bax, seç, soruş."
+   },
+   "pain": {
+    "ru": "Клиентам пересылают PDF и фото вручную, а каталог быстро устаревает.",
+    "en": "PDFs and photos are sent to customers by hand, and the catalogue goes out of date fast.",
+    "az": "Müştərilərə PDF və şəkillər əl ilə göndərilir, kataloq tez köhnəlir."
+   },
+   "solution": {
+    "ru": "Делаем каталог с фильтрами и кнопкой запроса, который обновляется из таблицы.",
+    "en": "We build a catalogue with filters and an enquiry button, updated from a spreadsheet.",
+    "az": "Filtrlər və sorğu düyməsi olan, cədvəldən yenilənən kataloq hazırlayırıq."
+   },
+   "features": {
+    "ru": [
+     "Категории и фильтры",
+     "Карточки с характеристиками",
+     "Кнопка запроса цены",
+     "Обновление из Google Sheets"
+    ],
+    "en": [
+     "Categories and filters",
+     "Product cards with specs",
+     "Request-a-price button",
+     "Updates from Google Sheets"
+    ],
+    "az": [
+     "Kateqoriyalar və filtrlər",
+     "Xüsusiyyətli məhsul kartları",
+     "Qiymət sorğusu düyməsi",
+     "Google Sheets-dən yeniləmə"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Онлайн-каталог",
+     "Шаблон таблицы для товаров",
+     "Инструкция по обновлению"
+    ],
+    "en": [
+     "Online catalogue",
+     "Product spreadsheet template",
+     "Update guide"
+    ],
+    "az": [
+     "Onlayn kataloq",
+     "Məhsullar üçün cədvəl şablonu",
+     "Yeniləmə təlimatı"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "Google Sheets"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "booking-websites",
+   "category": "website-development",
+   "order": 8,
+   "published": true,
+   "title": {
+    "ru": "Сайты с онлайн-записью",
+    "en": "Booking websites",
+    "az": "Onlayn qeydiyyatlı saytlar"
+   },
+   "short": {
+    "ru": "Сайт с онлайн-записью на услуги и выбором времени.",
+    "en": "A website with online booking and time-slot selection.",
+    "az": "Xidmətə onlayn qeydiyyat və vaxt seçimi olan sayt."
+   },
+   "pain": {
+    "ru": "Запись ведётся в блокноте или чате, бывают накладки и пропуски.",
+    "en": "Bookings live in a notebook or chat, causing double bookings and no-shows.",
+    "az": "Qeydiyyat dəftərdə və ya çatda aparılır, üst-üstə düşmələr olur."
+   },
+   "solution": {
+    "ru": "Делаем запись с выбором услуги и времени, а заявки уходят в таблицу и уведомление сотруднику.",
+    "en": "We build booking with service and time selection; requests go to a spreadsheet and notify staff.",
+    "az": "Xidmət və vaxt seçimi ilə qeydiyyat qururuq; müraciətlər cədvələ düşür və işçiyə bildiriş gedir."
+   },
+   "features": {
+    "ru": [
+     "Выбор услуги и времени",
+     "Запись в Google Sheets",
+     "Уведомление сотруднику",
+     "Подтверждение клиенту"
+    ],
+    "en": [
+     "Service and time selection",
+     "Bookings saved to Google Sheets",
+     "Staff notification",
+     "Customer confirmation"
+    ],
+    "az": [
+     "Xidmət və vaxt seçimi",
+     "Google Sheets-ə qeyd",
+     "İşçiyə bildiriş",
+     "Müştəriyə təsdiq"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Сайт с записью",
+     "Таблица записей",
+     "Сценарий уведомлений"
+    ],
+    "en": [
+     "Website with booking",
+     "Bookings spreadsheet",
+     "Notification workflow"
+    ],
+    "az": [
+     "Qeydiyyatlı sayt",
+     "Qeydiyyat cədvəli",
+     "Bildiriş ssenarisi"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "Google Sheets",
+    "n8n",
+    "WhatsApp"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "barber-flow"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "website-redesign",
+   "category": "website-development",
+   "order": 9,
+   "published": true,
+   "title": {
+    "ru": "Редизайн сайта",
+    "en": "Website redesign",
+    "az": "Saytın yenidən dizaynı"
+   },
+   "short": {
+    "ru": "Обновляем устаревший сайт без потери того, что работает.",
+    "en": "We refresh an outdated website without losing what already works.",
+    "az": "İşləyən hissələri itirmədən köhnəlmiş saytı yeniləyirik."
+   },
+   "pain": {
+    "ru": "Сайт выглядит старо, медленно грузится на телефоне и не приводит заявки.",
+    "en": "The site looks old, loads slowly on phones and brings no requests.",
+    "az": "Sayt köhnə görünür, telefonda yavaş açılır və müraciət gətirmir."
+   },
+   "solution": {
+    "ru": "Проводим аудит, сохраняем рабочие части и переделываем структуру, дизайн и тексты.",
+    "en": "We audit it, keep the working parts and rebuild the structure, design and copy.",
+    "az": "Audit edirik, işləyən hissələri saxlayırıq, strukturu, dizaynı və mətnləri yeniləyirik."
+   },
+   "features": {
+    "ru": [
+     "Аудит текущего сайта",
+     "Новая структура и дизайн",
+     "Сохранение URL и SEO",
+     "Ускорение загрузки"
+    ],
+    "en": [
+     "Audit of the current site",
+     "New structure and design",
+     "URLs and SEO preserved",
+     "Faster loading"
+    ],
+    "az": [
+     "Mövcud saytın auditi",
+     "Yeni struktur və dizayn",
+     "URL və SEO qorunması",
+     "Yüklənmənin sürətləndirilməsi"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Обновлённый сайт",
+     "Отчёт об изменениях",
+     "Перенаправления со старых адресов"
+    ],
+    "en": [
+     "Refreshed website",
+     "Change report",
+     "Redirects from old URLs"
+    ],
+    "az": [
+     "Yenilənmiş sayt",
+     "Dəyişikliklər hesabatı",
+     "Köhnə ünvanlardan yönləndirmələr"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "Cloudflare"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "technical-seo",
+   "category": "website-development",
+   "order": 10,
+   "published": true,
+   "title": {
+    "ru": "Техническое SEO",
+    "en": "Technical SEO",
+    "az": "Texniki SEO"
+   },
+   "short": {
+    "ru": "Техническая настройка сайта, чтобы поисковики видели его правильно.",
+    "en": "Technical setup so search engines see your site correctly.",
+    "az": "Axtarış sistemlərinin saytı düzgün görməsi üçün texniki ayarlar."
+   },
+   "pain": {
+    "ru": "Страницы не индексируются, сайт медленный, а мета-данные дублируются.",
+    "en": "Pages aren't indexed, the site is slow and metadata is duplicated.",
+    "az": "Səhifələr indeksləşmir, sayt yavaşdır, meta-məlumatlar təkrarlanır."
+   },
+   "solution": {
+    "ru": "Проверяем индексацию, скорость, разметку и исправляем технические ошибки.",
+    "en": "We check indexing, speed and markup, and fix technical issues.",
+    "az": "İndeksləşməni, sürəti və nişanlanmanı yoxlayır, texniki xətaları düzəldirik."
+   },
+   "features": {
+    "ru": [
+     "Проверка индексации",
+     "Скорость и Core Web Vitals",
+     "Мета-данные и canonical",
+     "Структурированные данные"
+    ],
+    "en": [
+     "Indexing check",
+     "Speed and Core Web Vitals",
+     "Metadata and canonical tags",
+     "Structured data"
+    ],
+    "az": [
+     "İndeksləşmənin yoxlanması",
+     "Sürət və Core Web Vitals",
+     "Meta-məlumatlar və canonical",
+     "Strukturlaşdırılmış məlumat"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Отчёт аудита",
+     "Исправления в коде сайта",
+     "Sitemap и robots.txt"
+    ],
+    "en": [
+     "Audit report",
+     "Fixes in the site code",
+     "Sitemap and robots.txt"
+    ],
+    "az": [
+     "Audit hesabatı",
+     "Sayt kodunda düzəlişlər",
+     "Sitemap və robots.txt"
+    ]
+   },
+   "technologies": [
+    "Google Search Console",
+    "PageSpeed Insights",
+    "JSON-LD"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "local-seo",
+   "category": "website-development",
+   "order": 11,
+   "published": true,
+   "title": {
+    "ru": "Локальное SEO",
+    "en": "Local SEO",
+    "az": "Lokal SEO"
+   },
+   "short": {
+    "ru": "Помогаем находить вас в поиске и на картах в вашем городе.",
+    "en": "Helping local customers find you in search and on maps.",
+    "az": "Şəhərinizdə axtarışda və xəritədə tapılmağınıza kömək edirik."
+   },
+   "pain": {
+    "ru": "Клиенты рядом ищут услугу на картах, а вашей компании там нет или данные неверны.",
+    "en": "Nearby customers search on maps, and your business is missing or listed incorrectly.",
+    "az": "Yaxındakı müştərilər xəritədə axtarır, şirkətiniz isə orada yoxdur və ya məlumat səhvdir."
+   },
+   "solution": {
+    "ru": "Настраиваем профиль компании, локальную разметку и единые контакты везде.",
+    "en": "We set up your business profile, local markup and consistent contact details everywhere.",
+    "az": "Şirkət profilini, lokal nişanlanmanı və hər yerdə vahid əlaqə məlumatlarını qururuq."
+   },
+   "features": {
+    "ru": [
+     "Профиль в Google Business",
+     "Разметка LocalBusiness",
+     "Единые адрес и телефон",
+     "Страница с картой"
+    ],
+    "en": [
+     "Google Business Profile",
+     "LocalBusiness markup",
+     "Consistent address and phone",
+     "Page with a map"
+    ],
+    "az": [
+     "Google Business profili",
+     "LocalBusiness nişanlanması",
+     "Vahid ünvan və telefon",
+     "Xəritəli səhifə"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенный профиль",
+     "Разметка на сайте",
+     "Чек-лист поддержки профиля"
+    ],
+    "en": [
+     "Configured profile",
+     "On-site markup",
+     "Profile maintenance checklist"
+    ],
+    "az": [
+     "Qurulmuş profil",
+     "Saytda nişanlanma",
+     "Profil dəstəyi üçün yoxlama siyahısı"
+    ]
+   },
+   "technologies": [
+    "Google Business Profile",
+    "Google Maps",
+    "JSON-LD"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "multilingual-websites",
+   "category": "website-development",
+   "order": 12,
+   "published": true,
+   "title": {
+    "ru": "Мультиязычные сайты",
+    "en": "Multilingual websites",
+    "az": "Çoxdilli saytlar"
+   },
+   "short": {
+    "ru": "Сайт на русском, азербайджанском, английском и других языках.",
+    "en": "A website in Russian, Azerbaijani, English and other languages.",
+    "az": "Rus, Azərbaycan, ingilis və digər dillərdə sayt."
+   },
+   "pain": {
+    "ru": "Иностранные клиенты не понимают сайт, а переключатель языка не виден поисковикам.",
+    "en": "Foreign customers can't read the site, and the language switch is invisible to search engines.",
+    "az": "Xarici müştərilər saytı başa düşmür, dil dəyişdirici isə axtarış sistemlərinə görünmür."
+   },
+   "solution": {
+    "ru": "Делаем отдельные адреса для каждого языка с правильной разметкой hreflang.",
+    "en": "We give each language its own URL with correct hreflang markup.",
+    "az": "Hər dil üçün ayrıca ünvan və düzgün hreflang nişanlanması qururuq."
+   },
+   "features": {
+    "ru": [
+     "Отдельный URL для каждого языка",
+     "Разметка hreflang",
+     "Переключатель языка",
+     "Перевод интерфейса и контента"
+    ],
+    "en": [
+     "Separate URL per language",
+     "hreflang markup",
+     "Language switcher",
+     "Interface and content translation"
+    ],
+    "az": [
+     "Hər dil üçün ayrıca URL",
+     "hreflang nişanlanması",
+     "Dil dəyişdirici",
+     "İnterfeys və kontentin tərcüməsi"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Мультиязычный сайт",
+     "Языковые версии в sitemap",
+     "Инструкция по добавлению текстов"
+    ],
+    "en": [
+     "Multilingual website",
+     "Language versions in the sitemap",
+     "Guide for adding text"
+    ],
+    "az": [
+     "Çoxdilli sayt",
+     "Sitemap-də dil versiyaları",
+     "Mətn əlavə etmə təlimatı"
+    ]
+   },
+   "technologies": [
+    "HTML/CSS/JS",
+    "hreflang"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "zernyshki"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-business-administrator",
+   "category": "ai-agents",
+   "order": 1,
+   "published": true,
+   "title": {
+    "ru": "AI-администратор бизнеса",
+    "en": "AI business administrator",
+    "az": "AI biznes administratoru"
+   },
+   "short": {
+    "ru": "AI-администратор отвечает на типовые вопросы, принимает заявки и передаёт сложное сотруднику.",
+    "en": "An AI administrator answers routine questions, takes requests and hands complex cases to staff.",
+    "az": "AI administrator tipik suallara cavab verir, müraciətləri qəbul edir və mürəkkəb halları işçiyə ötürür."
+   },
+   "pain": {
+    "ru": "Сообщения приходят круглосуточно, а администратор не успевает отвечать и теряет заявки.",
+    "en": "Messages arrive around the clock, and the administrator can't keep up and loses requests.",
+    "az": "Mesajlar gecə-gündüz gəlir, administrator çatdırmır və müraciətləri itirir."
+   },
+   "solution": {
+    "ru": "Подключаем AI-агента к вашим каналам; он отвечает по вашим материалам, собирает данные клиента и уведомляет команду.",
+    "en": "We connect an AI agent to your channels; it answers from your materials, collects customer details and notifies the team.",
+    "az": "AI agenti kanallarınıza qoşuruq; materiallarınıza əsasən cavab verir, müştəri məlumatını toplayır və komandaya bildirir."
+   },
+   "features": {
+    "ru": [
+     "Ответы по базе ваших материалов",
+     "Сбор имени, контакта и запроса",
+     "Запись заявки в таблицу или CRM",
+     "Передача сложных вопросов человеку"
+    ],
+    "en": [
+     "Answers based on your materials",
+     "Collects name, contact and request",
+     "Saves requests to a sheet or CRM",
+     "Hands complex questions to a person"
+    ],
+    "az": [
+     "Materiallarınıza əsaslanan cavablar",
+     "Ad, əlaqə və sorğunun toplanması",
+     "Müraciətin cədvələ və ya CRM-ə yazılması",
+     "Mürəkkəb sualların insana ötürülməsi"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенный AI-агент",
+     "База ответов",
+     "Сценарий уведомлений команды"
+    ],
+    "en": [
+     "Configured AI agent",
+     "Answer knowledge base",
+     "Team notification workflow"
+    ],
+    "az": [
+     "Qurulmuş AI agent",
+     "Cavablar bazası",
+     "Komandaya bildiriş ssenarisi"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API",
+    "n8n",
+    "Google Sheets",
+    "WhatsApp",
+    "Telegram"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "barber-flow"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-customer-support",
+   "category": "ai-agents",
+   "order": 2,
+   "published": true,
+   "title": {
+    "ru": "AI-агент поддержки клиентов",
+    "en": "AI customer support agent",
+    "az": "AI müştəri dəstəyi agenti"
+   },
+   "short": {
+    "ru": "AI-агент первой линии поддержки по вашей базе знаний.",
+    "en": "A first-line support AI agent using your knowledge base.",
+    "az": "Bilik bazanıza əsaslanan birinci xətt dəstək AI agenti."
+   },
+   "pain": {
+    "ru": "Поддержка отвечает на одни и те же вопросы, клиенты ждут, операторы выгорают.",
+    "en": "Support answers the same questions over and over, customers wait, operators burn out.",
+    "az": "Dəstək eyni suallara təkrar-təkrar cavab verir, müştərilər gözləyir."
+   },
+   "solution": {
+    "ru": "Агент отвечает на частые вопросы по базе знаний, а нестандартные обращения передаёт оператору с контекстом.",
+    "en": "The agent answers common questions from the knowledge base and passes unusual cases to an operator with context.",
+    "az": "Agent tez-tez verilən suallara bazaya görə cavab verir, qeyri-standart müraciətləri kontekstlə operatora ötürür."
+   },
+   "features": {
+    "ru": [
+     "Ответы на частые вопросы",
+     "Подготовка ответа для оператора",
+     "Передача обращения с историей",
+     "Журнал обращений"
+    ],
+    "en": [
+     "Answers to common questions",
+     "Draft replies for operators",
+     "Handover with conversation history",
+     "Request log"
+    ],
+    "az": [
+     "Tez-tez verilən suallara cavab",
+     "Operator üçün cavab hazırlanması",
+     "Tarixçə ilə ötürmə",
+     "Müraciət jurnalı"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "AI-агент поддержки",
+     "База знаний",
+     "Правила эскалации"
+    ],
+    "en": [
+     "Support AI agent",
+     "Knowledge base",
+     "Escalation rules"
+    ],
+    "az": [
+     "Dəstək AI agenti",
+     "Bilik bazası",
+     "Eskalasiya qaydaları"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API",
+    "n8n",
+    "Telegram",
+    "WhatsApp"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-restaurant-hostess",
+   "category": "ai-agents",
+   "order": 3,
+   "published": true,
+   "title": {
+    "ru": "AI-хостес для ресторана",
+    "en": "AI restaurant hostess",
+    "az": "Restoran üçün AI hostes"
+   },
+   "short": {
+    "ru": "AI-хостес принимает брони и отвечает на вопросы гостей ресторана.",
+    "en": "An AI hostess takes reservations and answers guest questions for a restaurant.",
+    "az": "AI hostes restoran üçün rezervasiya qəbul edir və qonaqların suallarına cavab verir."
+   },
+   "pain": {
+    "ru": "В часы пик телефон и мессенджеры не успевают обрабатывать брони, гости уходят.",
+    "en": "At peak hours phones and messengers can't handle reservations, and guests go elsewhere.",
+    "az": "Pik saatlarda telefon və messencerlər rezervasiyalara çatmır, qonaqlar gedir."
+   },
+   "solution": {
+    "ru": "Агент принимает бронь, уточняет дату, время и число гостей, записывает её и уведомляет администратора.",
+    "en": "The agent takes the booking, confirms date, time and party size, records it and notifies the manager.",
+    "az": "Agent rezervasiyanı qəbul edir, tarix, vaxt və qonaq sayını dəqiqləşdirir, qeyd edir və administratora bildirir."
+   },
+   "features": {
+    "ru": [
+     "Приём бронирований",
+     "Ответы о меню и часах работы",
+     "Запись брони в таблицу",
+     "Уведомление администратора"
+    ],
+    "en": [
+     "Reservation intake",
+     "Answers about menu and hours",
+     "Bookings saved to a sheet",
+     "Manager notification"
+    ],
+    "az": [
+     "Rezervasiya qəbulu",
+     "Menyu və iş saatları barədə cavablar",
+     "Rezervasiyanın cədvələ yazılması",
+     "Administratora bildiriş"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "AI-хостес",
+     "Таблица бронирований",
+     "Сценарий подтверждений"
+    ],
+    "en": [
+     "AI hostess",
+     "Reservations sheet",
+     "Confirmation workflow"
+    ],
+    "az": [
+     "AI hostes",
+     "Rezervasiya cədvəli",
+     "Təsdiq ssenarisi"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "ElevenLabs",
+    "n8n",
+    "Google Sheets",
+    "WhatsApp"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-voice-assistant",
+   "category": "ai-agents",
+   "order": 4,
+   "published": true,
+   "title": {
+    "ru": "Голосовой AI-ассистент",
+    "en": "AI voice assistant",
+    "az": "Səsli AI assistent"
+   },
+   "short": {
+    "ru": "Голосовой AI-ассистент для звонков и голосовых сообщений.",
+    "en": "A voice AI assistant for calls and voice messages.",
+    "az": "Zənglər və səsli mesajlar üçün səsli AI assistent."
+   },
+   "pain": {
+    "ru": "Пропущенные звонки — это потерянные клиенты, а держать оператора круглосуточно дорого.",
+    "en": "Missed calls mean lost customers, and a 24/7 operator is expensive.",
+    "az": "Buraxılmış zənglər itirilmiş müştəridir, gecə-gündüz operator isə bahadır."
+   },
+   "solution": {
+    "ru": "Голосовой агент отвечает, уточняет запрос, фиксирует данные и передаёт заявку сотруднику.",
+    "en": "The voice agent answers, clarifies the request, records details and passes the request to staff.",
+    "az": "Səsli agent cavab verir, sorğunu dəqiqləşdirir, məlumatı qeyd edir və müraciəti işçiyə ötürür."
+   },
+   "features": {
+    "ru": [
+     "Синтез и распознавание речи",
+     "Сценарий разговора под ваш бизнес",
+     "Фиксация заявки",
+     "Передача человеку"
+    ],
+    "en": [
+     "Speech synthesis and recognition",
+     "Conversation script for your business",
+     "Request capture",
+     "Handover to a person"
+    ],
+    "az": [
+     "Nitq sintezi və tanınması",
+     "Biznesinizə uyğun danışıq ssenarisi",
+     "Müraciətin qeydi",
+     "İnsana ötürmə"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Голосовой агент",
+     "Сценарий диалога",
+     "Журнал звонков"
+    ],
+    "en": [
+     "Voice agent",
+     "Dialogue script",
+     "Call log"
+    ],
+    "az": [
+     "Səsli agent",
+     "Dialoq ssenarisi",
+     "Zəng jurnalı"
+    ]
+   },
+   "technologies": [
+    "ElevenLabs",
+    "Gemini",
+    "OpenAI API",
+    "n8n"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-sales-agent",
+   "category": "ai-agents",
+   "order": 5,
+   "published": true,
+   "title": {
+    "ru": "AI-агент продаж",
+    "en": "AI sales agent",
+    "az": "AI satış agenti"
+   },
+   "short": {
+    "ru": "AI-агент продаж консультирует по товарам и доводит клиента до заявки.",
+    "en": "An AI sales agent advises on products and guides customers to a request.",
+    "az": "AI satış agenti məhsullar üzrə məsləhət verir və müştərini müraciətə qədər aparır."
+   },
+   "pain": {
+    "ru": "Менеджеры не успевают отвечать всем, и тёплые клиенты остывают.",
+    "en": "Managers can't answer everyone, and warm leads go cold.",
+    "az": "Menecerlər hamıya cavab verməyə çatmır, isti müştərilər soyuyur."
+   },
+   "solution": {
+    "ru": "Агент отвечает на вопросы о товарах и услугах, предлагает подходящий вариант и передаёт готовую заявку менеджеру.",
+    "en": "The agent answers product questions, suggests a suitable option and hands a ready request to a manager.",
+    "az": "Agent məhsul suallarına cavab verir, uyğun variant təklif edir və hazır müraciəti menecerə ötürür."
+   },
+   "features": {
+    "ru": [
+     "Консультация по каталогу",
+     "Подбор предложения",
+     "Создание сделки в CRM",
+     "Передача менеджеру"
+    ],
+    "en": [
+     "Catalogue consultation",
+     "Offer matching",
+     "Deal created in CRM",
+     "Handover to a manager"
+    ],
+    "az": [
+     "Kataloq üzrə məsləhət",
+     "Təklifin seçilməsi",
+     "CRM-də sövdələşmə",
+     "Menecerə ötürmə"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "AI-агент продаж",
+     "Сценарий продаж",
+     "Интеграция с CRM"
+    ],
+    "en": [
+     "AI sales agent",
+     "Sales script",
+     "CRM integration"
+    ],
+    "az": [
+     "AI satış agenti",
+     "Satış ssenarisi",
+     "CRM inteqrasiyası"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API",
+    "n8n",
+    "CRM"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-lead-qualification",
+   "category": "ai-agents",
+   "order": 6,
+   "published": true,
+   "title": {
+    "ru": "AI-квалификация лидов",
+    "en": "AI lead qualification agent",
+    "az": "AI lid kvalifikasiyası agenti"
+   },
+   "short": {
+    "ru": "AI задаёт уточняющие вопросы и отделяет готовых клиентов от случайных.",
+    "en": "AI asks qualifying questions and separates ready buyers from casual enquiries.",
+    "az": "AI dəqiqləşdirici suallar verir və hazır müştəriləri təsadüfi sorğulardan ayırır."
+   },
+   "pain": {
+    "ru": "Менеджеры тратят время на нецелевые заявки.",
+    "en": "Managers waste time on unqualified requests.",
+    "az": "Menecerlər qeyri-hədəf müraciətlərə vaxt itirir."
+   },
+   "solution": {
+    "ru": "Агент задаёт вопросы по вашим критериям, оценивает заявку и передаёт в работу только подходящие.",
+    "en": "The agent asks questions based on your criteria, scores the request and passes on only suitable ones.",
+    "az": "Agent meyarlarınıza görə suallar verir, müraciəti qiymətləndirir və yalnız uyğun olanları ötürür."
+   },
+   "features": {
+    "ru": [
+     "Вопросы по вашим критериям",
+     "Оценка готовности",
+     "Метки в таблице или CRM",
+     "Уведомление о горячих заявках"
+    ],
+    "en": [
+     "Questions based on your criteria",
+     "Readiness scoring",
+     "Tags in a sheet or CRM",
+     "Alerts for hot leads"
+    ],
+    "az": [
+     "Meyarlarınıza görə suallar",
+     "Hazırlığın qiymətləndirilməsi",
+     "Cədvəldə və ya CRM-də etiketlər",
+     "İsti müraciətlər barədə bildiriş"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Сценарий квалификации",
+     "Настроенный агент",
+     "Отчёт по заявкам"
+    ],
+    "en": [
+     "Qualification script",
+     "Configured agent",
+     "Lead report"
+    ],
+    "az": [
+     "Kvalifikasiya ssenarisi",
+     "Qurulmuş agent",
+     "Müraciət hesabatı"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API",
+    "n8n",
+    "Google Sheets",
+    "CRM"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "custom-ai-assistants",
+   "category": "ai-agents",
+   "order": 7,
+   "published": true,
+   "title": {
+    "ru": "AI-ассистенты под задачу",
+    "en": "Custom AI assistants",
+    "az": "Fərdi AI assistentlər"
+   },
+   "short": {
+    "ru": "AI-ассистент под конкретную задачу вашей команды.",
+    "en": "An AI assistant built for a specific task of your team.",
+    "az": "Komandanızın konkret tapşırığı üçün AI assistent."
+   },
+   "pain": {
+    "ru": "Типовая задача съедает время сотрудников, а готовые сервисы не подходят.",
+    "en": "A routine task eats staff time, and off-the-shelf tools don't fit.",
+    "az": "Tipik tapşırıq işçilərin vaxtını aparır, hazır xidmətlər uyğun gəlmir."
+   },
+   "solution": {
+    "ru": "Разбираем задачу, проектируем ассистента и подключаем его к вашим данным и инструментам.",
+    "en": "We analyse the task, design the assistant and connect it to your data and tools.",
+    "az": "Tapşırığı təhlil edir, assistenti layihələndirir və məlumatlarınıza qoşuruq."
+   },
+   "features": {
+    "ru": [
+     "Анализ задачи",
+     "Подключение к вашим данным",
+     "Проверка человеком там, где нужно",
+     "Тестирование на реальных примерах"
+    ],
+    "en": [
+     "Task analysis",
+     "Connection to your data",
+     "Human review where needed",
+     "Testing on real examples"
+    ],
+    "az": [
+     "Tapşırığın təhlili",
+     "Məlumatlarınıza qoşulma",
+     "Lazım olan yerdə insan yoxlaması",
+     "Real nümunələrdə sınaq"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "AI-ассистент",
+     "Описание сценария",
+     "Инструкция для команды"
+    ],
+    "en": [
+     "AI assistant",
+     "Workflow description",
+     "Team guide"
+    ],
+    "az": [
+     "AI assistent",
+     "Ssenari təsviri",
+     "Komanda üçün təlimat"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API",
+    "n8n",
+    "API"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "telegram-ai-bots",
+   "category": "ai-agents",
+   "order": 8,
+   "published": true,
+   "title": {
+    "ru": "Telegram AI-боты",
+    "en": "Telegram AI bots",
+    "az": "Telegram AI botları"
+   },
+   "short": {
+    "ru": "Telegram-бот с AI для клиентов или для внутренней команды.",
+    "en": "A Telegram bot with AI for customers or for your internal team.",
+    "az": "Müştərilər və ya daxili komanda üçün AI ilə Telegram botu."
+   },
+   "pain": {
+    "ru": "Клиенты и сотрудники пишут в Telegram, а ответы и задачи теряются в чатах.",
+    "en": "Customers and staff write in Telegram, and answers and tasks get lost in chats.",
+    "az": "Müştərilər və işçilər Telegram-da yazır, cavablar və tapşırıqlar çatlarda itir."
+   },
+   "solution": {
+    "ru": "Делаем бота, который отвечает, собирает заявки, присылает уведомления и работает с вашими данными.",
+    "en": "We build a bot that answers, collects requests, sends notifications and works with your data.",
+    "az": "Cavab verən, müraciət toplayan, bildiriş göndərən və məlumatlarınızla işləyən bot hazırlayırıq."
+   },
+   "features": {
+    "ru": [
+     "Ответы с помощью AI",
+     "Меню и команды",
+     "Приём заявок и файлов",
+     "Уведомления в группу"
+    ],
+    "en": [
+     "AI-powered answers",
+     "Menus and commands",
+     "Requests and file intake",
+     "Group notifications"
+    ],
+    "az": [
+     "AI ilə cavablar",
+     "Menyu və əmrlər",
+     "Müraciət və fayl qəbulu",
+     "Qrupa bildirişlər"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Telegram-бот",
+     "Сценарии диалогов",
+     "Инструкция по управлению"
+    ],
+    "en": [
+     "Telegram bot",
+     "Dialogue scripts",
+     "Management guide"
+    ],
+    "az": [
+     "Telegram botu",
+     "Dialoq ssenariləri",
+     "İdarəetmə təlimatı"
+    ]
+   },
+   "technologies": [
+    "Telegram Bot API",
+    "Gemini",
+    "OpenAI API",
+    "n8n"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "n8n-automation",
+   "category": "business-automation",
+   "order": 1,
+   "published": true,
+   "title": {
+    "ru": "Автоматизация на n8n",
+    "en": "n8n workflow automation",
+    "az": "n8n ilə avtomatlaşdırma"
+   },
+   "short": {
+    "ru": "Процессы на n8n: связываем сервисы и убираем ручные шаги.",
+    "en": "n8n workflows that connect your tools and remove manual steps.",
+    "az": "n8n prosesləri: xidmətləri birləşdirir, əl ilə addımları aradan qaldırırıq."
+   },
+   "pain": {
+    "ru": "Данные вручную переносятся между таблицами, почтой и мессенджерами.",
+    "en": "Data is moved by hand between spreadsheets, email and messengers.",
+    "az": "Məlumatlar cədvəllər, poçt və messencerlər arasında əl ilə daşınır."
+   },
+   "solution": {
+    "ru": "Проектируем и собираем сценарии на n8n с обработкой ошибок и понятной документацией.",
+    "en": "We design and build n8n workflows with error handling and clear documentation.",
+    "az": "Xətaların idarəsi və aydın sənədləşmə ilə n8n ssenariləri layihələndirir və qururuq."
+   },
+   "features": {
+    "ru": [
+     "Сценарии под ваши процессы",
+     "Триггеры по событию и расписанию",
+     "Обработка ошибок и повторы",
+     "Документация по каждому сценарию"
+    ],
+    "en": [
+     "Workflows for your processes",
+     "Event and schedule triggers",
+     "Error handling and retries",
+     "Documentation for each workflow"
+    ],
+    "az": [
+     "Proseslərinizə uyğun ssenarilər",
+     "Hadisə və cədvəl triggerləri",
+     "Xətaların idarəsi və təkrar cəhdlər",
+     "Hər ssenari üçün sənəd"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Рабочие сценарии n8n",
+     "Схема процесса",
+     "Инструкция по запуску и проверке"
+    ],
+    "en": [
+     "Working n8n workflows",
+     "Process diagram",
+     "Run and check guide"
+    ],
+    "az": [
+     "İşlək n8n ssenariləri",
+     "Proses sxemi",
+     "İşə salma və yoxlama təlimatı"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Webhooks",
+    "Google Sheets",
+    "Gemini"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "make-automation",
+   "category": "business-automation",
+   "order": 2,
+   "published": true,
+   "title": {
+    "ru": "Автоматизация на Make",
+    "en": "Make automation",
+    "az": "Make ilə avtomatlaşdırma"
+   },
+   "short": {
+    "ru": "Автоматизация на Make для тех, кто уже работает с этой платформой.",
+    "en": "Make automation for teams already using the platform.",
+    "az": "Bu platformada artıq işləyənlər üçün Make ilə avtomatlaşdırma."
+   },
+   "pain": {
+    "ru": "Сценарии в Make разрослись, ломаются или делают лишние операции.",
+    "en": "Make scenarios have grown messy, break, or use too many operations.",
+    "az": "Make ssenariləri böyüyüb, sınır və ya artıq əməliyyat edir."
+   },
+   "solution": {
+    "ru": "Собираем новые или приводим в порядок существующие сценарии Make.",
+    "en": "We build new Make scenarios or clean up existing ones.",
+    "az": "Yeni Make ssenariləri qurur və ya mövcudları qaydaya salırıq."
+   },
+   "features": {
+    "ru": [
+     "Новые сценарии Make",
+     "Разбор существующих сценариев",
+     "Сокращение лишних операций",
+     "Обработка ошибок"
+    ],
+    "en": [
+     "New Make scenarios",
+     "Review of existing scenarios",
+     "Fewer unnecessary operations",
+     "Error handling"
+    ],
+    "az": [
+     "Yeni Make ssenariləri",
+     "Mövcud ssenarilərin təhlili",
+     "Artıq əməliyyatların azaldılması",
+     "Xətaların idarəsi"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Рабочие сценарии",
+     "Описание логики",
+     "Рекомендации по стоимости операций"
+    ],
+    "en": [
+     "Working scenarios",
+     "Logic description",
+     "Operation-cost recommendations"
+    ],
+    "az": [
+     "İşlək ssenarilər",
+     "Məntiq təsviri",
+     "Əməliyyat xərci üzrə tövsiyələr"
+    ]
+   },
+   "technologies": [
+    "Make",
+    "Webhooks",
+    "Google Sheets"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "business-process-automation",
+   "category": "business-automation",
+   "order": 3,
+   "published": true,
+   "title": {
+    "ru": "Автоматизация бизнес-процессов",
+    "en": "Business process automation",
+    "az": "Biznes proseslərinin avtomatlaşdırılması"
+   },
+   "short": {
+    "ru": "Находим повторяющиеся операции и автоматизируем их.",
+    "en": "We find repetitive operations and automate them.",
+    "az": "Təkrarlanan əməliyyatları tapır və avtomatlaşdırırıq."
+   },
+   "pain": {
+    "ru": "Сотрудники тратят часы на копирование, сверку и рассылку одного и того же.",
+    "en": "Staff spend hours copying, reconciling and sending the same things.",
+    "az": "İşçilər eyni şeyləri köçürməyə, yoxlamağa və göndərməyə saatlar sərf edir."
+   },
+   "solution": {
+    "ru": "Разбираем процесс по шагам, определяем, что можно автоматизировать, и внедряем по частям.",
+    "en": "We break the process into steps, decide what to automate and roll it out in stages.",
+    "az": "Prosesi addımlara bölür, nəyi avtomatlaşdırmağı müəyyən edir və mərhələlərlə tətbiq edirik."
+   },
+   "features": {
+    "ru": [
+     "Карта процесса",
+     "Приоритеты автоматизации",
+     "Поэтапное внедрение",
+     "Контроль человеком на важных шагах"
+    ],
+    "en": [
+     "Process map",
+     "Automation priorities",
+     "Phased rollout",
+     "Human control at key steps"
+    ],
+    "az": [
+     "Proses xəritəsi",
+     "Avtomatlaşdırma prioritetləri",
+     "Mərhələli tətbiq",
+     "Vacib addımlarda insan nəzarəti"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Карта процесса",
+     "Работающие автоматизации",
+     "План следующих шагов"
+    ],
+    "en": [
+     "Process map",
+     "Working automations",
+     "Next-step plan"
+    ],
+    "az": [
+     "Proses xəritəsi",
+     "İşləyən avtomatlaşdırmalar",
+     "Növbəti addımlar planı"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Make",
+    "Google Sheets",
+    "API"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "lead-automation",
+   "category": "business-automation",
+   "order": 4,
+   "published": true,
+   "title": {
+    "ru": "Автоматизация заявок",
+    "en": "Lead automation",
+    "az": "Müraciətlərin avtomatlaşdırılması"
+   },
+   "short": {
+    "ru": "Все заявки с сайта, соцсетей и мессенджеров в одном месте.",
+    "en": "All requests from your website, social media and messengers in one place.",
+    "az": "Saytdan, sosial şəbəkələrdən və messencerlərdən bütün müraciətlər bir yerdə."
+   },
+   "pain": {
+    "ru": "Заявки приходят в разные каналы, и часть из них никто не видит.",
+    "en": "Requests arrive in different channels, and some are never seen.",
+    "az": "Müraciətlər müxtəlif kanallara gəlir və bəzilərini heç kim görmür."
+   },
+   "solution": {
+    "ru": "Собираем заявки в таблицу или CRM, добавляем источник и мгновенно уведомляем ответственного.",
+    "en": "We collect requests in a sheet or CRM, record the source and notify the right person instantly.",
+    "az": "Müraciətləri cədvələ və ya CRM-ə toplayır, mənbəni qeyd edir və məsul şəxsə dərhal bildiririk."
+   },
+   "features": {
+    "ru": [
+     "Сбор заявок из разных каналов",
+     "Учёт источника и UTM",
+     "Мгновенное уведомление",
+     "Защита от дублей"
+    ],
+    "en": [
+     "Requests from multiple channels",
+     "Source and UTM tracking",
+     "Instant notification",
+     "Duplicate protection"
+    ],
+    "az": [
+     "Müxtəlif kanallardan müraciətlər",
+     "Mənbə və UTM uçotu",
+     "Dərhal bildiriş",
+     "Dublikatlardan qorunma"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Единый список заявок",
+     "Сценарий уведомлений",
+     "Простой отчёт по источникам"
+    ],
+    "en": [
+     "Single request list",
+     "Notification workflow",
+     "Simple source report"
+    ],
+    "az": [
+     "Vahid müraciət siyahısı",
+     "Bildiriş ssenarisi",
+     "Mənbələr üzrə sadə hesabat"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Google Sheets",
+    "Telegram",
+    "WhatsApp",
+    "CRM"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "document-workflows",
+   "category": "business-automation",
+   "order": 5,
+   "published": true,
+   "title": {
+    "ru": "Документооборот",
+    "en": "Document workflows",
+    "az": "Sənəd dövriyyəsi"
+   },
+   "short": {
+    "ru": "Документы создаются, согласуются и раскладываются по папкам автоматически.",
+    "en": "Documents are created, approved and filed automatically.",
+    "az": "Sənədlər avtomatik yaradılır, razılaşdırılır və qovluqlara yerləşdirilir."
+   },
+   "pain": {
+    "ru": "Договоры и счета готовятся вручную по шаблону и теряются в почте.",
+    "en": "Contracts and invoices are prepared by hand from templates and get lost in email.",
+    "az": "Müqavilə və hesablar şablonla əl ilə hazırlanır və poçtda itir."
+   },
+   "solution": {
+    "ru": "Настраиваем генерацию документов по шаблону, маршрут согласования и хранение.",
+    "en": "We set up template-based document generation, an approval route and storage.",
+    "az": "Şablon üzrə sənəd yaradılması, razılaşdırma marşrutu və saxlanmanı qururuq."
+   },
+   "features": {
+    "ru": [
+     "Документы по шаблону",
+     "Маршрут согласования",
+     "Хранение по папкам",
+     "Уведомления о статусе"
+    ],
+    "en": [
+     "Template-based documents",
+     "Approval route",
+     "Folder-based storage",
+     "Status notifications"
+    ],
+    "az": [
+     "Şablon üzrə sənədlər",
+     "Razılaşdırma marşrutu",
+     "Qovluqlar üzrə saxlama",
+     "Status bildirişləri"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Шаблоны документов",
+     "Рабочий сценарий",
+     "Инструкция"
+    ],
+    "en": [
+     "Document templates",
+     "Working workflow",
+     "Guide"
+    ],
+    "az": [
+     "Sənəd şablonları",
+     "İşlək ssenari",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Google Drive",
+    "Google Sheets",
+    "Gemini"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "invoice-parser"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "notifications",
+   "category": "business-automation",
+   "order": 6,
+   "published": true,
+   "title": {
+    "ru": "Уведомления",
+    "en": "Notifications",
+    "az": "Bildirişlər"
+   },
+   "short": {
+    "ru": "Нужные люди узнают о важных событиях вовремя.",
+    "en": "The right people learn about important events on time.",
+    "az": "Lazımi şəxslər vacib hadisələrdən vaxtında xəbər tutur."
+   },
+   "pain": {
+    "ru": "О новой заявке, оплате или сбое узнают слишком поздно.",
+    "en": "New requests, payments or failures are noticed too late.",
+    "az": "Yeni müraciət, ödəniş və ya nasazlıq barədə çox gec xəbər tuturlar."
+   },
+   "solution": {
+    "ru": "Настраиваем уведомления в Telegram, почту или WhatsApp по событиям и правилам.",
+    "en": "We set up notifications in Telegram, email or WhatsApp based on events and rules.",
+    "az": "Hadisə və qaydalara görə Telegram, poçt və ya WhatsApp bildirişləri qururuq."
+   },
+   "features": {
+    "ru": [
+     "Уведомления по событиям",
+     "Правила: кому и когда",
+     "Сводки по расписанию",
+     "Без лишнего шума"
+    ],
+    "en": [
+     "Event-based alerts",
+     "Rules: who and when",
+     "Scheduled summaries",
+     "No unnecessary noise"
+    ],
+    "az": [
+     "Hadisələr üzrə bildirişlər",
+     "Qaydalar: kimə və nə vaxt",
+     "Cədvəl üzrə xülasələr",
+     "Artıq səs-küysüz"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенные уведомления",
+     "Список правил",
+     "Инструкция по изменению"
+    ],
+    "en": [
+     "Configured notifications",
+     "Rule list",
+     "Change guide"
+    ],
+    "az": [
+     "Qurulmuş bildirişlər",
+     "Qaydalar siyahısı",
+     "Dəyişiklik təlimatı"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Telegram",
+    "WhatsApp",
+    "Email"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "reporting",
+   "category": "business-automation",
+   "order": 7,
+   "published": true,
+   "title": {
+    "ru": "Отчётность",
+    "en": "Reporting",
+    "az": "Hesabatlar"
+   },
+   "short": {
+    "ru": "Регулярные отчёты собираются сами и приходят по расписанию.",
+    "en": "Regular reports compile themselves and arrive on schedule.",
+    "az": "Müntəzəm hesabatlar özü toplanır və cədvəl üzrə gəlir."
+   },
+   "pain": {
+    "ru": "Отчёты собирают вручную из нескольких источников, они запаздывают и содержат ошибки.",
+    "en": "Reports are compiled by hand from several sources, arrive late and contain errors.",
+    "az": "Hesabatlar bir neçə mənbədən əl ilə toplanır, gecikir və səhvlər olur."
+   },
+   "solution": {
+    "ru": "Автоматизируем сбор данных и отправку отчётов в нужном формате.",
+    "en": "We automate data collection and report delivery in the format you need.",
+    "az": "Məlumatların toplanmasını və hesabatın lazımi formatda göndərilməsini avtomatlaşdırırıq."
+   },
+   "features": {
+    "ru": [
+     "Сбор данных из источников",
+     "Отчёт по расписанию",
+     "Формат под получателя",
+     "Проверка полноты данных"
+    ],
+    "en": [
+     "Data from multiple sources",
+     "Scheduled reports",
+     "Format for each recipient",
+     "Data completeness checks"
+    ],
+    "az": [
+     "Mənbələrdən məlumat toplama",
+     "Cədvəl üzrə hesabat",
+     "Alıcıya uyğun format",
+     "Məlumatların tamlığının yoxlanması"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Шаблон отчёта",
+     "Сценарий сбора",
+     "Расписание рассылки"
+    ],
+    "en": [
+     "Report template",
+     "Collection workflow",
+     "Delivery schedule"
+    ],
+    "az": [
+     "Hesabat şablonu",
+     "Toplama ssenarisi",
+     "Göndərmə cədvəli"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Google Sheets",
+    "Looker Studio"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "multi-step-ai-workflows",
+   "category": "business-automation",
+   "order": 8,
+   "published": true,
+   "title": {
+    "ru": "Многошаговые AI-процессы",
+    "en": "Multi-step AI workflows",
+    "az": "Çoxmərhələli AI prosesləri"
+   },
+   "short": {
+    "ru": "Цепочки, где AI анализирует, классифицирует и готовит данные на нескольких шагах.",
+    "en": "Chains where AI analyses, classifies and prepares data across several steps.",
+    "az": "AI-nın bir neçə addımda təhlil etdiyi, təsnif etdiyi və məlumat hazırladığı zəncirlər."
+   },
+   "pain": {
+    "ru": "Задача требует чтения и понимания текста, поэтому её не удаётся автоматизировать простыми правилами.",
+    "en": "The task needs text understanding, so simple rules can't automate it.",
+    "az": "Tapşırıq mətni anlamağı tələb edir, ona görə sadə qaydalarla avtomatlaşdırmaq olmur."
+   },
+   "solution": {
+    "ru": "Строим процесс, где AI выполняет отдельные шаги, а результат проверяется правилами или человеком.",
+    "en": "We build a process where AI handles individual steps and results are checked by rules or a person.",
+    "az": "AI-nın ayrı addımları icra etdiyi, nəticənin isə qaydalar və ya insan tərəfindən yoxlandığı proses qururuq."
+   },
+   "features": {
+    "ru": [
+     "Классификация и извлечение данных",
+     "Несколько AI-шагов подряд",
+     "Проверки между шагами",
+     "Подтверждение человеком"
+    ],
+    "en": [
+     "Classification and data extraction",
+     "Several AI steps in a row",
+     "Checks between steps",
+     "Human approval"
+    ],
+    "az": [
+     "Təsnifat və məlumat çıxarılması",
+     "Ardıcıl bir neçə AI addımı",
+     "Addımlar arası yoxlamalar",
+     "İnsan təsdiqi"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Рабочий AI-процесс",
+     "Описание шагов и проверок",
+     "Журнал выполнения"
+    ],
+    "en": [
+     "Working AI workflow",
+     "Description of steps and checks",
+     "Execution log"
+    ],
+    "az": [
+     "İşlək AI prosesi",
+     "Addım və yoxlamaların təsviri",
+     "İcra jurnalı"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Gemini",
+    "OpenAI API",
+    "API"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "data-synchronization",
+   "category": "business-automation",
+   "order": 9,
+   "published": true,
+   "title": {
+    "ru": "Синхронизация данных",
+    "en": "Data synchronization",
+    "az": "Məlumatların sinxronizasiyası"
+   },
+   "short": {
+    "ru": "Одни и те же данные совпадают во всех ваших системах.",
+    "en": "The same data matches across all your systems.",
+    "az": "Eyni məlumatlar bütün sistemlərinizdə üst-üstə düşür."
+   },
+   "pain": {
+    "ru": "Клиенты, товары и цены расходятся между таблицей, сайтом и CRM.",
+    "en": "Customers, products and prices differ between your spreadsheet, website and CRM.",
+    "az": "Müştərilər, məhsullar və qiymətlər cədvəl, sayt və CRM arasında fərqlənir."
+   },
+   "solution": {
+    "ru": "Настраиваем синхронизацию с правилами приоритета и журналом изменений.",
+    "en": "We set up synchronisation with priority rules and a change log.",
+    "az": "Prioritet qaydaları və dəyişiklik jurnalı ilə sinxronizasiya qururuq."
+   },
+   "features": {
+    "ru": [
+     "Двусторонняя или односторонняя синхронизация",
+     "Правила при конфликтах",
+     "Журнал изменений",
+     "Оповещение о сбоях"
+    ],
+    "en": [
+     "One-way or two-way sync",
+     "Conflict rules",
+     "Change log",
+     "Failure alerts"
+    ],
+    "az": [
+     "Birtərəfli və ya ikitərəfli sinxronizasiya",
+     "Konflikt qaydaları",
+     "Dəyişiklik jurnalı",
+     "Nasazlıq bildirişi"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Сценарий синхронизации",
+     "Карта полей",
+     "Инструкция"
+    ],
+    "en": [
+     "Sync workflow",
+     "Field map",
+     "Guide"
+    ],
+    "az": [
+     "Sinxronizasiya ssenarisi",
+     "Sahələrin xəritəsi",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "API",
+    "Google Sheets"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "crm-integration",
+   "category": "api-crm-integrations",
+   "order": 1,
+   "published": true,
+   "title": {
+    "ru": "Интеграция с CRM",
+    "en": "CRM integration",
+    "az": "CRM inteqrasiyası"
+   },
+   "short": {
+    "ru": "Подключаем CRM к сайту, мессенджерам и другим системам.",
+    "en": "We connect your CRM to the website, messengers and other systems.",
+    "az": "CRM-i sayta, messencerlərə və digər sistemlərə qoşuruq."
+   },
+   "pain": {
+    "ru": "Менеджеры вручную переносят заявки в CRM, и данные теряются.",
+    "en": "Managers copy requests into the CRM by hand, and data gets lost.",
+    "az": "Menecerlər müraciətləri CRM-ə əl ilə köçürür, məlumatlar itir."
+   },
+   "solution": {
+    "ru": "Связываем источники заявок с CRM, настраиваем поля, этапы и уведомления.",
+    "en": "We link request sources to the CRM and set up fields, stages and notifications.",
+    "az": "Müraciət mənbələrini CRM ilə birləşdirir, sahələri, mərhələləri və bildirişləri qururuq."
+   },
+   "features": {
+    "ru": [
+     "Заявки в CRM автоматически",
+     "Соответствие полей",
+     "Смена этапов по событиям",
+     "Уведомления ответственным"
+    ],
+    "en": [
+     "Requests go to the CRM automatically",
+     "Field mapping",
+     "Stage changes on events",
+     "Notifications for owners"
+    ],
+    "az": [
+     "Müraciətlər avtomatik CRM-ə",
+     "Sahələrin uyğunlaşdırılması",
+     "Hadisələrə görə mərhələ dəyişməsi",
+     "Məsullara bildirişlər"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенная интеграция",
+     "Карта полей",
+     "Инструкция"
+    ],
+    "en": [
+     "Configured integration",
+     "Field map",
+     "Guide"
+    ],
+    "az": [
+     "Qurulmuş inteqrasiya",
+     "Sahələrin xəritəsi",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "CRM API",
+    "n8n",
+    "Webhooks"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "api-integration",
+   "category": "api-crm-integrations",
+   "order": 2,
+   "published": true,
+   "title": {
+    "ru": "Интеграция API",
+    "en": "API integration",
+    "az": "API inteqrasiyası"
+   },
+   "short": {
+    "ru": "Связываем сервисы через их официальные API.",
+    "en": "We connect services through their official APIs.",
+    "az": "Xidmətləri rəsmi API-ləri vasitəsilə birləşdiririk."
+   },
+   "pain": {
+    "ru": "Нужная система не умеет обмениваться данными с вашими инструментами из коробки.",
+    "en": "The system you need can't exchange data with your tools out of the box.",
+    "az": "Lazımi sistem alətlərinizlə hazır şəkildə məlumat mübadiləsi edə bilmir."
+   },
+   "solution": {
+    "ru": "Изучаем документацию API, настраиваем авторизацию, обмен данными и обработку ошибок.",
+    "en": "We study the API docs and set up authentication, data exchange and error handling.",
+    "az": "API sənədlərini öyrənir, avtorizasiyanı, mübadiləni və xətaların idarəsini qururuq."
+   },
+   "features": {
+    "ru": [
+     "Работа по официальной документации",
+     "Безопасное хранение ключей",
+     "Ограничения частоты запросов",
+     "Обработка ошибок"
+    ],
+    "en": [
+     "Built on official documentation",
+     "Secure key storage",
+     "Rate-limit handling",
+     "Error handling"
+    ],
+    "az": [
+     "Rəsmi sənədlər əsasında",
+     "Açarların təhlükəsiz saxlanması",
+     "Sorğu tezliyi limitləri",
+     "Xətaların idarəsi"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Рабочая интеграция",
+     "Описание обмена данными",
+     "Инструкция по ключам доступа"
+    ],
+    "en": [
+     "Working integration",
+     "Data exchange description",
+     "Access key guide"
+    ],
+    "az": [
+     "İşlək inteqrasiya",
+     "Mübadilənin təsviri",
+     "Giriş açarları üzrə təlimat"
+    ]
+   },
+   "technologies": [
+    "REST API",
+    "n8n",
+    "JavaScript"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "webhooks",
+   "category": "api-crm-integrations",
+   "order": 3,
+   "published": true,
+   "title": {
+    "ru": "Вебхуки",
+    "en": "Webhooks",
+    "az": "Webhook-lar"
+   },
+   "short": {
+    "ru": "Мгновенная передача событий между системами через вебхуки.",
+    "en": "Instant event delivery between systems via webhooks.",
+    "az": "Webhook-lar vasitəsilə sistemlər arasında hadisələrin dərhal ötürülməsi."
+   },
+   "pain": {
+    "ru": "Системы узнают о событиях с задержкой или не узнают вовсе.",
+    "en": "Systems learn about events late, or not at all.",
+    "az": "Sistemlər hadisələrdən gec xəbər tutur və ya heç tutmur."
+   },
+   "solution": {
+    "ru": "Настраиваем приём и отправку вебхуков с проверкой подписи и повторными попытками.",
+    "en": "We set up incoming and outgoing webhooks with signature checks and retries.",
+    "az": "İmza yoxlaması və təkrar cəhdlərlə webhook qəbulu və göndərilməsini qururuq."
+   },
+   "features": {
+    "ru": [
+     "Приём и отправка вебхуков",
+     "Проверка подписи",
+     "Повторы при сбоях",
+     "Журнал событий"
+    ],
+    "en": [
+     "Incoming and outgoing webhooks",
+     "Signature verification",
+     "Retries on failure",
+     "Event log"
+    ],
+    "az": [
+     "Webhook qəbulu və göndərilməsi",
+     "İmzanın yoxlanması",
+     "Nasazlıqda təkrar",
+     "Hadisə jurnalı"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенные вебхуки",
+     "Схема событий",
+     "Инструкция по проверке"
+    ],
+    "en": [
+     "Configured webhooks",
+     "Event diagram",
+     "Testing guide"
+    ],
+    "az": [
+     "Qurulmuş webhook-lar",
+     "Hadisə sxemi",
+     "Yoxlama təlimatı"
+    ]
+   },
+   "technologies": [
+    "Webhooks",
+    "n8n",
+    "Cloudflare Workers"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "google-sheets-integration",
+   "category": "api-crm-integrations",
+   "order": 4,
+   "published": true,
+   "title": {
+    "ru": "Интеграция с Google Sheets",
+    "en": "Google Sheets integration",
+    "az": "Google Sheets inteqrasiyası"
+   },
+   "short": {
+    "ru": "Google-таблица как простая база данных для заявок, заказов и отчётов.",
+    "en": "Google Sheets as a simple database for requests, orders and reports.",
+    "az": "Müraciətlər, sifarişlər və hesabatlar üçün sadə baza kimi Google cədvəl."
+   },
+   "pain": {
+    "ru": "Данные в таблицу вносят вручную, и в них появляются ошибки.",
+    "en": "Data is typed into the sheet by hand, and errors creep in.",
+    "az": "Məlumatlar cədvələ əl ilə daxil edilir və səhvlər yaranır."
+   },
+   "solution": {
+    "ru": "Подключаем таблицу к сайту, формам и сервисам, добавляем проверки и права доступа.",
+    "en": "We connect the sheet to your website, forms and services and add validation and access rules.",
+    "az": "Cədvəli sayt, formalar və xidmətlərə qoşur, yoxlama və giriş qaydaları əlavə edirik."
+   },
+   "features": {
+    "ru": [
+     "Запись данных из форм и сервисов",
+     "Проверка формата",
+     "Разграничение доступа",
+     "Сводные листы"
+    ],
+    "en": [
+     "Data written from forms and services",
+     "Format validation",
+     "Access control",
+     "Summary sheets"
+    ],
+    "az": [
+     "Formalardan və xidmətlərdən yazma",
+     "Formatın yoxlanması",
+     "Girişin bölünməsi",
+     "Xülasə vərəqləri"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Структура таблицы",
+     "Настроенные подключения",
+     "Инструкция"
+    ],
+    "en": [
+     "Sheet structure",
+     "Configured connections",
+     "Guide"
+    ],
+    "az": [
+     "Cədvəl strukturu",
+     "Qurulmuş qoşulmalar",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Google Sheets API",
+    "Apps Script",
+    "n8n"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "telegram-integration",
+   "category": "api-crm-integrations",
+   "order": 5,
+   "published": true,
+   "title": {
+    "ru": "Интеграция с Telegram",
+    "en": "Telegram integration",
+    "az": "Telegram inteqrasiyası"
+   },
+   "short": {
+    "ru": "Telegram как канал уведомлений, заявок и управления процессами.",
+    "en": "Telegram as a channel for notifications, requests and process control.",
+    "az": "Bildirişlər, müraciətlər və proses idarəsi üçün kanal kimi Telegram."
+   },
+   "pain": {
+    "ru": "Команда сидит в Telegram, а важные события приходят в другие места.",
+    "en": "Your team lives in Telegram, but important events arrive elsewhere.",
+    "az": "Komanda Telegram-dadır, vacib hadisələr isə başqa yerlərə gəlir."
+   },
+   "solution": {
+    "ru": "Подключаем бота к вашим системам: уведомления, команды, приём файлов и подтверждения.",
+    "en": "We connect a bot to your systems: notifications, commands, file intake and approvals.",
+    "az": "Botu sistemlərinizə qoşuruq: bildirişlər, əmrlər, fayl qəbulu və təsdiqlər."
+   },
+   "features": {
+    "ru": [
+     "Уведомления в чаты и группы",
+     "Команды для сотрудников",
+     "Кнопки подтверждения",
+     "Приём файлов"
+    ],
+    "en": [
+     "Notifications to chats and groups",
+     "Commands for staff",
+     "Approval buttons",
+     "File intake"
+    ],
+    "az": [
+     "Çat və qruplara bildirişlər",
+     "İşçilər üçün əmrlər",
+     "Təsdiq düymələri",
+     "Fayl qəbulu"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенный бот",
+     "Список команд",
+     "Инструкция"
+    ],
+    "en": [
+     "Configured bot",
+     "Command list",
+     "Guide"
+    ],
+    "az": [
+     "Qurulmuş bot",
+     "Əmrlər siyahısı",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Telegram Bot API",
+    "n8n"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "payment-integration",
+   "category": "api-crm-integrations",
+   "order": 6,
+   "published": true,
+   "title": {
+    "ru": "Подключение платёжных сервисов",
+    "en": "Payment service integration",
+    "az": "Ödəniş xidmətlərinin qoşulması"
+   },
+   "short": {
+    "ru": "Подключение платёжных сервисов там, где провайдер официально это поддерживает.",
+    "en": "Payment service integration where the provider officially supports it.",
+    "az": "Provayder rəsmi dəstəklədiyi yerdə ödəniş xidmətlərinin qoşulması."
+   },
+   "pain": {
+    "ru": "Оплаты сверяются вручную, клиенты ждут подтверждения.",
+    "en": "Payments are reconciled by hand, and customers wait for confirmation.",
+    "az": "Ödənişlər əl ilə yoxlanılır, müştərilər təsdiq gözləyir."
+   },
+   "solution": {
+    "ru": "Подключаем платёжный сервис по его официальной документации, настраиваем уведомления об оплате и статусы заказов.",
+    "en": "We connect the payment service per its official docs and set up payment notifications and order statuses.",
+    "az": "Ödəniş xidmətini rəsmi sənədlərinə görə qoşur, ödəniş bildirişlərini və sifariş statuslarını qururuq."
+   },
+   "features": {
+    "ru": [
+     "Только официальные интеграции",
+     "Уведомления об оплате",
+     "Статусы заказов",
+     "Без хранения данных карт на нашей стороне"
+    ],
+    "en": [
+     "Official integrations only",
+     "Payment notifications",
+     "Order statuses",
+     "No card data stored on our side"
+    ],
+    "az": [
+     "Yalnız rəsmi inteqrasiyalar",
+     "Ödəniş bildirişləri",
+     "Sifariş statusları",
+     "Kart məlumatı bizdə saxlanmır"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенная интеграция",
+     "Тестовые платежи",
+     "Инструкция"
+    ],
+    "en": [
+     "Configured integration",
+     "Test payments",
+     "Guide"
+    ],
+    "az": [
+     "Qurulmuş inteqrasiya",
+     "Test ödənişləri",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Payment provider API",
+    "Webhooks",
+    "n8n"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "custom-app-integrations",
+   "category": "api-crm-integrations",
+   "order": 7,
+   "published": true,
+   "title": {
+    "ru": "Интеграции приложений под задачу",
+    "en": "Custom application integrations",
+    "az": "Fərdi tətbiq inteqrasiyaları"
+   },
+   "short": {
+    "ru": "Интеграции между приложениями, для которых нет готового решения.",
+    "en": "Integrations between apps that have no ready-made connector.",
+    "az": "Hazır həlli olmayan tətbiqlər arası inteqrasiyalar."
+   },
+   "pain": {
+    "ru": "Ваши программы не связаны между собой, и данные приходится переносить вручную.",
+    "en": "Your applications aren't connected, so data has to be moved by hand.",
+    "az": "Proqramlarınız bir-biri ilə bağlı deyil, məlumatları əl ilə köçürmək lazımdır."
+   },
+   "solution": {
+    "ru": "Изучаем доступные способы обмена данными и строим надёжную связку.",
+    "en": "We study the available ways to exchange data and build a reliable link.",
+    "az": "Mövcud mübadilə yollarını öyrənir və etibarlı əlaqə qururuq."
+   },
+   "features": {
+    "ru": [
+     "Анализ возможностей систем",
+     "Проектирование обмена",
+     "Тестирование на реальных данных",
+     "Документация"
+    ],
+    "en": [
+     "Analysis of system capabilities",
+     "Exchange design",
+     "Testing on real data",
+     "Documentation"
+    ],
+    "az": [
+     "Sistemlərin imkanlarının təhlili",
+     "Mübadilənin layihələndirilməsi",
+     "Real məlumatlarla sınaq",
+     "Sənədləşmə"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Рабочая интеграция",
+     "Техническое описание",
+     "Инструкция"
+    ],
+    "en": [
+     "Working integration",
+     "Technical description",
+     "Guide"
+    ],
+    "az": [
+     "İşlək inteqrasiya",
+     "Texniki təsvir",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "API",
+    "n8n",
+    "JavaScript",
+    "Python"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "error-handling-monitoring",
+   "category": "api-crm-integrations",
+   "order": 8,
+   "published": true,
+   "title": {
+    "ru": "Обработка ошибок и мониторинг",
+    "en": "Error handling and monitoring",
+    "az": "Xətaların idarəsi və monitorinq"
+   },
+   "short": {
+    "ru": "Интеграции сообщают о сбоях до того, как их заметят клиенты.",
+    "en": "Integrations report failures before customers notice them.",
+    "az": "İnteqrasiyalar nasazlıqları müştərilər görməzdən əvvəl bildirir."
+   },
+   "pain": {
+    "ru": "Интеграция тихо перестала работать, и об этом узнали через неделю.",
+    "en": "An integration silently stopped working, and nobody found out for a week.",
+    "az": "İnteqrasiya səssizcə dayandı və bunu bir həftə sonra bildilər."
+   },
+   "solution": {
+    "ru": "Добавляем обработку ошибок, повторы, журнал и оповещения о сбоях.",
+    "en": "We add error handling, retries, logging and failure alerts.",
+    "az": "Xətaların idarəsi, təkrar cəhdlər, jurnal və nasazlıq bildirişləri əlavə edirik."
+   },
+   "features": {
+    "ru": [
+     "Перехват ошибок",
+     "Повторные попытки",
+     "Журнал выполнения",
+     "Оповещения о сбоях"
+    ],
+    "en": [
+     "Error catching",
+     "Retries",
+     "Execution log",
+     "Failure alerts"
+    ],
+    "az": [
+     "Xətaların tutulması",
+     "Təkrar cəhdlər",
+     "İcra jurnalı",
+     "Nasazlıq bildirişləri"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Мониторинг интеграций",
+     "Правила оповещений",
+     "Инструкция по разбору сбоев"
+    ],
+    "en": [
+     "Integration monitoring",
+     "Alert rules",
+     "Failure triage guide"
+    ],
+    "az": [
+     "İnteqrasiya monitorinqi",
+     "Bildiriş qaydaları",
+     "Nasazlıqların təhlili təlimatı"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Telegram",
+    "Logging"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "integration-data-sync",
+   "category": "api-crm-integrations",
+   "order": 9,
+   "published": true,
+   "title": {
+    "ru": "Синхронизация данных между системами",
+    "en": "Data synchronization between systems",
+    "az": "Sistemlər arası məlumat sinxronizasiyası"
+   },
+   "short": {
+    "ru": "Регулярная синхронизация данных между CRM, таблицами и учётными системами.",
+    "en": "Regular data sync between CRM, spreadsheets and accounting systems.",
+    "az": "CRM, cədvəllər və uçot sistemləri arasında müntəzəm sinxronizasiya."
+   },
+   "pain": {
+    "ru": "Данные в разных системах расходятся, и никто не знает, где правильные.",
+    "en": "Data in different systems diverges, and nobody knows which is right.",
+    "az": "Müxtəlif sistemlərdə məlumatlar fərqlənir və hansının düzgün olduğunu heç kim bilmir."
+   },
+   "solution": {
+    "ru": "Определяем главный источник для каждого поля и настраиваем синхронизацию с журналом.",
+    "en": "We define a source of truth for each field and set up logged synchronisation.",
+    "az": "Hər sahə üçün əsas mənbəni müəyyən edir və jurnallı sinxronizasiya qururuq."
+   },
+   "features": {
+    "ru": [
+     "Главный источник для каждого поля",
+     "Синхронизация по расписанию или событию",
+     "Журнал изменений",
+     "Оповещение о расхождениях"
+    ],
+    "en": [
+     "Source of truth per field",
+     "Scheduled or event-based sync",
+     "Change log",
+     "Mismatch alerts"
+    ],
+    "az": [
+     "Hər sahə üçün əsas mənbə",
+     "Cədvəl və ya hadisə üzrə sinxronizasiya",
+     "Dəyişiklik jurnalı",
+     "Uyğunsuzluq bildirişi"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Сценарий синхронизации",
+     "Карта полей",
+     "Инструкция"
+    ],
+    "en": [
+     "Sync workflow",
+     "Field map",
+     "Guide"
+    ],
+    "az": [
+     "Sinxronizasiya ssenarisi",
+     "Sahələrin xəritəsi",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "API",
+    "n8n",
+    "Google Sheets",
+    "CRM"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "business-dashboards",
+   "category": "business-intelligence",
+   "order": 1,
+   "published": true,
+   "title": {
+    "ru": "Дашборды для бизнеса",
+    "en": "Business dashboards",
+    "az": "Biznes dashboard-ları"
+   },
+   "short": {
+    "ru": "Дашборд с ключевыми цифрами бизнеса в одном окне.",
+    "en": "A dashboard with your key business numbers in one view.",
+    "az": "Biznesin əsas rəqəmləri bir pəncərədə dashboard-da."
+   },
+   "pain": {
+    "ru": "Чтобы понять, как идут дела, приходится открывать несколько таблиц и систем.",
+    "en": "To see how things are going you open several spreadsheets and systems.",
+    "az": "İşlərin necə getdiyini anlamaq üçün bir neçə cədvəl və sistem açmaq lazımdır."
+   },
+   "solution": {
+    "ru": "Собираем данные из ваших источников и строим дашборд с нужными показателями.",
+    "en": "We collect data from your sources and build a dashboard with the metrics you need.",
+    "az": "Mənbələrinizdən məlumat toplayır və lazımi göstəricilərlə dashboard qururuq."
+   },
+   "features": {
+    "ru": [
+     "Выбор показателей вместе с вами",
+     "Подключение источников",
+     "Обновление по расписанию",
+     "Доступ с телефона"
+    ],
+    "en": [
+     "Metrics chosen together with you",
+     "Source connections",
+     "Scheduled refresh",
+     "Mobile access"
+    ],
+    "az": [
+     "Göstəricilərin birlikdə seçilməsi",
+     "Mənbələrin qoşulması",
+     "Cədvəl üzrə yenilənmə",
+     "Telefondan giriş"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Дашборд",
+     "Описание показателей",
+     "Инструкция"
+    ],
+    "en": [
+     "Dashboard",
+     "Metric definitions",
+     "Guide"
+    ],
+    "az": [
+     "Dashboard",
+     "Göstəricilərin təsviri",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Google Sheets",
+    "Looker Studio",
+    "n8n"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "horeca-intelligence"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "revenue-analytics",
+   "category": "business-intelligence",
+   "order": 2,
+   "published": true,
+   "title": {
+    "ru": "Аналитика выручки",
+    "en": "Revenue analytics",
+    "az": "Gəlir analitikası"
+   },
+   "short": {
+    "ru": "Аналитика выручки по дням, точкам, категориям и сотрудникам.",
+    "en": "Revenue analytics by day, location, category and staff.",
+    "az": "Günlər, nöqtələr, kateqoriyalar və işçilər üzrə gəlir analitikası."
+   },
+   "pain": {
+    "ru": "Выручка видна только итоговой суммой, и непонятно, что на неё влияет.",
+    "en": "Revenue shows only as a total, and it's unclear what drives it.",
+    "az": "Gəlir yalnız yekun məbləğ kimi görünür, ona nəyin təsir etdiyi aydın deyil."
+   },
+   "solution": {
+    "ru": "Разбиваем выручку по нужным разрезам и показываем динамику и отклонения.",
+    "en": "We break revenue down by the dimensions you need and show trends and deviations.",
+    "az": "Gəliri lazımi kəsiklərə bölür, dinamikanı və kənarlaşmaları göstəririk."
+   },
+   "features": {
+    "ru": [
+     "Выручка по разрезам",
+     "Сравнение периодов",
+     "Отклонения от нормы",
+     "Экспорт в таблицу"
+    ],
+    "en": [
+     "Revenue by dimension",
+     "Period comparison",
+     "Deviations from normal",
+     "Export to a spreadsheet"
+    ],
+    "az": [
+     "Kəsiklər üzrə gəlir",
+     "Dövrlərin müqayisəsi",
+     "Normadan kənarlaşmalar",
+     "Cədvələ ixrac"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Отчёт по выручке",
+     "Описание расчётов",
+     "Инструкция"
+    ],
+    "en": [
+     "Revenue report",
+     "Calculation notes",
+     "Guide"
+    ],
+    "az": [
+     "Gəlir hesabatı",
+     "Hesablamaların təsviri",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Google Sheets",
+    "Looker Studio",
+    "Gemini"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "horeca-intelligence"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "inventory-analytics",
+   "category": "business-intelligence",
+   "order": 3,
+   "published": true,
+   "title": {
+    "ru": "Аналитика склада",
+    "en": "Inventory analytics",
+    "az": "Anbar analitikası"
+   },
+   "short": {
+    "ru": "Анализ остатков, движения товаров и расхождений на складе.",
+    "en": "Analysis of stock levels, product movement and warehouse discrepancies.",
+    "az": "Qalıqların, malların hərəkətinin və anbar uyğunsuzluqlarının təhlili."
+   },
+   "pain": {
+    "ru": "Остатки в учёте не совпадают с реальными, и закупки делаются на глаз.",
+    "en": "Recorded stock doesn't match reality, and purchasing is guesswork.",
+    "az": "Uçotdakı qalıqlar real olanlarla üst-üstə düşmür, alışlar təxmini edilir."
+   },
+   "solution": {
+    "ru": "Сводим данные из выгрузок, показываем остатки, движение и расхождения по филиалам.",
+    "en": "We combine data from exports and show stock, movement and discrepancies by branch.",
+    "az": "İxraclardan məlumatları birləşdirir, filiallar üzrə qalıqları və uyğunsuzluqları göstəririk."
+   },
+   "features": {
+    "ru": [
+     "Импорт выгрузок CSV и Excel",
+     "Остатки по филиалам",
+     "Расхождения и ошибки данных",
+     "Экспорт отчёта"
+    ],
+    "en": [
+     "CSV and Excel import",
+     "Stock by branch",
+     "Discrepancies and data errors",
+     "Report export"
+    ],
+    "az": [
+     "CSV və Excel idxalı",
+     "Filiallar üzrə qalıqlar",
+     "Uyğunsuzluqlar və məlumat xətaları",
+     "Hesabat ixracı"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Отчёт по складу",
+     "Шаблон выгрузки",
+     "Инструкция"
+    ],
+    "en": [
+     "Inventory report",
+     "Export template",
+     "Guide"
+    ],
+    "az": [
+     "Anbar hesabatı",
+     "İxrac şablonu",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "CSV",
+    "Google Sheets",
+    "Python"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "stock-monitor"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "multi-branch-reporting",
+   "category": "business-intelligence",
+   "order": 4,
+   "published": true,
+   "title": {
+    "ru": "Отчётность по филиалам",
+    "en": "Multi-branch reporting",
+    "az": "Filiallar üzrə hesabatlar"
+   },
+   "short": {
+    "ru": "Единая отчётность по всем филиалам и точкам.",
+    "en": "Unified reporting across all branches and locations.",
+    "az": "Bütün filiallar və nöqtələr üzrə vahid hesabat."
+   },
+   "pain": {
+    "ru": "Каждый филиал присылает отчёт в своём формате, и сравнить их трудно.",
+    "en": "Each branch reports in its own format, making comparison hard.",
+    "az": "Hər filial hesabatı öz formatında göndərir, müqayisə çətindir."
+   },
+   "solution": {
+    "ru": "Приводим данные филиалов к одному формату и собираем сводный отчёт.",
+    "en": "We bring branch data to one format and build a consolidated report.",
+    "az": "Filial məlumatlarını vahid formata salır və yekun hesabat qururuq."
+   },
+   "features": {
+    "ru": [
+     "Единый формат данных",
+     "Сравнение филиалов",
+     "Сводный отчёт",
+     "Уведомления о пропусках"
+    ],
+    "en": [
+     "Single data format",
+     "Branch comparison",
+     "Consolidated report",
+     "Missing-data alerts"
+    ],
+    "az": [
+     "Vahid məlumat formatı",
+     "Filialların müqayisəsi",
+     "Yekun hesabat",
+     "Çatışmazlıq bildirişləri"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Шаблон для филиалов",
+     "Сводный отчёт",
+     "Инструкция"
+    ],
+    "en": [
+     "Branch template",
+     "Consolidated report",
+     "Guide"
+    ],
+    "az": [
+     "Filiallar üçün şablon",
+     "Yekun hesabat",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Google Sheets",
+    "Looker Studio",
+    "n8n"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "horeca-intelligence",
+    "stock-monitor"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-business-analysis",
+   "category": "business-intelligence",
+   "order": 5,
+   "published": true,
+   "title": {
+    "ru": "AI-анализ бизнеса",
+    "en": "AI-powered business analysis",
+    "az": "AI ilə biznes təhlili"
+   },
+   "short": {
+    "ru": "AI помогает читать отчёты: находит отклонения и формулирует выводы.",
+    "en": "AI helps you read reports: it spots deviations and drafts conclusions.",
+    "az": "AI hesabatları oxumağa kömək edir: kənarlaşmaları tapır və nəticələri tərtib edir."
+   },
+   "pain": {
+    "ru": "Цифры есть, но нет времени разбираться, что они значат.",
+    "en": "You have the numbers, but no time to work out what they mean.",
+    "az": "Rəqəmlər var, amma onların nə demək olduğunu anlamağa vaxt yoxdur."
+   },
+   "solution": {
+    "ru": "Подключаем AI к вашим отчётам, чтобы он готовил краткие выводы; решения остаются за вами.",
+    "en": "We connect AI to your reports to draft short summaries; decisions stay with you.",
+    "az": "AI-ı hesabatlarınıza qoşuruq ki, qısa nəticələr hazırlasın; qərarlar sizdə qalır."
+   },
+   "features": {
+    "ru": [
+     "Краткие выводы по отчёту",
+     "Поиск отклонений",
+     "Ответы на вопросы по данным",
+     "Проверка выводов человеком"
+    ],
+    "en": [
+     "Short report summaries",
+     "Deviation detection",
+     "Answers to data questions",
+     "Human review of conclusions"
+    ],
+    "az": [
+     "Hesabat üzrə qısa nəticələr",
+     "Kənarlaşmaların axtarışı",
+     "Məlumatlar üzrə suallara cavab",
+     "Nəticələrin insan tərəfindən yoxlanması"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенный AI-анализ",
+     "Шаблон сводки",
+     "Инструкция"
+    ],
+    "en": [
+     "Configured AI analysis",
+     "Summary template",
+     "Guide"
+    ],
+    "az": [
+     "Qurulmuş AI təhlili",
+     "Xülasə şablonu",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API",
+    "Google Sheets"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "horeca-intelligence"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "invoice-processing",
+   "category": "document-automation",
+   "order": 1,
+   "published": true,
+   "title": {
+    "ru": "Распознавание счетов и накладных",
+    "en": "Invoice processing",
+    "az": "Hesab-fakturaların tanınması"
+   },
+   "short": {
+    "ru": "Распознаём счета и накладные и заносим данные в таблицу.",
+    "en": "We read invoices and delivery notes and put the data into a spreadsheet.",
+    "az": "Hesab-fakturaları və qaimələri tanıyır, məlumatları cədvələ yazırıq."
+   },
+   "pain": {
+    "ru": "Бухгалтер вручную переписывает данные из сотен PDF и фото.",
+    "en": "An accountant retypes data from hundreds of PDFs and photos.",
+    "az": "Mühasib yüzlərlə PDF və şəkildən məlumatları əl ilə köçürür."
+   },
+   "solution": {
+    "ru": "Настраиваем APEXITE Invoice Parser: загрузка документа, извлечение реквизитов, запись в Google Sheets и поиск дублей.",
+    "en": "We set up APEXITE Invoice Parser: document upload, field extraction, Google Sheets registration and duplicate detection.",
+    "az": "APEXITE Invoice Parser-i qururuq: sənəd yükləmə, rekvizitlərin çıxarılması, Google Sheets-ə yazma və dublikat axtarışı."
+   },
+   "features": {
+    "ru": [
+     "Загрузка PDF и фото",
+     "Поставщик, номер, дата, валюта, сумма",
+     "Запись в Google Sheets",
+     "Поиск дублей и базовая проверка"
+    ],
+    "en": [
+     "PDF and photo upload",
+     "Supplier, number, date, currency, total",
+     "Google Sheets registration",
+     "Duplicate detection and basic checks"
+    ],
+    "az": [
+     "PDF və şəkil yükləmə",
+     "Təchizatçı, nömrə, tarix, valyuta, məbləğ",
+     "Google Sheets-ə yazma",
+     "Dublikat axtarışı və əsas yoxlama"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенный парсер",
+     "Таблица реестра",
+     "Инструкция"
+    ],
+    "en": [
+     "Configured parser",
+     "Register spreadsheet",
+     "Guide"
+    ],
+    "az": [
+     "Qurulmuş parser",
+     "Reyestr cədvəli",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "n8n",
+    "Google Sheets"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [
+    "invoice-parser"
+   ],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-reels",
+   "category": "ai-media-marketing",
+   "order": 1,
+   "published": true,
+   "title": {
+    "ru": "Производство AI-рилсов",
+    "en": "AI Reels production",
+    "az": "AI Reels hazırlanması"
+   },
+   "short": {
+    "ru": "Короткие вертикальные ролики для Instagram и TikTok с помощью AI.",
+    "en": "Short vertical videos for Instagram and TikTok made with AI.",
+    "az": "AI ilə Instagram və TikTok üçün qısa şaquli videolar."
+   },
+   "pain": {
+    "ru": "Нужен регулярный видеоконтент, а на съёмки нет времени и бюджета.",
+    "en": "You need regular video content but have no time or budget for shoots.",
+    "az": "Müntəzəm video kontent lazımdır, çəkilişə isə vaxt və büdcə yoxdur."
+   },
+   "solution": {
+    "ru": "Делаем рилсы 9:16 из реальных скриншотов, продукта и AI-визуалов. Без музыки и без сгенерированных персонажей с лицами; учитываем халяль-требования.",
+    "en": "We make 9:16 Reels from real screenshots, your product and AI visuals. No music and no generated characters with faces; halal requirements respected.",
+    "az": "Real ekran görüntüləri, məhsul və AI vizuallarından 9:16 Reels hazırlayırıq. Musiqisiz və üzlü personajlarsız; halal tələblərinə riayət edirik."
+   },
+   "features": {
+    "ru": [
+     "Сценарий и раскадровка",
+     "Формат 9:16",
+     "Субтитры и озвучка по запросу",
+     "Без музыки и без лиц"
+    ],
+    "en": [
+     "Script and storyboard",
+     "9:16 format",
+     "Subtitles and voice-over on request",
+     "No music, no faces"
+    ],
+    "az": [
+     "Ssenari və kadr planı",
+     "9:16 format",
+     "Tələbə görə subtitr və səsləndirmə",
+     "Musiqisiz, üzsüz"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Готовые ролики",
+     "Обложки",
+     "Тексты к публикациям"
+    ],
+    "en": [
+     "Finished videos",
+     "Covers",
+     "Post captions"
+    ],
+    "az": [
+     "Hazır videolar",
+     "Üz qabıqları",
+     "Paylaşım mətnləri"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "ElevenLabs",
+    "FFmpeg"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "advertising-videos",
+   "category": "ai-media-marketing",
+   "order": 2,
+   "published": true,
+   "title": {
+    "ru": "Рекламные видео",
+    "en": "Advertising videos",
+    "az": "Reklam videoları"
+   },
+   "short": {
+    "ru": "Рекламные ролики для таргета и сайта.",
+    "en": "Advertising videos for paid social and your website.",
+    "az": "Target reklam və sayt üçün reklam videoları."
+   },
+   "pain": {
+    "ru": "Реклама без видео проигрывает, а продакшн дорогой и долгий.",
+    "en": "Ads without video underperform, and production is slow and expensive.",
+    "az": "Videosuz reklam uduzur, istehsal isə baha və uzundur."
+   },
+   "solution": {
+    "ru": "Готовим рекламные видео с понятным предложением и призывом к действию в нужных форматах.",
+    "en": "We produce ad videos with a clear offer and call to action in the formats you need.",
+    "az": "Aydın təklif və çağırışla lazımi formatlarda reklam videoları hazırlayırıq."
+   },
+   "features": {
+    "ru": [
+     "Ролики под площадки",
+     "Несколько вариантов для тестов",
+     "Текст на экране",
+     "Без музыки и без лиц"
+    ],
+    "en": [
+     "Videos for each platform",
+     "Several variants for testing",
+     "On-screen text",
+     "No music, no faces"
+    ],
+    "az": [
+     "Platformalara uyğun videolar",
+     "Test üçün bir neçə variant",
+     "Ekranda mətn",
+     "Musiqisiz, üzsüz"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Рекламные ролики",
+     "Варианты форматов",
+     "Тексты объявлений"
+    ],
+    "en": [
+     "Ad videos",
+     "Format variants",
+     "Ad copy"
+    ],
+    "az": [
+     "Reklam videoları",
+     "Format variantları",
+     "Elan mətnləri"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "ElevenLabs",
+    "FFmpeg"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-visuals",
+   "category": "ai-media-marketing",
+   "order": 3,
+   "published": true,
+   "title": {
+    "ru": "AI-визуалы",
+    "en": "AI visuals",
+    "az": "AI vizuallar"
+   },
+   "short": {
+    "ru": "Изображения для сайта, соцсетей и рекламы с помощью AI.",
+    "en": "Images for your website, social media and ads made with AI.",
+    "az": "AI ilə sayt, sosial şəbəkə və reklam üçün şəkillər."
+   },
+   "pain": {
+    "ru": "Стоковые фото выглядят шаблонно, а съёмка не всегда возможна.",
+    "en": "Stock photos look generic, and a photo shoot isn't always possible.",
+    "az": "Stok fotolar şablon görünür, çəkiliş isə həmişə mümkün deyil."
+   },
+   "solution": {
+    "ru": "Генерируем и дорабатываем визуалы в стиле бренда, предпочтительно без лиц.",
+    "en": "We generate and refine on-brand visuals, preferably without faces.",
+    "az": "Brend üslubunda, mümkün qədər üzsüz vizuallar yaradır və təkmilləşdiririk."
+   },
+   "features": {
+    "ru": [
+     "Визуалы в стиле бренда",
+     "Предметные и интерьерные сцены",
+     "Без лиц по умолчанию",
+     "Адаптация под форматы"
+    ],
+    "en": [
+     "On-brand visuals",
+     "Product and interior scenes",
+     "No faces by default",
+     "Adapted to each format"
+    ],
+    "az": [
+     "Brend üslubunda vizuallar",
+     "Məhsul və interyer səhnələri",
+     "Defolt olaraq üzsüz",
+     "Formatlara uyğunlaşdırma"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Набор изображений",
+     "Исходники в нужных размерах",
+     "Описание стиля"
+    ],
+    "en": [
+     "Image set",
+     "Files in required sizes",
+     "Style notes"
+    ],
+    "az": [
+     "Şəkil dəsti",
+     "Lazımi ölçülərdə fayllar",
+     "Üslub təsviri"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "Image generation"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "social-media-content",
+   "category": "ai-media-marketing",
+   "order": 4,
+   "published": true,
+   "title": {
+    "ru": "Контент для соцсетей",
+    "en": "Social media content",
+    "az": "Sosial media kontenti"
+   },
+   "short": {
+    "ru": "Посты, карусели и сторис для ваших соцсетей.",
+    "en": "Posts, carousels and stories for your social accounts.",
+    "az": "Sosial şəbəkələriniz üçün postlar, karusellər və storilər."
+   },
+   "pain": {
+    "ru": "Соцсети ведутся от случая к случаю, и аккаунт выглядит заброшенным.",
+    "en": "Social media is posted sporadically, and the account looks abandoned.",
+    "az": "Sosial şəbəkələr arabir aparılır, hesab tərk edilmiş görünür."
+   },
+   "solution": {
+    "ru": "Готовим контент по плану: тексты, визуалы и карусели в едином стиле.",
+    "en": "We prepare planned content: copy, visuals and carousels in one consistent style.",
+    "az": "Plan üzrə kontent hazırlayırıq: vahid üslubda mətnlər, vizuallar və karusellər."
+   },
+   "features": {
+    "ru": [
+     "Посты и карусели",
+     "Сторис",
+     "Единый визуальный стиль",
+     "Тексты на RU/AZ/EN"
+    ],
+    "en": [
+     "Posts and carousels",
+     "Stories",
+     "Consistent visual style",
+     "Copy in RU/AZ/EN"
+    ],
+    "az": [
+     "Postlar və karusellər",
+     "Storilər",
+     "Vahid vizual üslub",
+     "RU/AZ/EN mətnlər"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Пакет публикаций",
+     "Визуальные шаблоны",
+     "График публикаций"
+    ],
+    "en": [
+     "Post package",
+     "Visual templates",
+     "Posting schedule"
+    ],
+    "az": [
+     "Paylaşımlar paketi",
+     "Vizual şablonlar",
+     "Paylaşım qrafiki"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "Canva",
+    "Metricool"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "marketing-copy",
+   "category": "ai-media-marketing",
+   "order": 5,
+   "published": true,
+   "title": {
+    "ru": "Маркетинговые тексты",
+    "en": "Marketing copy",
+    "az": "Marketinq mətnləri"
+   },
+   "short": {
+    "ru": "Тексты для сайта, рекламы, рассылок и коммерческих предложений.",
+    "en": "Copy for websites, ads, newsletters and sales proposals.",
+    "az": "Sayt, reklam, rassılka və kommersiya təklifləri üçün mətnlər."
+   },
+   "pain": {
+    "ru": "Тексты описывают компанию, а не выгоду для клиента, и не продают.",
+    "en": "Your copy describes the company, not the customer benefit, and doesn't sell.",
+    "az": "Mətnlər müştəri faydasını deyil, şirkəti təsvir edir və satmır."
+   },
+   "solution": {
+    "ru": "Пишем тексты от проблемы клиента к решению, без преувеличений и выдуманных цифр.",
+    "en": "We write from the customer's problem to the solution, without exaggeration or made-up numbers.",
+    "az": "Müştərinin problemindən həllə doğru, şişirtmədən və uydurma rəqəmlərsiz yazırıq."
+   },
+   "features": {
+    "ru": [
+     "Тексты для сайта и лендингов",
+     "Рекламные объявления",
+     "Коммерческие предложения",
+     "Три языка"
+    ],
+    "en": [
+     "Website and landing page copy",
+     "Ad copy",
+     "Sales proposals",
+     "Three languages"
+    ],
+    "az": [
+     "Sayt və lendinq mətnləri",
+     "Reklam elanları",
+     "Kommersiya təklifləri",
+     "Üç dil"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Готовые тексты",
+     "Варианты заголовков",
+     "Глоссарий бренда"
+    ],
+    "en": [
+     "Finished copy",
+     "Headline variants",
+     "Brand glossary"
+    ],
+    "az": [
+     "Hazır mətnlər",
+     "Başlıq variantları",
+     "Brend lüğəti"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "creative-concepts",
+   "category": "ai-media-marketing",
+   "order": 6,
+   "published": true,
+   "title": {
+    "ru": "Креативные концепции",
+    "en": "Creative concepts",
+    "az": "Kreativ konsepsiyalar"
+   },
+   "short": {
+    "ru": "Идеи кампаний и визуальные концепции для бренда.",
+    "en": "Campaign ideas and visual concepts for your brand.",
+    "az": "Brend üçün kampaniya ideyaları və vizual konsepsiyalar."
+   },
+   "pain": {
+    "ru": "Реклама похожа на конкурентов, и её не запоминают.",
+    "en": "Your ads look like your competitors' and aren't remembered.",
+    "az": "Reklam rəqiblərinkinə bənzəyir və yadda qalmır."
+   },
+   "solution": {
+    "ru": "Предлагаем несколько концепций с примерами, вы выбираете, мы доводим до материалов.",
+    "en": "We propose several concepts with examples; you choose, and we develop it into materials.",
+    "az": "Nümunələrlə bir neçə konsepsiya təklif edirik, siz seçirsiniz, biz materiallara çeviririk."
+   },
+   "features": {
+    "ru": [
+     "Несколько концепций",
+     "Примеры визуалов",
+     "Ключевые сообщения",
+     "Учёт халяль-требований"
+    ],
+    "en": [
+     "Several concepts",
+     "Sample visuals",
+     "Key messages",
+     "Halal requirements respected"
+    ],
+    "az": [
+     "Bir neçə konsepsiya",
+     "Vizual nümunələri",
+     "Əsas mesajlar",
+     "Halal tələblərinə riayət"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Презентация концепций",
+     "Выбранная концепция в деталях",
+     "Примеры материалов"
+    ],
+    "en": [
+     "Concept presentation",
+     "Chosen concept in detail",
+     "Sample materials"
+    ],
+    "az": [
+     "Konsepsiyaların təqdimatı",
+     "Seçilmiş konsepsiya detallı",
+     "Material nümunələri"
+    ]
+   },
+   "technologies": [
+    "Gemini"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "presentation-design",
+   "category": "ai-media-marketing",
+   "order": 7,
+   "published": true,
+   "title": {
+    "ru": "Дизайн презентаций",
+    "en": "Presentation design",
+    "az": "Təqdimat dizaynı"
+   },
+   "short": {
+    "ru": "Презентации для продаж, инвесторов и партнёров.",
+    "en": "Presentations for sales, investors and partners.",
+    "az": "Satış, investorlar və tərəfdaşlar üçün təqdimatlar."
+   },
+   "pain": {
+    "ru": "Презентация перегружена текстом, и главное в ней теряется.",
+    "en": "The deck is overloaded with text, and the key point gets lost.",
+    "az": "Təqdimat mətnlə yüklənib, əsas fikir itir."
+   },
+   "solution": {
+    "ru": "Выстраиваем структуру, сокращаем текст и оформляем слайды в стиле бренда.",
+    "en": "We build the structure, cut the text and design on-brand slides.",
+    "az": "Strukturu qurur, mətni qısaldır və slaydları brend üslubunda tərtib edirik."
+   },
+   "features": {
+    "ru": [
+     "Структура и сторителлинг",
+     "Дизайн слайдов",
+     "Графики и схемы",
+     "Редактируемый файл"
+    ],
+    "en": [
+     "Structure and storytelling",
+     "Slide design",
+     "Charts and diagrams",
+     "Editable file"
+    ],
+    "az": [
+     "Struktur və hekayə",
+     "Slayd dizaynı",
+     "Qrafiklər və sxemlər",
+     "Redaktə olunan fayl"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Презентация",
+     "Шаблон для будущих слайдов",
+     "PDF-версия"
+    ],
+    "en": [
+     "Presentation",
+     "Template for future slides",
+     "PDF version"
+    ],
+    "az": [
+     "Təqdimat",
+     "Gələcək slaydlar üçün şablon",
+     "PDF versiya"
+    ]
+   },
+   "technologies": [
+    "PowerPoint",
+    "Google Slides",
+    "Canva"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "content-planning",
+   "category": "ai-media-marketing",
+   "order": 8,
+   "published": true,
+   "title": {
+    "ru": "Контент-план",
+    "en": "Content planning",
+    "az": "Kontent planı"
+   },
+   "short": {
+    "ru": "Контент-план на месяц с темами, форматами и датами.",
+    "en": "A monthly content plan with topics, formats and dates.",
+    "az": "Mövzular, formatlar və tarixlərlə aylıq kontent planı."
+   },
+   "pain": {
+    "ru": "Публикации придумываются в последний момент, и нет системы.",
+    "en": "Posts are invented at the last minute, with no system.",
+    "az": "Paylaşımlar son anda düşünülür, sistem yoxdur."
+   },
+   "solution": {
+    "ru": "Составляем план по целям бизнеса: темы, рубрики, форматы и график.",
+    "en": "We build a plan around business goals: topics, rubrics, formats and a schedule.",
+    "az": "Biznes məqsədlərinə görə plan qururuq: mövzular, rubrikalar, formatlar və qrafik."
+   },
+   "features": {
+    "ru": [
+     "Рубрики и темы",
+     "Форматы под площадки",
+     "График публикаций",
+     "Связь с целями бизнеса"
+    ],
+    "en": [
+     "Rubrics and topics",
+     "Formats for each platform",
+     "Posting schedule",
+     "Tied to business goals"
+    ],
+    "az": [
+     "Rubrikalar və mövzular",
+     "Platformalara uyğun formatlar",
+     "Paylaşım qrafiki",
+     "Biznes məqsədləri ilə əlaqə"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Контент-план",
+     "Шаблон таблицы",
+     "Рекомендации"
+    ],
+    "en": [
+     "Content plan",
+     "Spreadsheet template",
+     "Recommendations"
+    ],
+    "az": [
+     "Kontent planı",
+     "Cədvəl şablonu",
+     "Tövsiyələr"
+    ]
+   },
+   "technologies": [
+    "Google Sheets",
+    "Metricool"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "social-media-automation",
+   "category": "ai-media-marketing",
+   "order": 9,
+   "published": true,
+   "title": {
+    "ru": "Автоматизация соцсетей",
+    "en": "Social media automation",
+    "az": "Sosial mediada avtomatlaşdırma"
+   },
+   "short": {
+    "ru": "Планирование и публикация контента по расписанию.",
+    "en": "Scheduling and publishing content on a timetable.",
+    "az": "Kontentin cədvəl üzrə planlaşdırılması və paylaşılması."
+   },
+   "pain": {
+    "ru": "Публиковать вручную каждый день отнимает время.",
+    "en": "Posting by hand every day takes time.",
+    "az": "Hər gün əl ilə paylaşmaq vaxt aparır."
+   },
+   "solution": {
+    "ru": "Настраиваем отложенный постинг и сбор статистики; публикации уходят только после вашего одобрения.",
+    "en": "We set up scheduled posting and stats collection; posts go out only after your approval.",
+    "az": "Təxirə salınmış paylaşım və statistika toplanmasını qururuq; paylaşımlar yalnız təsdiqinizdən sonra gedir."
+   },
+   "features": {
+    "ru": [
+     "Отложенные публикации",
+     "Одобрение перед публикацией",
+     "Сбор статистики",
+     "Напоминания"
+    ],
+    "en": [
+     "Scheduled posts",
+     "Approval before publishing",
+     "Stats collection",
+     "Reminders"
+    ],
+    "az": [
+     "Təxirə salınmış paylaşımlar",
+     "Paylaşımdan əvvəl təsdiq",
+     "Statistika toplanması",
+     "Xatırlatmalar"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенный постинг",
+     "Шаблон согласования",
+     "Инструкция"
+    ],
+    "en": [
+     "Configured posting",
+     "Approval template",
+     "Guide"
+    ],
+    "az": [
+     "Qurulmuş paylaşım",
+     "Təsdiq şablonu",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "Metricool",
+    "n8n",
+    "Google Sheets"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "marketing-analytics",
+   "category": "ai-media-marketing",
+   "order": 10,
+   "published": true,
+   "title": {
+    "ru": "Маркетинговая аналитика",
+    "en": "Marketing analytics",
+    "az": "Marketinq analitikası"
+   },
+   "short": {
+    "ru": "Понимаем, какие каналы приводят заявки.",
+    "en": "Understanding which channels bring in requests.",
+    "az": "Hansı kanalların müraciət gətirdiyini anlayırıq."
+   },
+   "pain": {
+    "ru": "Деньги на рекламу тратятся, но непонятно, что работает.",
+    "en": "Money is spent on ads, but it's unclear what works.",
+    "az": "Reklama pul xərclənir, amma nəyin işlədiyi aydın deyil."
+   },
+   "solution": {
+    "ru": "Настраиваем учёт источников и UTM, собираем отчёт по каналам и заявкам.",
+    "en": "We set up source and UTM tracking and build a report by channel and request.",
+    "az": "Mənbə və UTM uçotunu qurur, kanallar və müraciətlər üzrə hesabat toplayırıq."
+   },
+   "features": {
+    "ru": [
+     "UTM-разметка",
+     "Учёт источника в заявках",
+     "Отчёт по каналам",
+     "Рекомендации"
+    ],
+    "en": [
+     "UTM tagging",
+     "Source recorded with requests",
+     "Channel report",
+     "Recommendations"
+    ],
+    "az": [
+     "UTM nişanlanması",
+     "Müraciətlərdə mənbə uçotu",
+     "Kanallar üzrə hesabat",
+     "Tövsiyələr"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенная аналитика",
+     "Отчёт",
+     "Инструкция по UTM"
+    ],
+    "en": [
+     "Configured analytics",
+     "Report",
+     "UTM guide"
+    ],
+    "az": [
+     "Qurulmuş analitika",
+     "Hesabat",
+     "UTM təlimatı"
+    ]
+   },
+   "technologies": [
+    "Google Analytics",
+    "Metricool",
+    "Google Sheets"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-workflow-maintenance",
+   "category": "maintenance-consulting",
+   "order": 1,
+   "published": true,
+   "title": {
+    "ru": "Поддержка AI-процессов",
+    "en": "AI workflow maintenance",
+    "az": "AI proseslərinə dəstək"
+   },
+   "short": {
+    "ru": "Поддерживаем ваши AI-процессы в рабочем состоянии.",
+    "en": "We keep your AI workflows running.",
+    "az": "AI proseslərinizi işlək vəziyyətdə saxlayırıq."
+   },
+   "pain": {
+    "ru": "AI-процессы ломаются из-за изменений в сервисах и моделях, а исправлять некому.",
+    "en": "AI workflows break when services and models change, and nobody is there to fix them.",
+    "az": "Xidmət və modellər dəyişəndə AI prosesləri sınır, düzəldən yoxdur."
+   },
+   "solution": {
+    "ru": "Следим за работой, исправляем сбои и обновляем процессы по мере изменений.",
+    "en": "We monitor, fix failures and update workflows as things change.",
+    "az": "İşi izləyir, nasazlıqları düzəldir və prosesləri dəyişikliklərə uyğun yeniləyirik."
+   },
+   "features": {
+    "ru": [
+     "Регулярная проверка",
+     "Исправление сбоев",
+     "Обновление промптов",
+     "Отчёт о работе"
+    ],
+    "en": [
+     "Regular checks",
+     "Failure fixes",
+     "Prompt updates",
+     "Work report"
+    ],
+    "az": [
+     "Müntəzəm yoxlama",
+     "Nasazlıqların düzəldilməsi",
+     "Promptların yenilənməsi",
+     "İş hesabatı"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Договорённость об объёме поддержки",
+     "Журнал работ",
+     "Ежемесячный отчёт"
+    ],
+    "en": [
+     "Agreed support scope",
+     "Work log",
+     "Monthly report"
+    ],
+    "az": [
+     "Dəstək həcmi üzrə razılaşma",
+     "İş jurnalı",
+     "Aylıq hesabat"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Gemini",
+    "OpenAI API"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "n8n-maintenance",
+   "category": "maintenance-consulting",
+   "order": 2,
+   "published": true,
+   "title": {
+    "ru": "Поддержка n8n",
+    "en": "n8n maintenance",
+    "az": "n8n dəstəyi"
+   },
+   "short": {
+    "ru": "Поддержка и обновление вашего n8n.",
+    "en": "Support and updates for your n8n.",
+    "az": "n8n-inizə dəstək və yeniləmə."
+   },
+   "pain": {
+    "ru": "n8n работает на старой версии, сценарии падают, резервных копий нет.",
+    "en": "n8n runs an old version, workflows fail and there are no backups.",
+    "az": "n8n köhnə versiyada işləyir, ssenarilər çökür, ehtiyat nüsxə yoxdur."
+   },
+   "solution": {
+    "ru": "Обновляем n8n, проверяем сценарии, настраиваем резервные копии и мониторинг. Изменения на рабочем сервере — только с вашего согласия.",
+    "en": "We update n8n, check workflows and set up backups and monitoring. Production changes only with your consent.",
+    "az": "n8n-i yeniləyir, ssenariləri yoxlayır, ehtiyat nüsxə və monitorinq qururuq. İşçi serverdə dəyişiklik yalnız razılığınızla."
+   },
+   "features": {
+    "ru": [
+     "Обновление версии",
+     "Проверка сценариев",
+     "Резервные копии",
+     "Мониторинг"
+    ],
+    "en": [
+     "Version updates",
+     "Workflow checks",
+     "Backups",
+     "Monitoring"
+    ],
+    "az": [
+     "Versiyanın yenilənməsi",
+     "Ssenarilərin yoxlanması",
+     "Ehtiyat nüsxələr",
+     "Monitorinq"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Отчёт о состоянии",
+     "План обновлений",
+     "Журнал работ"
+    ],
+    "en": [
+     "Health report",
+     "Update plan",
+     "Work log"
+    ],
+    "az": [
+     "Vəziyyət hesabatı",
+     "Yeniləmə planı",
+     "İş jurnalı"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Docker"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "make-maintenance",
+   "category": "maintenance-consulting",
+   "order": 3,
+   "published": true,
+   "title": {
+    "ru": "Поддержка Make",
+    "en": "Make maintenance",
+    "az": "Make dəstəyi"
+   },
+   "short": {
+    "ru": "Поддержка сценариев Make.",
+    "en": "Support for Make scenarios.",
+    "az": "Make ssenarilərinə dəstək."
+   },
+   "pain": {
+    "ru": "Сценарии Make останавливаются с ошибками, а лимит операций быстро заканчивается.",
+    "en": "Make scenarios stop with errors, and the operation limit runs out fast.",
+    "az": "Make ssenariləri xətalarla dayanır, əməliyyat limiti tez bitir."
+   },
+   "solution": {
+    "ru": "Разбираем ошибки, оптимизируем сценарии и следим за их работой.",
+    "en": "We fix errors, optimise scenarios and monitor them.",
+    "az": "Xətaları təhlil edir, ssenariləri optimallaşdırır və işini izləyirik."
+   },
+   "features": {
+    "ru": [
+     "Разбор ошибок",
+     "Оптимизация операций",
+     "Проверка подключений",
+     "Отчёт"
+    ],
+    "en": [
+     "Error triage",
+     "Operation optimisation",
+     "Connection checks",
+     "Report"
+    ],
+    "az": [
+     "Xətaların təhlili",
+     "Əməliyyatların optimallaşdırılması",
+     "Qoşulmaların yoxlanması",
+     "Hesabat"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Журнал работ",
+     "Рекомендации",
+     "Ежемесячный отчёт"
+    ],
+    "en": [
+     "Work log",
+     "Recommendations",
+     "Monthly report"
+    ],
+    "az": [
+     "İş jurnalı",
+     "Tövsiyələr",
+     "Aylıq hesabat"
+    ]
+   },
+   "technologies": [
+    "Make"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "api-monitoring",
+   "category": "maintenance-consulting",
+   "order": 4,
+   "published": true,
+   "title": {
+    "ru": "Мониторинг API",
+    "en": "API monitoring",
+    "az": "API monitorinqi"
+   },
+   "short": {
+    "ru": "Мониторинг доступности и ошибок ваших API и интеграций.",
+    "en": "Availability and error monitoring for your APIs and integrations.",
+    "az": "API və inteqrasiyalarınızın əlçatanlıq və xəta monitorinqi."
+   },
+   "pain": {
+    "ru": "О падении API узнают от клиентов.",
+    "en": "You hear about API outages from customers.",
+    "az": "API-nin çökməsini müştərilərdən öyrənirlər."
+   },
+   "solution": {
+    "ru": "Настраиваем проверки, оповещения и журнал инцидентов.",
+    "en": "We set up checks, alerts and an incident log.",
+    "az": "Yoxlamalar, bildirişlər və insident jurnalı qururuq."
+   },
+   "features": {
+    "ru": [
+     "Проверки доступности",
+     "Оповещения о сбоях",
+     "Журнал инцидентов",
+     "Отчёт"
+    ],
+    "en": [
+     "Availability checks",
+     "Failure alerts",
+     "Incident log",
+     "Report"
+    ],
+    "az": [
+     "Əlçatanlıq yoxlamaları",
+     "Nasazlıq bildirişləri",
+     "İnsident jurnalı",
+     "Hesabat"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Настроенный мониторинг",
+     "Правила оповещений",
+     "Инструкция"
+    ],
+    "en": [
+     "Configured monitoring",
+     "Alert rules",
+     "Guide"
+    ],
+    "az": [
+     "Qurulmuş monitorinq",
+     "Bildiriş qaydaları",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Cloudflare",
+    "Telegram"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-model-migration",
+   "category": "maintenance-consulting",
+   "order": 5,
+   "published": true,
+   "title": {
+    "ru": "Миграция AI-моделей",
+    "en": "AI model migration",
+    "az": "AI modellərinin miqrasiyası"
+   },
+   "short": {
+    "ru": "Переводим процессы на новые AI-модели без потери качества.",
+    "en": "We move workflows to new AI models without losing quality.",
+    "az": "Prosesləri keyfiyyət itirmədən yeni AI modellərinə keçiririk."
+   },
+   "pain": {
+    "ru": "Модель устарела или подорожала, а переход может сломать процесс.",
+    "en": "A model is outdated or more expensive, and switching could break the workflow.",
+    "az": "Model köhnəlib və ya bahalaşıb, keçid isə prosesi poza bilər."
+   },
+   "solution": {
+    "ru": "Сравниваем модели на ваших примерах, адаптируем промпты и переключаем поэтапно.",
+    "en": "We compare models on your examples, adapt prompts and switch over in stages.",
+    "az": "Modelləri nümunələrinizdə müqayisə edir, promptları uyğunlaşdırır və mərhələlərlə keçiririk."
+   },
+   "features": {
+    "ru": [
+     "Сравнение на ваших примерах",
+     "Адаптация промптов",
+     "Поэтапное переключение",
+     "Возможность отката"
+    ],
+    "en": [
+     "Comparison on your examples",
+     "Prompt adaptation",
+     "Staged switchover",
+     "Rollback option"
+    ],
+    "az": [
+     "Nümunələrinizdə müqayisə",
+     "Promptların uyğunlaşdırılması",
+     "Mərhələli keçid",
+     "Geri qaytarma imkanı"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Отчёт о сравнении",
+     "Обновлённые процессы",
+     "План отката"
+    ],
+    "en": [
+     "Comparison report",
+     "Updated workflows",
+     "Rollback plan"
+    ],
+    "az": [
+     "Müqayisə hesabatı",
+     "Yenilənmiş proseslər",
+     "Geri qaytarma planı"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API",
+    "Ollama"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "error-diagnosis",
+   "category": "maintenance-consulting",
+   "order": 6,
+   "published": true,
+   "title": {
+    "ru": "Диагностика ошибок",
+    "en": "Error diagnosis",
+    "az": "Xətaların diaqnostikası"
+   },
+   "short": {
+    "ru": "Находим причину сбоя в автоматизации или интеграции.",
+    "en": "We find the cause of a failure in an automation or integration.",
+    "az": "Avtomatlaşdırma və ya inteqrasiyada nasazlığın səbəbini tapırıq."
+   },
+   "pain": {
+    "ru": "Что-то сломалось, и непонятно где.",
+    "en": "Something broke, and it's unclear where.",
+    "az": "Nəsə sınıb və harada olduğu aydın deyil."
+   },
+   "solution": {
+    "ru": "Разбираем журналы и данные, находим причину и предлагаем исправление.",
+    "en": "We review logs and data, find the cause and propose a fix.",
+    "az": "Jurnalları və məlumatları təhlil edir, səbəbi tapır və düzəliş təklif edirik."
+   },
+   "features": {
+    "ru": [
+     "Анализ журналов",
+     "Воспроизведение ошибки",
+     "Исправление",
+     "Рекомендации от повторения"
+    ],
+    "en": [
+     "Log analysis",
+     "Reproducing the error",
+     "Fix",
+     "Prevention recommendations"
+    ],
+    "az": [
+     "Jurnalların təhlili",
+     "Xətanın təkrar yaradılması",
+     "Düzəliş",
+     "Təkrarlanmaya qarşı tövsiyələr"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Отчёт о причине",
+     "Исправление",
+     "Рекомендации"
+    ],
+    "en": [
+     "Root-cause report",
+     "Fix",
+     "Recommendations"
+    ],
+    "az": [
+     "Səbəb hesabatı",
+     "Düzəliş",
+     "Tövsiyələr"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Make",
+    "API"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "workflow-optimization",
+   "category": "maintenance-consulting",
+   "order": 7,
+   "published": true,
+   "title": {
+    "ru": "Оптимизация процессов",
+    "en": "Workflow optimization",
+    "az": "Proseslərin optimallaşdırılması"
+   },
+   "short": {
+    "ru": "Ускоряем и упрощаем существующие процессы.",
+    "en": "We make existing workflows faster and simpler.",
+    "az": "Mövcud prosesləri sürətləndirir və sadələşdiririk."
+   },
+   "pain": {
+    "ru": "Процессы работают медленно, дорого или слишком сложно устроены.",
+    "en": "Workflows are slow, expensive or overly complex.",
+    "az": "Proseslər yavaş, baha və ya çox mürəkkəb işləyir."
+   },
+   "solution": {
+    "ru": "Анализируем процесс, убираем лишние шаги и снижаем расход операций и API.",
+    "en": "We analyse the workflow, remove extra steps and cut operation and API usage.",
+    "az": "Prosesi təhlil edir, artıq addımları çıxarır və əməliyyat/API sərfini azaldırıq."
+   },
+   "features": {
+    "ru": [
+     "Анализ узких мест",
+     "Удаление лишних шагов",
+     "Снижение расходов на API",
+     "Документация"
+    ],
+    "en": [
+     "Bottleneck analysis",
+     "Removing extra steps",
+     "Lower API spend",
+     "Documentation"
+    ],
+    "az": [
+     "Dar yerlərin təhlili",
+     "Artıq addımların çıxarılması",
+     "API xərclərinin azaldılması",
+     "Sənədləşmə"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Оптимизированный процесс",
+     "Отчёт до и после",
+     "Рекомендации"
+    ],
+    "en": [
+     "Optimised workflow",
+     "Before/after report",
+     "Recommendations"
+    ],
+    "az": [
+     "Optimallaşdırılmış proses",
+     "Əvvəl/sonra hesabatı",
+     "Tövsiyələr"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Make",
+    "API"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "backup-recovery-planning",
+   "category": "maintenance-consulting",
+   "order": 8,
+   "published": true,
+   "title": {
+    "ru": "План резервного копирования и восстановления",
+    "en": "Backup and recovery planning",
+    "az": "Ehtiyat nüsxə və bərpa planı"
+   },
+   "short": {
+    "ru": "План резервного копирования и восстановления для ваших процессов и данных.",
+    "en": "A backup and recovery plan for your workflows and data.",
+    "az": "Proses və məlumatlarınız üçün ehtiyat nüsxə və bərpa planı."
+   },
+   "pain": {
+    "ru": "Если сервер или сервис упадёт, неизвестно, как всё восстановить.",
+    "en": "If a server or service goes down, nobody knows how to restore everything.",
+    "az": "Server və ya xidmət çöksə, hər şeyi necə bərpa etmək bilinmir."
+   },
+   "solution": {
+    "ru": "Описываем, что и где хранится, настраиваем копии и проверяем восстановление.",
+    "en": "We document what is stored where, set up backups and test recovery.",
+    "az": "Nəyin harada saxlandığını təsvir edir, nüsxələr qurur və bərpanı yoxlayırıq."
+   },
+   "features": {
+    "ru": [
+     "Опись данных и процессов",
+     "Регулярные резервные копии",
+     "Проверка восстановления",
+     "Пошаговая инструкция"
+    ],
+    "en": [
+     "Inventory of data and workflows",
+     "Regular backups",
+     "Recovery test",
+     "Step-by-step guide"
+    ],
+    "az": [
+     "Məlumat və proseslərin siyahısı",
+     "Müntəzəm ehtiyat nüsxələr",
+     "Bərpanın yoxlanması",
+     "Addım-addım təlimat"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "План восстановления",
+     "Настроенные копии",
+     "Инструкция"
+    ],
+    "en": [
+     "Recovery plan",
+     "Configured backups",
+     "Guide"
+    ],
+    "az": [
+     "Bərpa planı",
+     "Qurulmuş nüsxələr",
+     "Təlimat"
+    ]
+   },
+   "technologies": [
+    "n8n",
+    "Google Drive",
+    "Cloudflare"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "ai-implementation-consulting",
+   "category": "maintenance-consulting",
+   "order": 9,
+   "published": true,
+   "title": {
+    "ru": "Консалтинг по внедрению AI",
+    "en": "AI implementation consulting",
+    "az": "AI tətbiqi üzrə konsaltinq"
+   },
+   "short": {
+    "ru": "Помогаем решить, где AI действительно полезен в вашем бизнесе.",
+    "en": "We help you decide where AI is genuinely useful in your business.",
+    "az": "Biznesinizdə AI-ın həqiqətən harada faydalı olduğunu müəyyən etməyə kömək edirik."
+   },
+   "pain": {
+    "ru": "Про AI много шума, и непонятно, с чего начать и стоит ли.",
+    "en": "There's a lot of AI hype, and it's unclear where to start or whether it's worth it.",
+    "az": "AI barədə çox səs-küy var, haradan başlamaq və dəyərmi — aydın deyil."
+   },
+   "solution": {
+    "ru": "Разбираем процессы, оцениваем реалистичность и предлагаем план с первыми шагами.",
+    "en": "We review your processes, assess feasibility and propose a plan with first steps.",
+    "az": "Prosesləri təhlil edir, reallığı qiymətləndirir və ilk addımlarla plan təklif edirik."
+   },
+   "features": {
+    "ru": [
+     "Разбор процессов",
+     "Оценка применимости AI",
+     "Риски и ограничения",
+     "План внедрения"
+    ],
+    "en": [
+     "Process review",
+     "AI applicability assessment",
+     "Risks and limits",
+     "Implementation plan"
+    ],
+    "az": [
+     "Proseslərin təhlili",
+     "AI tətbiqinin qiymətləndirilməsi",
+     "Risklər və məhdudiyyətlər",
+     "Tətbiq planı"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Отчёт с рекомендациями",
+     "Приоритеты",
+     "План первых шагов"
+    ],
+    "en": [
+     "Recommendations report",
+     "Priorities",
+     "First-steps plan"
+    ],
+    "az": [
+     "Tövsiyələr hesabatı",
+     "Prioritetlər",
+     "İlk addımlar planı"
+    ]
+   },
+   "technologies": [
+    "Gemini",
+    "OpenAI API",
+    "n8n"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  },
+  {
+   "slug": "technical-audits",
+   "category": "maintenance-consulting",
+   "order": 10,
+   "published": true,
+   "title": {
+    "ru": "Технический аудит",
+    "en": "Technical audits",
+    "az": "Texniki audit"
+   },
+   "short": {
+    "ru": "Технический аудит сайта, автоматизаций или интеграций.",
+    "en": "A technical audit of your website, automations or integrations.",
+    "az": "Sayt, avtomatlaşdırma və ya inteqrasiyaların texniki auditi."
+   },
+   "pain": {
+    "ru": "Непонятно, насколько надёжно и безопасно устроены ваши системы.",
+    "en": "It's unclear how reliable and secure your systems really are.",
+    "az": "Sistemlərinizin nə qədər etibarlı və təhlükəsiz qurulduğu aydın deyil."
+   },
+   "solution": {
+    "ru": "Проверяем архитектуру, безопасность, производительность и документацию, даём список проблем по приоритету.",
+    "en": "We review architecture, security, performance and documentation and give a prioritised issue list.",
+    "az": "Arxitektura, təhlükəsizlik, performans və sənədləşməni yoxlayır, prioritetli problem siyahısı veririk."
+   },
+   "features": {
+    "ru": [
+     "Проверка архитектуры",
+     "Безопасность и доступы",
+     "Производительность",
+     "Приоритизированный список проблем"
+    ],
+    "en": [
+     "Architecture review",
+     "Security and access",
+     "Performance",
+     "Prioritised issue list"
+    ],
+    "az": [
+     "Arxitekturanın yoxlanması",
+     "Təhlükəsizlik və girişlər",
+     "Performans",
+     "Prioritetli problem siyahısı"
+    ]
+   },
+   "deliverables": {
+    "ru": [
+     "Отчёт аудита",
+     "План исправлений",
+     "Разбор результатов на созвоне"
+    ],
+    "en": [
+     "Audit report",
+     "Fix plan",
+     "Results walkthrough call"
+    ],
+    "az": [
+     "Audit hesabatı",
+     "Düzəliş planı",
+     "Nəticələrin zəngdə izahı"
+    ]
+   },
+   "technologies": [
+    "Cloudflare",
+    "n8n",
+    "PageSpeed Insights"
+   ],
+   "timeline": {
+    "ru": "Срок оцениваем после короткого брифа и называем до начала работ.",
+    "en": "We estimate the timeline after a short brief and confirm it before work starts.",
+    "az": "Müddəti qısa brifdən sonra qiymətləndirir və işə başlamazdan əvvəl bildiririk."
+   },
+   "pricing": {
+    "mode": "quote",
+    "currency": "AZN",
+    "min": null,
+    "max": null,
+    "setup": null,
+    "monthly": null,
+    "apiCostsExtra": false,
+    "note": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   },
+   "relatedCases": [],
+   "faq": [],
+   "seo": {
+    "title": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    },
+    "description": {
+     "ru": "",
+     "en": "",
+     "az": ""
+    }
+   }
+  }
+ ]
+}

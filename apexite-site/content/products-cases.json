@@ -1,0 +1,455 @@
+{
+ "statusLabels": {
+  "production": {
+   "ru": "Работает у клиента",
+   "en": "In production",
+   "az": "İstifadədədir"
+  },
+  "prototype": {
+   "ru": "Рабочий прототип",
+   "en": "Working prototype",
+   "az": "İşlək prototip"
+  },
+  "demo": {
+   "ru": "Демо",
+   "en": "Demo",
+   "az": "Demo"
+  },
+  "pilot-demo": {
+   "ru": "Демо / пилот",
+   "en": "Demo / pilot",
+   "az": "Demo / pilot"
+  },
+  "concept": {
+   "ru": "Концепт MVP",
+   "en": "Concept MVP",
+   "az": "Konsept MVP"
+  },
+  "in-development": {
+   "ru": "В разработке",
+   "en": "In development",
+   "az": "Hazırlanır"
+  },
+  "internal": {
+   "ru": "Внутренний проект",
+   "en": "Internal project",
+   "az": "Daxili layihə"
+  },
+  "live": {
+   "ru": "Работает",
+   "en": "Live",
+   "az": "İşləkdir"
+  },
+  "offer": {
+   "ru": "Коммерческое предложение",
+   "en": "Commercial offer",
+   "az": "Kommersiya təklifi"
+  }
+ },
+ "products": [
+  {
+   "slug": "invoice-parser",
+   "title": {
+    "ru": "APEXITE Invoice Parser",
+    "en": "APEXITE Invoice Parser",
+    "az": "APEXITE Invoice Parser"
+   },
+   "status": "prototype",
+   "category": "document-automation",
+   "public": true,
+   "demoUrl": "",
+   "capabilities": {
+    "ru": [
+     "Загрузка PDF и изображений",
+     "Извлечение данных через Gemini",
+     "Распознавание поставщика",
+     "Номер, дата, валюта и сумма счёта",
+     "Запись в Google Sheets",
+     "Поиск дубликатов",
+     "Базовая проверка данных"
+    ],
+    "en": [
+     "PDF and image upload",
+     "Data extraction with Gemini",
+     "Supplier recognition",
+     "Invoice number, date, currency and total",
+     "Google Sheets registration",
+     "Duplicate detection",
+     "Basic validation"
+    ],
+    "az": [
+     "PDF və şəkil yükləmə",
+     "Gemini ilə məlumat çıxarılması",
+     "Təchizatçının tanınması",
+     "Hesabın nömrəsi, tarixi, valyutası və məbləği",
+     "Google Sheets-ə qeyd",
+     "Dublikatların aşkarlanması",
+     "Əsas yoxlama"
+    ]
+   },
+   "limits": {
+    "ru": "Интеграции с учётными системами пока нет.",
+    "en": "No accounting-system integration yet.",
+    "az": "Mühasibat sistemləri ilə inteqrasiya hələ yoxdur."
+   },
+   "packages": [
+    "Basic",
+    "Business",
+    "Custom Integration"
+   ],
+   "pricing": {
+    "mode": "quote"
+   },
+   "description": {
+    "ru": "Рабочий прототип распознавания счетов на Gemini с записью в Google Sheets и поиском дублей.",
+    "en": "Working prototype that reads invoices with Gemini, records them in Google Sheets and detects duplicates.",
+    "az": "Gemini ilə hesab-fakturaları tanıyan, Google Sheets-ə yazan və dublikatları tapan işlək prototip."
+   }
+  },
+  {
+   "slug": "horeca-intelligence",
+   "title": {
+    "ru": "HoReCa Intelligence",
+    "en": "HoReCa Intelligence",
+    "az": "HoReCa Intelligence"
+   },
+   "status": "pilot-demo",
+   "category": "business-intelligence",
+   "public": true,
+   "sources": [
+    "iiko",
+    "r_keeper",
+    "StoreHouse",
+    "1C",
+    "Excel",
+    "Google Sheets"
+   ],
+   "limits": {
+    "ru": "Архитектура и демо. Реальные интеграции с учётными системами и пилот у клиента ещё не подтверждены.",
+    "en": "Architecture and demo. Real integrations and a customer pilot are not confirmed yet.",
+    "az": "Arxitektura və demo. Real inteqrasiyalar və müştəri pilotu hələ təsdiqlənməyib."
+   },
+   "pricing": {
+    "mode": "quote"
+   },
+   "description": {
+    "ru": "Аналитика для ресторанов: архитектура и демо. Интеграции с iiko, r_keeper, StoreHouse и 1C ещё не реализованы.",
+    "en": "Restaurant analytics: architecture and demo. Integrations with iiko, r_keeper, StoreHouse and 1C are not implemented yet.",
+    "az": "Restoranlar üçün analitika: arxitektura və demo. iiko, r_keeper, StoreHouse və 1C inteqrasiyaları hələ hazır deyil."
+   }
+  },
+  {
+   "slug": "stock-monitor",
+   "title": {
+    "ru": "Stock Monitor",
+    "en": "Stock Monitor",
+    "az": "Stock Monitor"
+   },
+   "status": "prototype",
+   "category": "business-intelligence",
+   "public": true,
+   "capabilities": {
+    "ru": [
+     "Импорт CSV",
+     "Филиалы",
+     "Фильтры",
+     "Отчёт об ошибках",
+     "Экспорт"
+    ],
+    "en": [
+     "CSV import",
+     "Branches",
+     "Filters",
+     "Error reporting",
+     "Export"
+    ],
+    "az": [
+     "CSV idxalı",
+     "Filiallar",
+     "Filtrlər",
+     "Xəta hesabatı",
+     "İxrac"
+    ]
+   },
+   "limits": {
+    "ru": "Локально протестированный прототип. Реальные учётные и складские системы не подключены.",
+    "en": "Locally tested prototype. Real accounting and inventory systems are not connected.",
+    "az": "Lokal sınaqdan keçmiş prototip. Real uçot və anbar sistemləri qoşulmayıb."
+   },
+   "pricing": {
+    "mode": "quote"
+   },
+   "description": {
+    "ru": "Локально протестированный прототип: импорт CSV, филиалы, фильтры, отчёт об ошибках и экспорт.",
+    "en": "Locally tested prototype: CSV import, branches, filters, error reporting and export.",
+    "az": "Lokal sınaqdan keçmiş prototip: CSV idxalı, filiallar, filtrlər, xəta hesabatı və ixrac."
+   }
+  },
+  {
+   "slug": "payment-monitor",
+   "title": {
+    "ru": "Payment Monitor",
+    "en": "Payment Monitor",
+    "az": "Payment Monitor"
+   },
+   "status": "concept",
+   "category": "business-intelligence",
+   "public": true,
+   "stack": [
+    "n8n",
+    "Google Sheets",
+    "Code",
+    "Gemini"
+   ],
+   "limits": {
+    "ru": "Концептуальный MVP, не готовая платёжная платформа.",
+    "en": "Conceptual MVP, not a finished payment platform.",
+    "az": "Konseptual MVP, hazır ödəniş platforması deyil."
+   },
+   "pricing": {
+    "mode": "quote"
+   },
+   "description": {
+    "ru": "Концепт MVP для контроля поступлений на n8n, Google Sheets и Gemini.",
+    "en": "Concept MVP for tracking incoming payments using n8n, Google Sheets and Gemini.",
+    "az": "n8n, Google Sheets və Gemini ilə daxilolmalara nəzarət üçün konsept MVP."
+   }
+  },
+  {
+   "slug": "jarvis",
+   "title": {
+    "ru": "JARVIS",
+    "en": "JARVIS",
+    "az": "JARVIS"
+   },
+   "status": "internal",
+   "public": true,
+   "existing": {
+    "ru": [
+     "Telegram-бот Apexite_Jarvis_bot",
+     "Локальные модели через Ollama (Qwen)",
+     "Тестовый стенд OpenJarvis-Test",
+     "Эксперименты с голосовым управлением"
+    ],
+    "en": [
+     "Telegram bot Apexite_Jarvis_bot",
+     "Local models via Ollama (Qwen)",
+     "OpenJarvis-Test sandbox",
+     "Voice interaction experiments"
+    ],
+    "az": [
+     "Telegram botu Apexite_Jarvis_bot",
+     "Ollama ilə lokal modellər (Qwen)",
+     "OpenJarvis-Test sınaq mühiti",
+     "Səsli idarəetmə təcrübələri"
+    ]
+   },
+   "planned": {
+    "ru": [
+     "Оркестрация задач",
+     "Координация AI-агентов",
+     "Обработка заказов",
+     "Удалённое управление",
+     "Подтверждение человеком"
+    ],
+    "en": [
+     "Task orchestration",
+     "AI agent coordination",
+     "Order processing",
+     "Remote management",
+     "Human approval"
+    ],
+    "az": [
+     "Tapşırıqların orkestrasiyası",
+     "AI agentlərin koordinasiyası",
+     "Sifarişlərin emalı",
+     "Uzaqdan idarəetmə",
+     "İnsan təsdiqi"
+    ]
+   },
+   "description": {
+    "ru": "Внутренний AI-ассистент APEXITE. Сейчас это прототип: Telegram-бот, локальные модели и эксперименты с голосом.",
+    "en": "APEXITE's internal AI assistant. Currently a prototype: a Telegram bot, local models and voice experiments.",
+    "az": "APEXITE-in daxili AI assistenti. Hazırda prototipdir: Telegram botu, lokal modellər və səs təcrübələri."
+   }
+  },
+  {
+   "slug": "radar",
+   "title": {
+    "ru": "RADAR",
+    "en": "RADAR",
+    "az": "RADAR"
+   },
+   "status": "internal",
+   "public": true,
+   "planned": {
+    "ru": [
+     "Поиск проектов на Upwork, Kwork, Freelancehunt и других разрешённых площадках",
+     "Фильтрация и оценка соответствия",
+     "Подготовка откликов",
+     "Оценка цены и сроков",
+     "Отправка только после подтверждения человеком"
+    ],
+    "en": [
+     "Finding projects on Upwork, Kwork, Freelancehunt and other permitted sources",
+     "Filtering and fit evaluation",
+     "Drafting applications",
+     "Price and delivery estimates",
+     "Submission only after human approval"
+    ],
+    "az": [
+     "Upwork, Kwork, Freelancehunt və digər icazəli mənbələrdə layihə axtarışı",
+     "Filtrləmə və uyğunluğun qiymətləndirilməsi",
+     "Müraciətlərin hazırlanması",
+     "Qiymət və müddətin qiymətləndirilməsi",
+     "Yalnız insan təsdiqindən sonra göndərmə"
+    ]
+   },
+   "description": {
+    "ru": "Внутренний агент мониторинга проектов и вакансий. Отклики отправляются только после подтверждения человеком.",
+    "en": "Internal agent for monitoring projects and vacancies. Applications are sent only after human approval.",
+    "az": "Layihə və vakansiyaların monitorinqi üçün daxili agent. Müraciətlər yalnız insan təsdiqindən sonra göndərilir."
+   }
+  }
+ ],
+ "cases": [
+  {
+   "slug": "lucio-the-barber",
+   "title": {
+    "ru": "Lucio The Barber",
+    "en": "Lucio The Barber",
+    "az": "Lucio The Barber"
+   },
+   "category": "website-development",
+   "status": "demo",
+   "demoUrls": [
+    "https://lucio-thebarber.netlify.app/",
+    "https://luciothebarberv3.vercel.app/#top"
+   ],
+   "needsInfo": "Клиентский проект или концепт? Что именно сделано?",
+   "published": true,
+   "description": {
+    "ru": "Две демо-версии сайта барбершопа: услуги, мастера и запись.",
+    "en": "Two demo versions of a barbershop website: services, barbers and booking.",
+    "az": "Bərbərxana saytının iki demo versiyası: xidmətlər, ustalar və qeydiyyat."
+   }
+  },
+  {
+   "slug": "aura-halal-studio",
+   "title": {
+    "ru": "AURA HALAL STUDIO",
+    "en": "AURA HALAL STUDIO",
+    "az": "AURA HALAL STUDIO"
+   },
+   "category": "website-development",
+   "status": "offer",
+   "demoUrls": [],
+   "needsInfo": "",
+   "published": true,
+   "description": {
+    "ru": "Коммерческое предложение для женских и халяль-салонов красоты: мобильный сайт на AZ/RU с ценами в манатах, запись через WhatsApp и база заявок в Google Sheets. Это предложение, а не клиентский проект.",
+    "en": "A commercial offer for women-only and halal beauty salons: a mobile AZ/RU site with prices in manat, booking via WhatsApp and a request log in Google Sheets. This is an offer, not a client project.",
+    "az": "Xanım və halal gözəllik salonları üçün kommersiya təklifi: manatla qiymətləri olan AZ/RU mobil sayt, WhatsApp vasitəsilə qeydiyyat və Google Sheets-də müraciət bazası. Bu, müştəri layihəsi deyil, təklifdir."
+   }
+  },
+  {
+   "slug": "narin-stone",
+   "title": {
+    "ru": "Narin Stone",
+    "en": "Narin Stone",
+    "az": "Narin Stone"
+   },
+   "category": "website-development",
+   "status": "live",
+   "demoUrls": [
+    "https://narin-stone.onlytewhid.workers.dev/"
+   ],
+   "needsInfo": "",
+   "published": true,
+   "description": {
+    "ru": "Собственный рабочий лендинг APEXITE по продаже белого декоративного камня для сада: цены, фракции, заказ через WhatsApp, языки AZ и RU.",
+    "en": "APEXITE's own live landing page selling white decorative garden stone: prices, sizes, ordering via WhatsApp, in Azerbaijani and Russian.",
+    "az": "APEXITE-nin bağ üçün ağ dekorativ daş satışı üzrə öz işlək lendinqi: qiymətlər, fraksiyalar, WhatsApp vasitəsilə sifariş, AZ və RU dillərində."
+   }
+  },
+  {
+   "slug": "zernyshki",
+   "title": {
+    "ru": "Зёрнышки — онлайн-школа арабского языка",
+    "en": "Zernyshki — online Arabic school",
+    "az": "Zərnişki — onlayn ərəb dili məktəbi"
+   },
+   "category": "website-development",
+   "status": "production",
+   "demoUrls": [
+    "/zernyshki/index.html?lang=ru"
+   ],
+   "needsInfo": "Уже описан на сайте как реализованный проект; Telegram-интеграция подготовлена, но не активна",
+   "published": true,
+   "description": {
+    "ru": "Онлайн-школа арабского языка: кабинеты преподавателя и родителей, расписание, домашние задания и учёт оплат на Google Sheets. Telegram-интеграция подготовлена, но не активна.",
+    "en": "Online Arabic school: teacher and parent portals, schedule, homework and payment records on Google Sheets. Telegram integration is prepared but not active.",
+    "az": "Onlayn ərəb dili məktəbi: müəllim və valideyn kabinetləri, cədvəl, ev tapşırıqları və Google Sheets-də ödəniş uçotu. Telegram inteqrasiyası hazırdır, amma aktiv deyil."
+   }
+  },
+  {
+   "slug": "barber-flow",
+   "title": {
+    "ru": "Barber Flow",
+    "en": "Barber Flow",
+    "az": "Barber Flow"
+   },
+   "category": "ai-agents",
+   "status": "demo",
+   "demoUrls": [
+    "/barber-flow/"
+   ],
+   "needsInfo": "",
+   "published": true,
+   "description": {
+    "ru": "3D-демо барбершопа со сценарным ассистентом. Это демонстрация интерфейса, не настоящий AI; записи тестовые.",
+    "en": "3D barbershop demo with a scripted assistant. It demonstrates the interface, not real AI; bookings are test only.",
+    "az": "Ssenarili assistentlə 3D bərbərxana demosu. Bu interfeys nümayişidir, real AI deyil; qeydiyyatlar testdir."
+   }
+  },
+  {
+   "slug": "invoice-parser",
+   "product": "invoice-parser",
+   "status": "prototype",
+   "demoUrls": [],
+   "needsInfo": "Полный URL демо-формы на ai.apexite.site (в ТЗ он обрезан)",
+   "published": true,
+   "description": {
+    "ru": "Рабочий прототип распознавания счетов на Gemini с записью в Google Sheets и поиском дублей.",
+    "en": "Working prototype that reads invoices with Gemini, records them in Google Sheets and detects duplicates.",
+    "az": "Gemini ilə hesab-fakturaları tanıyan, Google Sheets-ə yazan və dublikatları tapan işlək prototip."
+   }
+  },
+  {
+   "slug": "horeca-intelligence",
+   "product": "horeca-intelligence",
+   "status": "pilot-demo",
+   "demoUrls": [],
+   "needsInfo": "Ссылка на демо, если есть",
+   "published": true,
+   "description": {
+    "ru": "Аналитика для ресторанов: архитектура и демо. Интеграции с iiko, r_keeper, StoreHouse и 1C ещё не реализованы.",
+    "en": "Restaurant analytics: architecture and demo. Integrations with iiko, r_keeper, StoreHouse and 1C are not implemented yet.",
+    "az": "Restoranlar üçün analitika: arxitektura və demo. iiko, r_keeper, StoreHouse və 1C inteqrasiyaları hələ hazır deyil."
+   }
+  },
+  {
+   "slug": "stock-monitor",
+   "product": "stock-monitor",
+   "status": "prototype",
+   "demoUrls": [],
+   "needsInfo": "Скриншоты или видео прототипа",
+   "published": true,
+   "description": {
+    "ru": "Локально протестированный прототип: импорт CSV, филиалы, фильтры, отчёт об ошибках и экспорт.",
+    "en": "Locally tested prototype: CSV import, branches, filters, error reporting and export.",
+    "az": "Lokal sınaqdan keçmiş prototip: CSV idxalı, filiallar, filtrlər, xəta hesabatı və ixrac."
+   }
+  }
+ ]
+}

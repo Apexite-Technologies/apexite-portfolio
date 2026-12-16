@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11120f">
+  <meta name="description" content="Интерактивный демо-кейс APEXITE Technologies: AI-администратор барбершопа, календарь записи и 3D-сцены при прокрутке.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://apexite.site/barber-flow/">
+  <title>AI-администратор барбершопа — демо-кейс APEXITE</title>
+  <style>
+    :root{color-scheme:dark;--bg:#11120f;--panel:#191a16;--panel2:#20211c;--line:#30312b;--ink:#f4f1e8;--muted:#9c9b90;--gold:#d7b56d;--gold2:#f1d899;--green:#9bc7a1}
+    *{box-sizing:border-box}body{position:relative;isolation:isolate;margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+    a{color:inherit}.shell{max-width:1180px;margin:auto;padding:26px 34px 34px}header{height:64px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:.13em;font-size:14px}.mark{display:grid;place-items:center;width:36px;height:36px;border:1px solid #82704b;border-radius:11px;color:var(--gold);font-size:18px}
+    .head-right{display:flex;align-items:center;gap:17px}.live{font-size:11px;letter-spacing:.15em;color:var(--gold2);border:1px solid #63553a;padding:6px 10px;border-radius:99px}
+    .lang{display:flex;background:#1d1e19;padding:4px;border:1px solid var(--line);border-radius:99px}.lang button{color:var(--muted);background:none;border:0;padding:6px 10px;border-radius:99px;cursor:pointer;font-family:inherit;font-size:12px;font-weight:600}.lang button.active{background:#383327;color:var(--gold2)}
+    main{display:grid;grid-template-columns:1fr 430px;gap:66px;align-items:center;min-height:calc(100vh - 140px);padding:30px 0}.intro{max-width:590px}
+    .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 19px}h1{font-size:clamp(38px,5vw,63px);line-height:1.03;letter-spacing:-.045em;margin:0 0 19px;font-weight:650}h1 span{color:var(--gold)}
+    .lead{color:#c2c0b5;font-size:17px;max-width:500px;margin:0 0 27px}.features{list-style:none;padding:0;margin:0;display:grid;gap:12px;color:#dedbd0}.features li{display:flex;gap:11px;align-items:flex-start}.check{color:var(--gold);font-weight:800}
+    .intro-bottom{margin-top:35px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}.cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 17px;border-radius:10px;background:var(--gold);color:#191811;text-decoration:none;font-size:13px;font-weight:750}.wa{background:transparent;border:1px solid #48473d;color:var(--ink)}.intro-note{color:var(--muted);font-size:12px}
+    .chat-card{height:min(690px,calc(100vh - 118px));min-height:570px;background:#171814;border:1px solid #38382f;border-radius:23px;overflow:hidden;box-shadow:0 28px 80px #0008;display:flex;flex-direction:column}
+    .chat-head{padding:17px 19px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}.avatar{width:38px;height:38px;border-radius:13px;background:#373122;color:var(--gold2);display:grid;place-items:center;font-size:18px}.bot-name{font-size:14px;font-weight:700}.bot-status{font-size:11px;color:var(--green)}.demo-tag{margin-left:auto;font-size:9px;letter-spacing:.12em;padding:5px 7px;color:var(--gold2);border:1px solid #63553a;border-radius:6px}
+    .messages{flex:1;overflow:auto;padding:20px 17px 13px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}.msg{max-width:88%;padding:11px 13px;border-radius:15px;font-size:13px;white-space:pre-line}.msg.bot{align-self:flex-start;background:#24251f;border:1px solid #32332c;border-bottom-left-radius:5px}.msg.user{align-self:flex-end;background:#423a2a;color:#fff4d9;border-bottom-right-radius:5px}.msg .time{display:block;text-align:right;font-size:9px;color:#9c998d;margin-top:5px}
+    .choices{display:flex;flex-wrap:wrap;gap:7px;padding:2px 17px 12px}.choice{cursor:pointer;background:#1e1f1a;border:1px solid #46453b;color:#e9e4d7;padding:8px 10px;border-radius:10px;font:inherit;font-size:11px}.choice:hover{border-color:var(--gold);color:var(--gold2)}
+    .calendar-panel{width:100%;padding:13px;background:#20211c;border:1px solid #3c3c32;border-radius:15px;animation:calendar-in .45s cubic-bezier(.2,.75,.2,1) both;transform-origin:top center}.calendar-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}.calendar-month{font-size:12px;font-weight:700;color:#f1e5c8}.calendar-nav{display:flex;gap:5px}.calendar-nav button{width:28px;height:28px;border:1px solid #45453b;background:#282922;color:var(--ink);border-radius:8px;cursor:pointer}.calendar-nav button:disabled{opacity:.35;cursor:default}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.calendar-weekday{font-size:9px;color:#908f84;text-align:center;padding:3px 0}.calendar-day{min-height:41px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:1px solid transparent;border-radius:9px;background:#282922;color:#e8e4d9;cursor:pointer;font:inherit}.calendar-day:hover:not(:disabled),.calendar-day.selected{border-color:var(--gold);background:#393326}.calendar-day:disabled{opacity:.38;cursor:default}.calendar-day.empty{visibility:hidden}.calendar-day strong{font-size:11px;font-weight:600}.calendar-day small{font-size:7px;color:var(--green);white-space:nowrap}.calendar-day.full small{color:#a18476}.calendar-hint{font-size:9px;color:#96958a;margin:9px 1px 0;line-height:1.5}.calendar-times{width:100%;padding:11px;background:#20211c;border:1px solid #3c3c32;border-radius:13px;animation:calendar-in .35s ease both}.calendar-times-title{font-size:11px;color:#ded7c7;margin:0 0 8px}.calendar-times-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.calendar-times .choice{font-size:10px;text-align:center}.calendar-times .choice:disabled{opacity:.4;cursor:default}
+    @keyframes calendar-in{from{opacity:0;transform:perspective(700px) rotateX(-8deg) translateY(18px) scale(.97)}to{opacity:1;transform:perspective(700px) rotateX(0) translateY(0) scale(1)}}
+    .composer{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#151612}.composer input{min-width:0;flex:1;background:#22231e;border:1px solid #36372f;border-radius:11px;padding:11px 12px;color:var(--ink);font:inherit;font-size:12px;outline:none}.composer input:focus{border-color:#927b4b}.send{width:42px;border:0;border-radius:11px;background:var(--gold);color:#191811;font-size:18px;cursor:pointer}
+    .log{border-top:1px solid var(--line);padding:10px 15px;background:#141511}.log summary{cursor:pointer;color:#aaa89d;font-size:10px;letter-spacing:.08em}.log-row{font-size:10px;color:#cbc8bc;border-bottom:1px solid #292a24;padding:7px 0} .log-row b{color:var(--gold2)}
+    footer{color:#78786f;font-size:10px;display:flex;justify-content:space-between;gap:12px}footer a{text-decoration:none}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:10px 14px;background:#302a1d;border:1px solid #6e5b36;color:var(--gold2);border-radius:10px;font-size:12px;z-index:2}
+    .room-photo{position:fixed;z-index:-1;inset:-4%;pointer-events:none;background-image:linear-gradient(90deg,#10110fe8 0%,#10110f9c 42%,#10110fc9 100%),linear-gradient(0deg,#11120ff2 0%,#11120f32 52%,#11120f72 100%),url("barbershop-interior.jpg");background-position:center center;background-size:cover;filter:saturate(.82);transform:translate3d(0,var(--parallax-y,0px),0) scale(1.06) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transform-origin:50% 50%;will-change:transform}
+    .shell{position:relative;isolation:isolate;overflow:clip}
+    header,main,footer,.capabilities{position:relative;z-index:1}main .intro,main .chat-card{position:relative;z-index:1}
+    .capabilities{padding:74px 0 60px;border-top:1px solid #34342d;perspective:1100px}.cap-head{max-width:700px;margin:0 auto 29px;text-align:center}.cap-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}.cap-title{font-size:clamp(29px,4vw,43px);line-height:1.12;letter-spacing:-.035em;margin:10px 0 12px}.cap-lead{max-width:650px;margin:auto;color:#b9b7ad;font-size:14px}.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cap-card{min-height:184px;padding:21px;background:linear-gradient(150deg,#22231e,#191a16 75%);border:1px solid #35362e;border-radius:16px;transform-style:preserve-3d;transition:transform .22s ease,border-color .22s,opacity .7s,translate .7s;box-shadow:0 16px 35px #0003}.cap-icon{width:37px;height:37px;border-radius:11px;display:grid;place-items:center;background:#383122;color:var(--gold2);font-size:18px}.cap-card h3{font-size:16px;margin:16px 0 6px}.cap-card p{font-size:12px;line-height:1.6;color:#aaa99f;margin:0}.cap-honesty{margin:17px auto 0;padding:13px 15px;max-width:810px;border-left:2px solid #8e7647;background:#1a1b17;color:#aaa99f;font-size:11px;line-height:1.6}.cap-cta{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin-top:22px}.cap-card.reveal{opacity:0;translate:0 42px;transform:perspective(900px) rotateX(12deg) scale(.96)}.cap-card.reveal.in-view{opacity:1;translate:0 0;transform:perspective(900px) rotateX(0) scale(1)}.cap-card.reveal:nth-child(2){transition-delay:.12s}.cap-card.reveal:nth-child(3){transition-delay:.24s}
+    @media(max-width:850px){.shell{padding:14px 17px 18px}header{height:55px}.live{font-size:9px}.head-right{gap:9px}main{grid-template-columns:1fr;gap:22px;min-height:auto;padding:28px 0 20px}.intro{max-width:none}.eyebrow{margin-bottom:12px}h1{font-size:clamp(37px,10vw,54px);max-width:540px}.lead{font-size:15px;margin-bottom:18px}.features{grid-template-columns:1fr 1fr;gap:9px 12px;font-size:12px}.intro-bottom{margin-top:20px}.chat-card{width:100%;height:min(660px,72vh);min-height:520px;max-width:560px;margin:auto}.intro-note{font-size:10px}footer{font-size:9px}.room-photo{background-position:56% center}.capabilities{padding:54px 0 36px}.cap-grid{grid-template-columns:1fr;max-width:560px;margin:auto}.cap-card{min-height:0;padding:18px}.cap-card h3{margin-top:12px}}
+    @media(max-width:430px){.shell{padding-left:12px;padding-right:12px}.brand{font-size:12px}.mark{width:32px;height:32px}.live{padding:5px 7px;font-size:8px}.lang button{padding:5px 7px;font-size:10px}.head-right{gap:6px}.intro-bottom{gap:9px}.cta{padding:10px 12px;font-size:11px}.features{font-size:11px}.chat-card{min-height:500px;height:66vh;border-radius:18px}.room-photo{background-position:55% center}.cap-honesty{font-size:10px}.cap-title{font-size:30px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}.room-photo{transform:none!important}.cap-card.reveal{opacity:1;translate:0 0;transform:none}}
+    .calendar-panel{width:100%;padding:13px;background:#20211c;border:1px solid #3c3c32;border-radius:15px;animation:calendar-in .45s cubic-bezier(.2,.75,.2,1) both;transform-origin:top center}.calendar-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}.calendar-month{font-size:12px;font-weight:700;color:#f1e5c8}.calendar-nav{display:flex;gap:5px}.calendar-nav button{width:28px;height:28px;border:1px solid #45453b;background:#282922;color:var(--ink);border-radius:8px;cursor:pointer}.calendar-nav button:disabled{opacity:.35;cursor:default}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.calendar-weekday{font-size:9px;color:#908f84;text-align:center;padding:3px 0}.calendar-day{min-height:41px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:1px solid transparent;border-radius:9px;background:#282922;color:#e8e4d9;cursor:pointer;font:inherit}.calendar-day:hover:not(:disabled){border-color:var(--gold);background:#393326}.calendar-day:disabled{opacity:.38;cursor:default}.calendar-day.empty{visibility:hidden}.calendar-day strong{font-size:11px;font-weight:600}.calendar-day small{font-size:7px;color:var(--green);white-space:nowrap}.calendar-day.full small{color:#a18476}.calendar-hint{font-size:9px;color:#96958a;margin:9px 1px 0;line-height:1.5}.cap-card.reveal{opacity:0;translate:0 48px;transform:perspective(900px) rotateX(15deg) scale(.94);transition:opacity .75s ease,translate .75s cubic-bezier(.2,.75,.2,1),transform .75s cubic-bezier(.2,.75,.2,1)}.cap-card.reveal.in-view{opacity:1;translate:0 0;transform:perspective(900px) rotateX(0) scale(1)}@keyframes calendar-in{from{opacity:0;transform:perspective(700px) rotateX(-8deg) translateY(18px) scale(.97)}to{opacity:1;transform:perspective(700px) rotateX(0) translateY(0) scale(1)}}
+  </style>
+  <style>
+    .shell{max-width:none;padding:0 clamp(18px,5.4vw,82px) 42px;overflow:clip}
+    header{height:78px;border-bottom:1px solid #ffffff17;gap:26px}
+    .site-nav{display:flex;align-items:center;gap:28px;margin-left:auto}
+    .site-nav a{color:#d2cfc3;text-decoration:none;text-transform:uppercase;font-size:10px;letter-spacing:.12em;transition:color .2s}
+    .site-nav a:hover{color:var(--gold2)}
+    .head-right{gap:14px}
+    main{display:block;min-height:0;padding:0}
+    .intro{max-width:none;min-height:calc(100svh - 78px);padding:clamp(38px,7vh,80px) 0 86px;display:flex;flex-direction:column;justify-content:center;position:relative}
+    .intro .eyebrow{font-size:10px;letter-spacing:.28em;margin-bottom:20px}
+    .intro h1{max-width:850px;font-size:clamp(54px,8vw,112px);line-height:.94;letter-spacing:-.065em;margin:0 0 25px;text-transform:uppercase}
+    .intro h1 span{color:var(--gold);display:inline-block}
+    .intro .lead{max-width:480px;font-size:15px;color:#d1cfc6;line-height:1.7;margin:0}
+    .features{display:flex;flex-wrap:wrap;gap:11px 21px;max-width:910px;margin-top:28px;color:#dddacf;font-size:11px}
+    .features li{background:#11110fcc;border:1px solid #ffffff1a;border-radius:99px;padding:8px 12px;gap:8px;backdrop-filter:blur(7px)}
+    .check{color:var(--gold2)}
+    .intro-bottom{margin-top:28px;gap:10px}
+    .cta{padding:13px 18px;border:1px solid var(--gold);transition:transform .2s,background .2s,box-shadow .2s;letter-spacing:.025em}
+    .cta:hover{transform:translateY(-2px);box-shadow:0 10px 28px #0005}
+    .cta.wa{background:#11120fcc;border-color:#ffffff45;color:var(--ink)}
+    .intro-note{flex-basis:100%;font-size:10px}
+    .scroll-cue{position:absolute;left:0;bottom:26px;display:flex;align-items:center;gap:10px;color:#aaa89b;text-decoration:none;font-size:9px;letter-spacing:.14em;text-transform:uppercase}
+    .scroll-cue span:first-child{width:30px;height:1px;background:var(--gold)}
+    .hero-stamp{position:absolute;right:4%;bottom:36px;display:flex;gap:13px;align-items:center;border-top:1px solid #d5b16a77;padding-top:12px;color:#c2bfae;font-size:8px;letter-spacing:.14em;line-height:1.5}
+    .hero-stamp b{font-size:23px;font-weight:400;color:var(--gold)}
+    .services-section,.booking-section,.capabilities{max-width:1320px;margin:0 auto}
+    .services-section{padding:105px 0 92px;border-top:1px solid #ffffff20}
+    .section-heading{max-width:650px;margin-bottom:32px}
+    .section-heading h2,.booking-copy h2{font-size:clamp(35px,5vw,63px);line-height:1;letter-spacing:-.05em;text-transform:uppercase;margin:10px 0 15px}
+    .section-heading h2 span,.booking-copy h2 span{color:var(--gold)}
+    .section-heading>p:last-child,.booking-copy>p:not(.eyebrow){max-width:540px;color:#c0beb3;font-size:14px;line-height:1.75}
+    .service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;perspective:1100px}
+    .service-card{min-height:225px;padding:22px;background:linear-gradient(145deg,#1c1d19e8,#11120fe8);border:1px solid #ffffff21;backdrop-filter:blur(10px);display:flex;flex-direction:column;transform-style:preserve-3d;transition:border-color .25s,box-shadow .25s}
+    .service-card:hover{border-color:#c9a557a8;box-shadow:0 20px 55px #0006}
+    .service-number{font-size:9px;letter-spacing:.16em;color:#a49f8e}
+    .service-card h3{font-size:21px;font-weight:550;letter-spacing:-.03em;margin:27px 0 6px}
+    .service-card>p{font-size:11px;color:#aaa99f;margin:0}
+    .service-bottom{display:flex;align-items:end;justify-content:space-between;gap:9px;margin-top:auto;padding-top:24px}
+    .service-bottom strong{font-size:27px;font-weight:500;color:var(--gold2)}.service-bottom small{font-size:12px}
+    .service-book{background:none;border:0;color:#e9e3d5;text-decoration:none;font:inherit;font-size:10px;cursor:pointer;padding:7px 0;border-bottom:1px solid #a99465}
+    .service-book:hover{color:var(--gold2)}
+    .sample-price{font-size:10px;color:#979589;margin-top:15px}
+    .booking-section{padding:54px 0 104px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(380px,1.1fr);gap:clamp(30px,6vw,82px);align-items:center;border-top:1px solid #ffffff20}
+    .booking-copy .eyebrow{margin:0 0 17px}
+    .booking-copy h2{margin-top:0}
+    .booking-points{display:grid;gap:11px;margin-top:27px}
+    .booking-points span{display:flex;align-items:center;gap:14px;color:var(--gold);font:10px/1.4 ui-monospace,monospace;letter-spacing:.08em}
+    .booking-points b{font-family:inherit;font-size:12px;font-weight:500;line-height:1.4;color:#e3e0d4;letter-spacing:0}
+    .chat-card{width:100%;max-width:550px;margin:0 auto;height:min(710px,88vh);background:#141512ed;border-color:#d3b36d55;border-radius:5px;box-shadow:0 36px 100px #0009}
+    .chat-head{background:#171814;padding:17px 20px}
+    .avatar{border-radius:50%;border:1px solid #977e48;background:#262319}
+    .demo-tag{border-radius:2px}
+    .capabilities{padding:80px 0 70px;border-top:1px solid #ffffff20}
+    .cap-head{max-width:720px;margin:0 0 32px;text-align:left}
+    .cap-card{border-radius:5px;background:linear-gradient(145deg,#1c1d19ed,#11120fee);border-color:#ffffff21}
+    .cap-icon{border-radius:3px;background:#30291b}
+    .cap-honesty{max-width:none;background:#171814d9}
+    .cap-cta{justify-content:flex-start}
+    .reveal{opacity:0;translate:0 48px;transform:perspective(1000px) rotateX(11deg) scale(.97);transition:opacity .85s ease,translate .85s cubic-bezier(.2,.75,.2,1),transform .85s cubic-bezier(.2,.75,.2,1)}
+    .reveal.in-view{opacity:1;translate:0 0;transform:perspective(1000px) rotateX(0) scale(1)}
+    .service-card.reveal:nth-child(2),.cap-card.reveal:nth-child(2){transition-delay:.12s}
+    .service-card.reveal:nth-child(3),.cap-card.reveal:nth-child(3){transition-delay:.24s}
+    footer{border-top:1px solid #ffffff20;padding-top:16px}
+    .room-photo{background-image:linear-gradient(90deg,#0b0c0bea 0%,#0b0c0b9c 44%,#0b0c0b45 78%,#0b0c0bc2 100%),linear-gradient(0deg,#11120fed 0%,#11120f1c 50%,#11120f78 100%),url("barbershop-interior.jpg");background-position:58% center;background-size:cover}
+    @media(max-width:850px){.shell{padding:0 19px 28px}header{height:65px}.site-nav{display:none}.intro{min-height:calc(82svh - 65px);padding:50px 0 84px}.intro h1{font-size:clamp(48px,11vw,80px);max-width:700px}.features{gap:8px;margin-top:23px}.hero-stamp{right:0;bottom:19px}.scroll-cue{bottom:20px}.service-grid{grid-template-columns:1fr 1fr}.booking-section{grid-template-columns:1fr;gap:30px;padding:55px 0 72px}.booking-copy h2{font-size:clamp(36px,8vw,55px)}.chat-card{max-width:620px;height:min(710px,78vh)}.capabilities{padding:58px 0 45px}.cap-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.shell{padding:0 14px 24px}header{height:59px;gap:9px}.brand{font-size:11px;gap:7px;letter-spacing:.1em}.mark{width:30px;height:30px}.head-right{gap:5px}.live{font-size:7px;letter-spacing:.08em;padding:5px 7px}.lang button{font-size:9px;padding:5px 7px}.intro{min-height:78svh;padding:36px 0 92px}.intro .eyebrow{font-size:8px;margin-bottom:15px}.intro h1{font-size:clamp(40px,12vw,61px);line-height:.98}.intro .lead{font-size:13px;max-width:370px}.features{display:grid;grid-template-columns:1fr 1fr;gap:7px;font-size:9px}.features li{padding:7px 9px;line-height:1.35}.intro-bottom{margin-top:20px;gap:7px}.cta{font-size:10px;padding:11px 12px}.intro-note{font-size:9px}.hero-stamp{display:none}.scroll-cue{font-size:7px}.services-section{padding:64px 0 58px}.section-heading h2{font-size:37px}.service-grid,.cap-grid{grid-template-columns:1fr}.service-card{min-height:180px;padding:18px}.booking-section{padding:45px 0 58px}.chat-card{height:68vh;min-height:510px;border-radius:5px}.capabilities{padding:45px 0 38px}.cap-title{font-size:31px}.cap-card{padding:18px}.cap-cta{justify-content:flex-start}.room-photo{background-position:58% center}}
+    .scroll-story{height:530svh;position:relative;border-top:1px solid #ffffff20;border-bottom:1px solid #ffffff20}
+    .story-sticky{position:sticky;top:0;height:100svh;width:100%;max-width:none;margin:auto;padding-inline:max(24px,calc((100vw - 1320px)/2));display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:center;gap:4vw;overflow:hidden}
+    .story-backdrops{position:absolute;inset:0;z-index:0;overflow:hidden;perspective:1300px;transform-style:preserve-3d;pointer-events:none}
+    .story-backdrop{position:absolute;inset:-8%;background-size:cover;background-position:center;background-repeat:no-repeat;opacity:0;transform:translate3d(0,0,-100px) scale(1.18);filter:brightness(.8) saturate(.9);will-change:transform,opacity,filter;backface-visibility:hidden}
+    .story-backdrop[data-backdrop="0"]{background-image:url("barbershop-interior.jpg");background-position:58% center}
+    .story-backdrop[data-backdrop="1"]{background-image:url("barber-tools-scene.png");background-position:center}
+    .story-backdrop[data-backdrop="2"]{background-image:url("barber-cut-scene.png");background-position:center}
+    .story-backdrop[data-backdrop="3"]{background-image:url("barber-finish-scene.png");background-position:center}
+    .story-film{position:absolute;inset:0;background:linear-gradient(90deg,#080907e8 0%,#090a08bb 32%,#090a0866 58%,#090a0870 100%),linear-gradient(0deg,#090a08de 0%,transparent 38%,#090a0866 100%),radial-gradient(ellipse at 72% 46%,transparent 0%,#0506056b 88%);opacity:.86;transition:opacity .12s linear}
+    .story-grain{position:absolute;inset:0;opacity:.07;background:repeating-radial-gradient(circle at 17% 23%,#ffffff35 0 1px,transparent 1.3px 3px);background-size:4px 4px;mix-blend-mode:soft-light}
+    .story-copy-stack{position:relative;min-height:440px;z-index:3}
+    .story-copy{position:absolute;inset:50% auto auto 0;width:min(100%,510px);opacity:0;transform:translate3d(0,45px,0) rotateX(8deg);transition:opacity .2s linear;pointer-events:none}
+    .story-copy.active{opacity:1;transform:translate3d(0,-50%,0) rotateX(0);pointer-events:auto}
+    .story-copy .eyebrow{margin:0 0 17px}
+    .story-copy h2{font-size:clamp(39px,5.5vw,72px);line-height:.98;letter-spacing:-.055em;text-transform:uppercase;margin:0 0 17px}
+    .story-copy h2 span{color:var(--gold)}
+    .story-copy>p:not(.eyebrow){font-size:13px;line-height:1.75;color:#c2c0b5;max-width:390px}
+    .story-copy .cta{margin-top:12px}
+    .story-object-stage{position:relative;z-index:2;height:min(78vh,760px);display:grid;place-items:center;perspective:1350px;transform-style:preserve-3d}
+    .story-halo{position:absolute;width:min(44vw,580px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#d5b16935 0,#d5b16912 42%,transparent 70%);border:1px solid #d5b16920;box-shadow:0 0 90px #d5b16916;transform:scale(var(--halo-scale,.9));transition:transform .15s linear,filter .15s linear;filter:blur(var(--halo-blur,0px))}
+    .story-orbit{position:absolute;width:min(51vw,670px);aspect-ratio:1;border:1px solid #d5b16924;border-radius:50%;transform:rotateX(72deg) rotateZ(var(--orbit-angle,0deg)) scaleY(.38);box-shadow:0 0 55px #d5b16910;opacity:.7;transition:transform .1s linear}
+    .story-light-slice{position:absolute;width:130%;height:1px;top:50%;left:-15%;background:linear-gradient(90deg,transparent,#d9ba7b99,transparent);filter:blur(1px);transform:rotate(var(--slice-angle,-18deg)) translateX(var(--slice-x,0%));opacity:var(--slice-opacity,.25);transition:transform .12s linear,opacity .12s linear}
+    .story-object{position:absolute;width:min(56vw,680px);height:80%;object-fit:contain;opacity:0;filter:drop-shadow(0 36px 35px #000b) drop-shadow(0 0 45px #c9a25023);transform:translate3d(120px,45px,-90px) rotateY(28deg) rotateZ(-24deg) scale(.68);will-change:transform,opacity;pointer-events:none;backface-visibility:hidden}
+    .story-object--chair{width:min(55vw,660px);height:94%}.story-object--comb{width:min(76vw,900px);height:68%}.story-object--shears{width:min(67vw,800px);height:72%}.story-object--clipper{width:min(55vw,660px);height:82%}.story-object--razor{width:min(69vw,820px);height:74%}.story-object--duster{width:min(58vw,700px);height:78%}
+    .story-clippings{position:absolute;inset:0;perspective:900px;pointer-events:none;transform-style:preserve-3d}.hair-piece{position:absolute;left:50%;top:50%;width:var(--hair-width);height:4px;border-radius:100%;background:linear-gradient(90deg,#17110d,#5b412a 42%,#c4a16b 54%,#211811);box-shadow:0 0 7px #d7b56d55;opacity:0;transform:translate3d(0,0,0) rotateZ(var(--hair-angle)) scale(.25);will-change:transform,opacity}
+    .story-chair-mark{position:absolute;top:14%;right:5%;writing-mode:vertical-rl;color:#c8a75e66;font:10px/1 ui-monospace,monospace;letter-spacing:.22em}
+    .story-object-caption{position:absolute;bottom:6%;right:2%;display:flex;align-items:center;gap:14px;color:#b4b1a5;font:9px/1.4 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase}
+    .story-object-caption span:first-child{font-size:17px;color:var(--gold)}
+    .story-progress{position:absolute;z-index:4;bottom:0;left:0;right:0;height:2px;background:#ffffff24}
+    .story-progress-fill{display:block;width:0;height:100%;background:var(--gold);box-shadow:0 0 18px #d7b56d99;transform-origin:left center}
+    @media(max-width:850px){.scroll-story{height:500svh}.story-sticky{grid-template-columns:1fr;grid-template-rows:.83fr 1.17fr;gap:0;padding:30px 19px 22px}.story-copy-stack{min-height:0;height:100%;display:flex;align-items:center}.story-copy{top:50%;width:95%}.story-copy h2{font-size:clamp(38px,8vw,60px)}.story-object-stage{height:100%;min-height:0}.story-object{width:min(75vw,520px);height:90%}.story-object--chair{width:min(67vw,540px);height:94%}.story-object--comb{width:96vw;height:68%}.story-object--shears{width:84vw;height:72%}.story-object--clipper{width:70vw;height:82%}.story-object--razor{width:86vw;height:74%}.story-object--duster{width:74vw;height:78%}.story-orbit{width:min(75vw,540px)}.story-halo{width:min(65vw,470px)}.story-chair-mark{top:4%;right:0}.story-object-caption{bottom:3%}}
+    @media(max-width:850px){.story-backdrop[data-backdrop="0"]{background-position:58% center}.story-backdrop[data-backdrop="1"]{background-position:72% center}.story-backdrop[data-backdrop="2"]{background-position:72% center}.story-backdrop[data-backdrop="3"]{background-position:74% center}.story-film{background:linear-gradient(180deg,#080907d9 0%,#090a086b 43%,#090a0830 72%,#090a08a8 100%),linear-gradient(90deg,#0809079c,transparent 72%)}}
+    @media(max-width:560px){.scroll-story{height:470svh}.story-sticky{height:100svh;grid-template-rows:.88fr 1.12fr;padding:20px 14px 24px}.story-copy-stack{min-height:0}.story-copy h2{font-size:clamp(36px,10vw,49px)}.story-copy>p:not(.eyebrow){font-size:11px}.story-object-stage{height:100%}.story-object{width:90vw;height:92%}.story-object--chair{width:78vw;height:92%}.story-object--comb{width:108vw;height:66%}.story-object--shears{width:96vw;height:70%}.story-object--clipper{width:82vw;height:80%}.story-object--razor{width:98vw;height:72%}.story-object--duster{width:84vw;height:76%}.story-orbit{width:88vw}.story-halo{width:78vw}.story-object-caption{right:0;font-size:7px;gap:8px}.story-chair-mark{right:0;font-size:8px}}
+    @media(prefers-reduced-motion:reduce){.reveal,.reveal.in-view,.room-photo{transition:none!important;transform:none!important;translate:0 0!important;opacity:1!important}.scroll-story{height:auto}.story-sticky{position:relative;display:block;height:auto;overflow:visible;padding:30px 0}.story-backdrop{transition:none!important;transform:none!important;filter:none!important}.story-backdrop[data-backdrop="0"]{opacity:1!important}.story-backdrop:not([data-backdrop="0"]){display:none}.story-copy-stack{min-height:0}.story-copy{position:relative;inset:auto;width:100%;opacity:1;transform:none;margin:0 0 35px;pointer-events:auto}.story-copy.active{transform:none}.story-object-stage{height:260px}.story-object{position:relative;width:42%;height:100%;opacity:1;transform:none;display:inline-block}.story-object-caption,.story-chair-mark{display:none}.story-progress{display:none}}
+  </style>
+</head>
+<body>
+<div class="room-photo" id="roomPhoto" aria-hidden="true"></div>
+<div class="shell">
+  <header>
+    <a class="brand" href="https://apexite.site" aria-label="APEXITE"><span class="mark">A</span> APEXITE <span style="color:#89877c;font-weight:500">TECHNOLOGIES</span></a>
+    <nav class="site-nav"><a href="#services" data-i="navServices">Услуги</a><a href="#booking" data-i="navBooking">Запись</a><a href="#capabilities" data-i="navAi">AI-администратор</a></nav>
+    <div class="head-right"><span class="live" data-i="demoBadge">● DEMO MODE</span><div class="lang" aria-label="Language"><button id="langRu" class="active" type="button">RU</button><button id="langAz" type="button">AZ</button></div></div>
+  </header>
+  <main>
+    <section class="intro" id="home">
+      <p class="eyebrow" data-i="eyebrow">BARBERSHOP · BOOKING DEMO</p>
+      <h1 data-i="title">Точность. Стиль.<br><span>Уверенность.</span></h1>
+      <p class="lead" data-i="lead">Премиальный сервис барбершопа — от первого вопроса до выбранного времени. AI-администратор помогает клиенту без ожидания.</p>
+      <ul class="features"><li><span class="check">✳</span><span data-i="feature1">Диалог на русском и азербайджанском</span></li><li><span class="check">✳</span><span data-i="feature2">Ответы на вопросы об услугах</span></li><li><span class="check">✳</span><span data-i="feature3">Календарь и свободные тестовые слоты</span></li><li><span class="check">✳</span><span data-i="feature4">Заявка сохраняется в демо на устройстве</span></li></ul>
+      <div class="intro-bottom"><a class="cta" data-wa data-i="ctaTalk" href="https://wa.me/994558401990" target="_blank" rel="noopener">Обсудить внедрение ↗</a><a class="cta wa" href="#booking" data-i="ctaTry">Попробовать демо ↓</a><span class="intro-note" data-i="note">Слоты и ответы демонстрационные · это не реальная бронь.</span></div>
+      <a class="scroll-cue" href="#services"><span></span><span data-i="scrollCue">Прокрутите, чтобы узнать больше</span></a><div class="hero-stamp"><b>01</b><span data-i="heroStamp">ПЕРСОНАЛЬНЫЙ СЕРВИС<br>В КАЖДОМ ДИАЛОГЕ</span></div>
+    </section>
+  </main>
+  <section class="services-section" id="services">
+    <div class="section-heading reveal"><p class="eyebrow" data-i="servicesKicker">BARBER SERVICES · DEMO PRICE</p><h2 data-i="servicesTitle">Сервис начинается<br><span>с вашего выбора.</span></h2><p data-i="servicesLead">Выберите услугу — AI-администратор покажет мастеров и свободное время.</p></div>
+    <div class="service-grid">
+      <article class="service-card reveal"><div class="service-number">01 / SERVICE</div><h3 data-i="serviceHair">Мужская стрижка</h3><p data-i="serviceHairText">Форма, детали и аккуратная укладка.</p><div class="service-bottom"><strong>25 <small>₼</small></strong><button type="button" class="service-book" data-service-index="0" data-i="serviceBook">Выбрать услугу ↗</button></div></article>
+      <article class="service-card reveal"><div class="service-number">02 / SERVICE</div><h3 data-i="serviceBeard">Оформление бороды</h3><p data-i="serviceBeardText">Чёткий контур и ухоженный вид.</p><div class="service-bottom"><strong>15 <small>₼</small></strong><button type="button" class="service-book" data-service-index="1" data-i="serviceBook">Выбрать услугу ↗</button></div></article>
+      <article class="service-card reveal"><div class="service-number">03 / SERVICE</div><h3 data-i="serviceCombo">Стрижка + борода</h3><p data-i="serviceComboText">Полный уход за один визит.</p><div class="service-bottom"><strong>35 <small>₼</small></strong><button type="button" class="service-book" data-service-index="2" data-i="serviceBook">Выбрать услугу ↗</button></div></article>
+    </div>
+    <p class="sample-price" data-i="priceNote">Цены примерные и используются только в DEMO.</p>
+  </section>
+  <section class="scroll-story" id="craftMotion" aria-label="Barbershop craft scroll animation">
+    <div class="story-sticky">
+      <div class="story-backdrops" aria-hidden="true"><div class="story-backdrop" data-backdrop="0"></div><div class="story-backdrop" data-backdrop="1"></div><div class="story-backdrop" data-backdrop="2"></div><div class="story-backdrop" data-backdrop="3"></div><div class="story-film" id="storyFilm"></div><div class="story-grain"></div></div>
+      <div class="story-copy-stack">
+        <div class="story-copy active" data-scene="0" aria-hidden="false"><p class="eyebrow" data-i="story0Kicker">01 / THE CHAIR</p><h2 data-i="story0Title">Место, где<br><span>начинается стиль.</span></h2><p data-i="story0Text">Войдите в атмосферу барбершопа.</p></div>
+        <div class="story-copy" data-scene="1" aria-hidden="true"><p class="eyebrow" data-i="story1Kicker">02 / THE RITUAL</p><h2 data-i="story1Title">Почувствуйте<br><span>свой ритуал.</span></h2><p data-i="story1Text">Кресло, свет и внимание к каждой детали.</p></div>
+        <div class="story-copy" data-scene="2" aria-hidden="true"><p class="eyebrow" data-i="story2Kicker">03 / THE CUT</p><h2 data-i="story2Title">Чистая линия.<br><span>Точная работа.</span></h2><p data-i="story2Text">Каждое движение ножниц формирует образ.</p></div>
+        <div class="story-copy" data-scene="3" aria-hidden="true"><p class="eyebrow" data-i="story3Kicker">04 / THE SHAPE</p><h2 data-i="story3Title">Форма<br><span>с характером.</span></h2><p data-i="story3Text">Мастер выверяет силуэт до мелочей.</p></div>
+        <div class="story-copy" data-scene="4" aria-hidden="true"><p class="eyebrow" data-i="story4Kicker">05 / THE FADE</p><h2 data-i="story4Title">Плавный переход.<br><span>Чёткая деталь.</span></h2><p data-i="story4Text">Машинка создаёт аккуратный контур и чистый fade.</p></div>
+        <div class="story-copy" data-scene="5" aria-hidden="true"><p class="eyebrow" data-i="story5Kicker">06 / THE LINE</p><h2 data-i="story5Title">Контур<br><span>до последнего штриха.</span></h2><p data-i="story5Text">Точное оформление бороды и линии шеи.</p></div>
+        <div class="story-copy" data-scene="6" aria-hidden="true"><p class="eyebrow" data-i="story6Kicker">07 / THE FINISH</p><h2 data-i="story6Title">Готовы<br><span>к своему образу?</span></h2><p data-i="story6Text">Выберите мастера и удобное время — прямо в демо.</p><a class="cta" href="#booking" data-i="storyCta">Выбрать время ↗</a></div>
+      </div>
+      <div class="story-object-stage">
+        <div class="story-halo"></div><div class="story-orbit"></div><div class="story-light-slice"></div>
+        <div class="story-chair-mark" data-i="storyChairMark">THE RITUAL / BAKU</div>
+        <img class="story-object story-object--chair" id="storyChair" src="barber-chair.png" alt="" aria-hidden="true">
+        <img class="story-object story-object--shears" id="storyShears" src="barber-shears.png" alt="" aria-hidden="true">
+        <img class="story-object story-object--comb" id="storyComb" src="barber-comb.png" alt="" aria-hidden="true">
+        <img class="story-object story-object--clipper" id="storyClipper" src="barber-clipper.png" alt="" aria-hidden="true">
+        <img class="story-object story-object--razor" id="storyRazor" src="barber-razor.png" alt="" aria-hidden="true">
+        <img class="story-object story-object--duster" id="storyDuster" src="barber-duster.png" alt="" aria-hidden="true">
+        <div class="story-clippings" id="storyClippings" aria-hidden="true"><i class="hair-piece" data-x="-98" data-y="74" data-z="80" data-spin="68" style="--hair-width:28px;--hair-angle:-25deg"></i><i class="hair-piece" data-x="76" data-y="102" data-z="-20" data-spin="-54" style="--hair-width:19px;--hair-angle:32deg"></i><i class="hair-piece" data-x="-152" data-y="136" data-z="-70" data-spin="102" style="--hair-width:34px;--hair-angle:8deg"></i><i class="hair-piece" data-x="134" data-y="58" data-z="100" data-spin="-88" style="--hair-width:24px;--hair-angle:-45deg"></i><i class="hair-piece" data-x="-48" data-y="158" data-z="40" data-spin="48" style="--hair-width:15px;--hair-angle:57deg"></i><i class="hair-piece" data-x="112" data-y="172" data-z="-90" data-spin="-125" style="--hair-width:31px;--hair-angle:-12deg"></i><i class="hair-piece" data-x="-126" data-y="46" data-z="-30" data-spin="72" style="--hair-width:20px;--hair-angle:74deg"></i><i class="hair-piece" data-x="42" data-y="126" data-z="130" data-spin="-66" style="--hair-width:26px;--hair-angle:21deg"></i></div>
+        <div class="story-object-caption"><span id="storyCounter">01 / 07</span><span data-i="storyScroll">ПРОКРУТИТЕ — СЦЕНЫ МЕНЯЮТСЯ</span></div>
+      </div>
+      <div class="story-progress" aria-hidden="true"><span class="story-progress-fill" id="storyProgressFill"></span></div>
+    </div>
+  </section>
+  <section class="booking-section" id="booking">
+    <div class="booking-copy reveal"><p class="eyebrow" data-i="bookingKicker">ВЫБЕРИТЕ УДОБНОЕ ВРЕМЯ</p><h2 data-i="bookingTitle">Ваша запись.<br><span>В несколько шагов.</span></h2><p data-i="bookingLead">Выберите услугу и мастера, откройте календарь и отметьте подходящий слот. Без звонка и ожидания ответа.</p><div class="booking-points"><span>01 <b data-i="bookingStep1">Услуга и мастер</b></span><span>02 <b data-i="bookingStep2">Дата и свободное время</b></span><span>03 <b data-i="bookingStep3">Подтверждение заявки</b></span></div></div>
+    <section class="chat-card" id="chatDemo" aria-label="Barbershop AI admin demo">
+      <div class="chat-head"><div class="avatar">✦</div><div><div class="bot-name" data-i="botName">Администратор барбершопа</div><div class="bot-status" data-i="online">● онлайн-запись · DEMO</div></div><span class="demo-tag">DEMO</span></div>
+      <div id="messages" class="messages" aria-live="polite"></div><div id="choices" class="choices"></div>
+      <form id="composer" class="composer"><input id="chatInput" autocomplete="off" data-placeholder="inputPlaceholder" placeholder="Спросите про услуги, цены или адрес…"><button class="send" aria-label="Send" type="submit">↑</button></form>
+    </section>
+  </section>
+  <section class="capabilities" id="capabilities">
+    <div class="cap-head reveal">
+      <div class="cap-kicker" data-i="capKicker">AI-АДМИНИСТРАТОР · ВОЗМОЖНОСТИ</div>
+      <h2 class="cap-title" data-i="capTitle">Что умеет AI-администратор</h2>
+      <p class="cap-lead" data-i="capLead">Помогает клиенту быстро получить ответ и пройти путь от вопроса до заявки — в любое время и на удобном языке.</p>
+    </div>
+    <div class="cap-grid">
+      <article class="cap-card reveal"><div class="cap-icon">◷</div><h3 data-i="cap1Title">Отвечает на вопросы</h3><p data-i="cap1Text">Объясняет услуги, цены, график работы, адрес и правила посещения.</p></article>
+      <article class="cap-card reveal"><div class="cap-icon">✂</div><h3 data-i="cap2Title">Помогает выбрать</h3><p data-i="cap2Text">Уточняет запрос и подсказывает подходящую услугу, мастера и свободное время.</p></article>
+      <article class="cap-card reveal"><div class="cap-icon">↗</div><h3 data-i="cap3Title">Фиксирует обращение</h3><p data-i="cap3Text">Собирает детали запроса и подготавливает их для передачи администратору.</p></article>
+    </div>
+    <p class="cap-honesty reveal" data-i="capDisclosure">В этом DEMO ответы работают по сценарию, свободные места примерные, а тестовая запись сохраняется только в вашем браузере. Реальное расписание, AI-подключение и отправка заявок настраиваются отдельно.</p>
+    <div class="cap-cta reveal"><a class="cta" data-wa data-i="ctaTalk" href="https://wa.me/994558401990" target="_blank" rel="noopener">Обсудить внедрение ↗</a><a class="cta wa" href="#chatDemo" data-i="ctaTry">Попробовать демо ↓</a></div>
+  </section>
+  <footer><span data-i="footerDemo">Демо-сценарий · тестовые данные только в этом браузере</span><a href="https://apexite.site">apexite.site</a></footer>
+</div>
+<script>
+(() => {
+  const DICT = {
+    ru: {
+      demoBadge:"● ДЕМО-РЕЖИМ",eyebrow:"BARBERSHOP · BOOKING DEMO",title:'Точность. Стиль.<br><span>Уверенность.</span>',
+      lead:"Премиальный сервис барбершопа — от первого вопроса до выбранного времени. AI-администратор помогает клиенту без ожидания.",
+      feature1:"Диалог на русском и азербайджанском",feature2:"Ответы на вопросы об услугах",feature3:"Календарь и свободные тестовые слоты",feature4:"Заявка сохраняется в демо на устройстве",note:"Слоты и ответы демонстрационные · реальные записи пока не принимаются.",
+      botName:"Администратор барбершопа",online:"● онлайн-запись · DEMO",inputPlaceholder:"Спросите про услуги, цены или адрес…",
+      welcome:"Здравствуйте! 👋 Я демо-администратор барбершопа. Подскажу по услугам или помогу оставить тестовую заявку. Что вас интересует?",
+      quick:["Посмотреть услуги","Часы и адрес","Оставить заявку"],price:"Стрижка — 25 ₼ · Борода — 15 ₼ · Комплекс — 35 ₼. Это демонстрационные цены. Выберите услугу, чтобы продолжить.",
+      faq:"Мы открыты ежедневно с 10:00 до 21:00. Адрес в этом демо условный: Баку, ул. Низами 42. Перед запуском замените пример на данные барбершопа.",
+      unknown:"Я пока умею отвечать на частые вопросы об услугах, ценах, графике и адресе. Или нажмите «Оставить заявку», чтобы проверить сценарий записи.",
+      pickService:"С удовольствием! Выберите услугу (цены указаны для демо):",pickMaster:"Отлично. К кому хотите записаться?",pickDate:"Выберите дату. Цифра на календаре показывает число свободных тестовых слотов:",calendarHint:"Наличие мест примерное и сохраняется только в этом браузере.",pickTime:"Свободное время на {date}:",placesShort:"своб.",fullShort:"нет мест",
+      confirm:"Подтвердить тестовую запись: «{service}», мастер {master}, {date} в {time}?",yes:"Сохранить DEMO-запись",no:"Начать заново",
+      saved:"Тестовая запись сохранена в этом браузере ✅\n\n{service} · {master} · {date}, {time}\n\nЭто DEMO: место не забронировано в барбершопе, уведомление не отправлено.",
+      canceled:"Хорошо. Ничего не сохранено. Если хотите, попробуем другой вариант.",serviceNames:["Стрижка","Борода","Стрижка + борода"],masters:["Эмин","Рауф","Любой мастер"],times:["10:30","12:00","13:30","15:00","16:30","18:00"],
+      summary:"ТЕСТОВЫЕ ЗАЯВКИ · ЭТОТ БРАУЗЕР",empty:"Пока нет тестовых заявок. Данные остаются только на этом устройстве.",request:"Заявка",footerDemo:"Демо-сценарий · тестовые данные только в этом браузере",
+      capKicker:"AI-АДМИНИСТРАТОР · ВОЗМОЖНОСТИ",capTitle:"Что умеет AI-администратор",capLead:"Помогает клиенту быстро получить ответ и пройти путь от вопроса до заявки — в любое время и на удобном языке.",
+      cap1Title:"Отвечает на вопросы",cap1Text:"Объясняет услуги, цены, график работы, адрес и правила посещения.",cap2Title:"Помогает выбрать",cap2Text:"Уточняет запрос и подсказывает подходящую услугу, мастера и свободное время.",cap3Title:"Фиксирует обращение",cap3Text:"Собирает детали запроса и подготавливает их для передачи администратору.",
+      capDisclosure:"В этом DEMO ответы работают по сценарию, свободные места примерные, а тестовая запись сохраняется только в вашем браузере. Реальное расписание, AI-подключение и отправка заявок настраиваются отдельно.",ctaTalk:"Обсудить внедрение в WhatsApp",ctaTry:"Попробовать демо",
+      navServices:"Услуги",navBooking:"Запись",navAi:"AI-администратор",scrollCue:"Прокрутите, чтобы узнать больше",heroStamp:"ПЕРСОНАЛЬНЫЙ СЕРВИС<br>В КАЖДОМ ДИАЛОГЕ",
+      servicesKicker:"BARBER SERVICES · DEMO PRICE",servicesTitle:"Сервис начинается<br><span>с вашего выбора.</span>",servicesLead:"Выберите услугу — AI-администратор покажет мастеров и свободное время.",
+      serviceHair:"Мужская стрижка",serviceHairText:"Форма, детали и аккуратная укладка.",serviceBeard:"Оформление бороды",serviceBeardText:"Чёткий контур и ухоженный вид.",serviceCombo:"Стрижка + борода",serviceComboText:"Полный уход за один визит.",serviceBook:"Выбрать услугу ↗",priceNote:"Цены примерные и используются только в DEMO.",
+      bookingKicker:"ВЫБЕРИТЕ УДОБНОЕ ВРЕМЯ",bookingTitle:"Ваша запись.<br><span>В несколько шагов.</span>",bookingLead:"Выберите услугу и мастера, откройте календарь и отметьте подходящий слот. Здесь вы увидите весь путь до заявки.",
+      bookingStep1:"Услуга и мастер",bookingStep2:"Дата и свободное время",bookingStep3:"Подтверждение заявки",
+      story0Kicker:"01 / КРЕСЛО",story0Title:"Место, где<br><span>начинается стиль.</span>",story0Text:"Войдите в атмосферу барбершопа.",
+      story1Kicker:"02 / РИТУАЛ",story1Title:"Почувствуйте<br><span>свой ритуал.</span>",story1Text:"Кресло, свет и внимание к каждой детали.",
+      story2Kicker:"03 / СТРИЖКА",story2Title:"Чистая линия.<br><span>Точная работа.</span>",story2Text:"Каждое движение ножниц формирует образ.",
+      story3Kicker:"04 / ФОРМА",story3Title:"Форма<br><span>с характером.</span>",story3Text:"Мастер выверяет силуэт до мелочей.",
+      story4Kicker:"05 / ПЕРЕХОД",story4Title:"Плавный переход.<br><span>Чёткая деталь.</span>",story4Text:"Машинка создаёт аккуратный контур и чистый fade.",
+      story5Kicker:"06 / КОНТУР",story5Title:"Контур<br><span>до последнего штриха.</span>",story5Text:"Точное оформление бороды и линии шеи.",
+      story6Kicker:"07 / ФИНИШ",story6Title:"Готовы<br><span>к своему образу?</span>",story6Text:"Выберите мастера и удобное время — прямо в демо.",storyCta:"Выбрать время ↗",storyChairMark:"THE RITUAL / BAKU",storyScroll:"ПРОКРУТИТЕ — СЦЕНЫ МЕНЯЮТСЯ"
+    },
+    az: {
+      demoBadge:"● DEMO REJİMİ",eyebrow:"BARBERSHOP · BOOKING DEMO",title:'Dəqiqlik. Üslub.<br><span>Özünəinam.</span>',
+      lead:"Bərbərxanada premium xidmət — ilk sualdan seçilən vaxta qədər. AI administrator müştəriyə gözləmədən kömək edir.",
+      feature1:"Azərbaycan və rus dillərində söhbət",feature2:"Xidmətlər barədə cavablar",feature3:"Təqvim və sınaq vaxtları",feature4:"Müraciət cihazda DEMO kimi saxlanır",note:"Vaxtlar və cavablar demodur · real rezervasiyalar hələ qəbul edilmir.",
+      botName:"Bərbərxana administratoru",online:"● onlayn qeydiyyat · DEMO",inputPlaceholder:"Xidmətlər, qiymətlər və ya ünvanı soruşun…",
+      welcome:"Salam! 👋 Mən bərbərxananın demo administratoruyam. Xidmətlər barədə məlumat verə və ya sınaq müraciəti yaratmağa kömək edə bilərəm. Sizə necə kömək edim?",
+      quick:["Xidmətlərə bax","İş vaxtı və ünvan","Müraciət yarat"],price:"Saç kəsimi — 25 ₼ · Saqqal — 15 ₼ · Kompleks — 35 ₼. Bunlar demo qiymətləridir. Davam etmək üçün xidmət seçin.",
+      faq:"Hər gün 10:00–21:00 açığıq. Demo ünvanı nümunədir: Bakı, Nizami küç. 42. Başlamazdan əvvəl bərbərxananın real məlumatları ilə əvəz edin.",
+      unknown:"Hazırda xidmətlər, qiymətlər, iş vaxtı və ünvan barədə tez-tez verilən suallara cavab verirəm. Ssenarini yoxlamaq üçün «Müraciət yarat» düyməsini seçin.",
+      pickService:"Əlbəttə! Xidməti seçin (qiymətlər demodur):",pickMaster:"Əla. Hansı ustaya yazılmaq istəyirsiniz?",pickDate:"Tarix seçin. Təqvimdəki rəqəm mövcud sınaq vaxtlarının sayını göstərir:",calendarHint:"Mövcudluq nümunədir və yalnız bu brauzerdə saxlanır.",pickTime:"{date} tarixinə boş vaxtlar:",placesShort:"boş",fullShort:"yer yoxdur",
+      confirm:"Sınaq qeydiyyatı təsdiqlənsin: «{service}», usta {master}, {date}, saat {time}?",yes:"DEMO qeydini saxla",no:"Yenidən başla",
+      saved:"Sınaq qeydi bu brauzerdə saxlanıldı ✅\n\n{service} · {master} · {date}, {time}\n\nBu DEMO-dur: bərbərxanada yer bron edilmədi və bildiriş göndərilmədi.",
+      canceled:"Oldu. Heç nə saxlanılmadı. İstəsəniz, başqa seçim edək.",serviceNames:["Saç kəsimi","Saqqal","Saç + saqqal"],masters:["Emin","Rauf","İstənilən usta"],times:["10:30","12:00","13:30","15:00","16:30","18:00"],
+      summary:"SINAQ MÜRACİƏTLƏRİ · BU BRAUZER",empty:"Hələ sınaq müraciəti yoxdur. Məlumatlar yalnız bu cihazda qalır.",request:"Müraciət",footerDemo:"Demo ssenarisi · sınaq məlumatları yalnız bu brauzerdə",
+      capKicker:"AI ADMİNİSTRATOR · İMKANLAR",capTitle:"AI administrator nə bacarır",capLead:"Müştəriyə tez cavab tapmağa və sualdan müraciətə qədər irəliləməyə kömək edir — istənilən vaxt, rahat dildə.",
+      cap1Title:"Sualları cavablandırır",cap1Text:"Xidmətlər, qiymətlər, iş saatları, ünvan və ziyarət qaydalarını izah edir.",cap2Title:"Seçim etməyə kömək edir",cap2Text:"Müştərinin istəyini dəqiqləşdirir, uyğun xidməti, ustanı və boş vaxtı tapmağa kömək edir.",cap3Title:"Müraciəti qeyd edir",cap3Text:"Sorğunun detallarını toplayır və administratora ötürülməsi üçün hazırlayır.",
+      capDisclosure:"Bu DEMO-da cavablar ssenari ilə işləyir, boş vaxtlar nümunədir, sınaq qeydi isə yalnız brauzerinizdə saxlanır. Real cədvəl, AI inteqrasiyası və müraciətlərin göndərilməsi ayrıca qurulur.",ctaTalk:"WhatsApp-da tətbiqi müzakirə edin",ctaTry:"Demoya baxın",
+      navServices:"Xidmətlər",navBooking:"Qeydiyyat",navAi:"AI administrator",scrollCue:"Davamı üçün aşağı sürüşdürün",heroStamp:"FƏRDİ XİDMƏT<br>HƏR SÖHBƏTDƏ",
+      servicesKicker:"BARBER SERVICES · DEMO PRICE",servicesTitle:"Xidmət seçiminizlə<br><span>başlayır.</span>",servicesLead:"Xidmət seçin — AI administrator usta və boş vaxtları göstərəcək.",
+      serviceHair:"Kişi saç kəsimi",serviceHairText:"Forma, detallar və səliqəli düzüm.",serviceBeard:"Saqqalın formaya salınması",serviceBeardText:"Dəqiq kontur və baxımlı görünüş.",serviceCombo:"Saç + saqqal",serviceComboText:"Bir ziyarətdə tam qulluq.",serviceBook:"Xidmət seç ↗",priceNote:"Qiymətlər nümunədir və yalnız DEMO üçündür.",
+      bookingKicker:"SİZƏ UYĞUN VAXTI SEÇİN",bookingTitle:"Qeydiyyatınız.<br><span>Bir neçə addımda.</span>",bookingLead:"Xidmət və usta seçin, təqvimi açın və uyğun vaxtı göstərin. Burada müraciətə qədər bütün prosesi sınaya bilərsiniz.",
+      bookingStep1:"Xidmət və usta",bookingStep2:"Tarix və boş vaxt",bookingStep3:"Müraciətin təsdiqi",
+      story0Kicker:"01 / KRESLO",story0Title:"Üslubun başladığı<br><span>məkan.</span>",story0Text:"Bərbərxananın atmosferinə daxil olun.",
+      story1Kicker:"02 / RİTUAL",story1Title:"Öz ritualınızı<br><span>hiss edin.</span>",story1Text:"Kreslo, işıq və hər detala diqqət.",
+      story2Kicker:"03 / KƏSİM",story2Title:"Təmiz xətt.<br><span>Dəqiq iş.</span>",story2Text:"Qayçının hər hərəkəti görünüşünüzü formalaşdırır.",
+      story3Kicker:"04 / FORMA",story3Title:"Xarakterli<br><span>forma.</span>",story3Text:"Usta silueti ən xırda detala qədər dəqiqləşdirir.",
+      story4Kicker:"05 / KEÇİD",story4Title:"Yumşaq keçid.<br><span>Aydın detal.</span>",story4Text:"Maşın səliqəli kontur və təmiz fade yaradır.",
+      story5Kicker:"06 / KONTUR",story5Title:"Son toxunuşa<br><span>qədər dəqiq.</span>",story5Text:"Saqqalın və boyun xəttinin dəqiq formaya salınması.",
+      story6Kicker:"07 / SON TOXUNUŞ",story6Title:"Yeni görünüşə<br><span>hazırsınız?</span>",story6Text:"Ustanı və uyğun vaxtı seçin — demo daxilində.",storyCta:"Vaxt seç ↗",storyChairMark:"RİTUAL / BAKI",storyScroll:"SÜRÜŞDÜRÜN — SƏHNƏLƏR DƏYİŞİR"
+    }
+  };
+  const SERVICES=[{price:25},{price:15},{price:35}],STORE="apexite_barbershop_demo_requests_v1";
+  let lang="ru",booking={};const messages=document.getElementById("messages"),choices=document.getElementById("choices"),t=(key)=>DICT[lang][key];
+  const safe=(s)=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  function add(text,who="bot"){const item=document.createElement("div");item.className="msg "+who;item.textContent=text;const tm=document.createElement("span");tm.className="time";tm.textContent=new Intl.DateTimeFormat(lang==="ru"?"ru-RU":"az-AZ",{hour:"2-digit",minute:"2-digit"}).format(new Date());item.appendChild(tm);messages.appendChild(item);messages.scrollTop=messages.scrollHeight}
+  function buttons(labels,action){choices.replaceChildren();labels.forEach((label,i)=>{const b=document.createElement("button");b.className="choice";b.type="button";b.textContent=label;b.addEventListener("click",()=>{add(label,"user");choices.replaceChildren();action(i)});choices.appendChild(b)})}
+  function readRequests(){try{const rows=JSON.parse(localStorage.getItem(STORE)||"[]");return Array.isArray(rows)?rows:[]}catch{return[]}}
+  function dateKey(date){return date.getFullYear()+"-"+String(date.getMonth()+1).padStart(2,"0")+"-"+String(date.getDate()).padStart(2,"0")}
+  function dateLabel(iso,options={weekday:"short",day:"numeric",month:"long"}){return new Intl.DateTimeFormat(lang==="ru"?"ru-RU":"az-AZ",options).format(new Date(iso+"T12:00:00"))}
+  function freeSlots(iso){const booked=new Set(readRequests().filter(r=>r.date===iso).map(r=>r.time));return t("times").filter(time=>!booked.has(time))}
+  function renderLog(){}
+  function start(){booking={};add(t("welcome"));buttons(t("quick"),(i)=>{if(i===0)services();else if(i===1){add(t("faq"));buttons([t("quick")[2]],services)}else services()})}
+  function services(){add(t("pickService"));buttons(t("serviceNames").map((s,i)=>s+" · "+SERVICES[i].price+" ₼"),(i)=>{booking.service=t("serviceNames")[i];master()})}
+  function master(){add(t("pickMaster"));buttons(t("masters"),(i)=>{booking.master=t("masters")[i];calendar()})}
+  function showTimes(iso){booking.date=iso;add(t("pickTime").replace("{date}",dateLabel(iso)));const available=freeSlots(iso);if(!available.length){add(t("fullShort"));calendar();return}buttons(available.map(time=>time+" · 1 "+t("placesShort")),(i)=>{booking.time=available[i];const confirm=t("confirm").replace("{service}",booking.service).replace("{master}",booking.master).replace("{date}",dateLabel(iso)).replace("{time}",booking.time);add(confirm);buttons([t("yes"),t("no")],(n)=>{if(n===0)save();else{add(t("canceled"));start()}})})}
+  function calendar(){
+    add(t("pickDate"));
+    const panel=document.createElement("div");panel.className="calendar-panel";
+    const today=new Date();today.setHours(0,0,0,0);const last=new Date(today);last.setDate(last.getDate()+30);let shown=new Date(today.getFullYear(),today.getMonth(),1);
+    const top=document.createElement("div");top.className="calendar-top";const title=document.createElement("div");title.className="calendar-month";const nav=document.createElement("div");nav.className="calendar-nav";
+    const prev=document.createElement("button");prev.type="button";prev.textContent="‹";prev.setAttribute("aria-label",lang==="ru"?"Предыдущий месяц":"Əvvəlki ay");
+    const next=document.createElement("button");next.type="button";next.textContent="›";next.setAttribute("aria-label",lang==="ru"?"Следующий месяц":"Növbəti ay");nav.append(prev,next);top.append(title,nav);panel.appendChild(top);
+    const grid=document.createElement("div");grid.className="calendar-grid";panel.appendChild(grid);
+    const hint=document.createElement("div");hint.className="calendar-hint";hint.textContent=t("calendarHint");panel.appendChild(hint);
+    function draw(){
+      title.textContent=new Intl.DateTimeFormat(lang==="ru"?"ru-RU":"az-AZ",{month:"long",year:"numeric"}).format(shown);
+      grid.replaceChildren();
+      const baseMonday=new Date(2024,0,1);for(let i=0;i<7;i++){const wd=new Date(baseMonday);wd.setDate(baseMonday.getDate()+i);const cell=document.createElement("div");cell.className="calendar-weekday";cell.textContent=new Intl.DateTimeFormat(lang==="ru"?"ru-RU":"az-AZ",{weekday:"short"}).format(wd);grid.appendChild(cell)}
+      const first=new Date(shown.getFullYear(),shown.getMonth(),1),offset=(first.getDay()+6)%7,count=new Date(shown.getFullYear(),shown.getMonth()+1,0).getDate(),rows=Math.ceil((offset+count)/7);
+      for(let i=0;i<rows*7;i++){
+        const dayNumber=i-offset+1;
+        if(dayNumber<1||dayNumber>count){const blank=document.createElement("div");blank.className="calendar-day empty";grid.appendChild(blank);continue}
+        const date=new Date(shown.getFullYear(),shown.getMonth(),dayNumber);date.setHours(0,0,0,0);const iso=dateKey(date),remaining=freeSlots(iso),button=document.createElement("button");button.type="button";button.className="calendar-day"+(remaining.length?"":" full");button.disabled=date<today||date>last||remaining.length===0;button.setAttribute("aria-label",dateLabel(iso,{weekday:"long",day:"numeric",month:"long"})+", "+remaining.length+" "+t("placesShort"));const number=document.createElement("strong");number.textContent=String(dayNumber);const countLabel=document.createElement("small");countLabel.textContent=remaining.length?remaining.length+" "+t("placesShort"):t("fullShort");button.append(number,countLabel);button.addEventListener("click",()=>{add(dateLabel(iso),"user");showTimes(iso)});grid.appendChild(button)
+      }
+      const firstMonth=new Date(today.getFullYear(),today.getMonth(),1),lastMonth=new Date(last.getFullYear(),last.getMonth(),1);prev.disabled=shown<=firstMonth;next.disabled=shown>=lastMonth
+    }
+    prev.addEventListener("click",()=>{shown=new Date(shown.getFullYear(),shown.getMonth()-1,1);draw()});next.addEventListener("click",()=>{shown=new Date(shown.getFullYear(),shown.getMonth()+1,1);draw()});draw();messages.appendChild(panel);messages.scrollTop=messages.scrollHeight;choices.replaceChildren()
+  }
+  function save(){const data=readRequests();data.push({...booking,created:new Date().toISOString(),demo:true});try{localStorage.setItem(STORE,JSON.stringify(data))}catch{}const saved=t("saved").replace("{service}",booking.service).replace("{master}",booking.master).replace("{date}",dateLabel(booking.date)).replace("{time}",booking.time);add(saved);renderLog();buttons([t("no"),lang==="ru"?"Задать вопрос":"Sual ver"],(i)=>{if(i===0)start();else add(t("unknown"))})}
+  function answer(raw){const s=raw.toLowerCase();if(/услуг|цен|стриж|бород|хидм|qiym|saç|saqqal/.test(s)){add(t("price"));buttons([t("quick")[2]],services)}else if(/адрес|график|врем|работ|ünvan|iş vaxt|saat/.test(s)){add(t("faq"));buttons([t("quick")[2]],services)}else if(/запис|заяв|брон|rezerv|müraci|yazıl/.test(s)){services()}else add(t("unknown"))}
+  function setLang(value){lang=value;document.documentElement.lang=value;document.querySelectorAll("[data-i]").forEach(el=>el.innerHTML=t(el.dataset.i));document.querySelectorAll("[data-placeholder]").forEach(el=>el.placeholder=t(el.dataset.placeholder));document.querySelectorAll("[data-wa]").forEach(el=>{el.href="https://wa.me/994558401990?text="+encodeURIComponent(value==="ru"?"Здравствуйте! Хочу обсудить AI-администратора для барбершопа.":"Salam! Bərbərxanam üçün AI administratorun tətbiqini müzakirə etmək istəyirəm.")});document.getElementById("langRu").classList.toggle("active",value==="ru");document.getElementById("langAz").classList.toggle("active",value==="az");messages.replaceChildren();start();renderLog()}
+  document.getElementById("composer").addEventListener("submit",(e)=>{e.preventDefault();const input=document.getElementById("chatInput"),value=input.value.trim();if(!value)return;input.value="";add(value,"user");answer(value)});
+  document.getElementById("langRu").addEventListener("click",()=>setLang("ru"));document.getElementById("langAz").addEventListener("click",()=>setLang("az"));
+  document.querySelectorAll("[data-service-index]").forEach(button=>button.addEventListener("click",()=>{const index=Number(button.dataset.serviceIndex);document.getElementById("chatDemo").scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});messages.replaceChildren();choices.replaceChildren();booking={service:t("serviceNames")[index]};add(booking.service,"user");master()}));
+  const motionOK=!window.matchMedia("(prefers-reduced-motion: reduce)").matches,photo=document.getElementById("roomPhoto");
+  const story=document.getElementById("craftMotion"),storySticky=story.querySelector(".story-sticky"),sceneTexts=[...document.querySelectorAll(".story-copy")],storyCounter=document.getElementById("storyCounter"),storyProgress=document.getElementById("storyProgressFill"),storyHalo=story.querySelector(".story-halo"),storyOrbit=story.querySelector(".story-orbit"),storySlice=story.querySelector(".story-light-slice"),storyFilm=document.getElementById("storyFilm"),storyBackdrops=[...story.querySelectorAll(".story-backdrop")],hairPieces=[...document.querySelectorAll(".hair-piece")];
+  const tracks=[
+    [document.getElementById("storyChair"),[[0,32,10,-130,-7,30,-14,.68,.68],[.55,0,0,10,0,0,0,1,1],[1.15,-25,-12,-35,0,-18,8,.91,.72],[1.8,-165,70,-220,24,-56,32,.52,0]]],
+    [document.getElementById("storyShears"),[[1.55,170,-80,-220,35,-65,42,.48,0],[2.08,0,0,35,0,-8,28,1,1],[2.42,-38,14,55,-8,14,-18,.94,.9],[2.82,-160,-70,-130,22,38,-72,.58,0]]],
+    [document.getElementById("storyComb"),[[2.48,-190,95,-235,48,38,-48,.45,0],[3.02,0,0,45,0,-12,-25,1,1],[3.3,28,-10,65,2,28,22,.92,.84],[3.72,195,-92,-190,-36,-52,68,.48,0]]],
+    [document.getElementById("storyClipper"),[[3.55,125,120,-245,34,-52,-44,.5,0],[4.02,0,0,48,-6,10,18,1,1],[4.38,-24,20,72,5,-14,4,1.03,1],[4.78,-180,-88,-230,-38,48,75,.5,0]]],
+    [document.getElementById("storyRazor"),[[4.55,185,90,-260,30,-62,-72,.48,0],[5.04,0,0,35,6,-8,38,.96,1],[5.42,-68,-24,48,-8,18,-22,.9,.82],[5.84,-190,82,-220,-28,58,-98,.48,0]]],
+    [document.getElementById("storyDuster"),[[5.62,-168,92,-250,52,32,-60,.46,0],[6,0,0,34,0,0,-28,1,1],[6.28,22,-28,65,-8,14,24,1.02,.97],[6.6,182,-108,-220,36,52,78,.52,0]]]
+  ];
+  function sampleTrack(frames,position){let a=frames[0],b=frames[frames.length-1];for(let i=0;i<frames.length-1;i++){if(position>=frames[i][0]&&position<=frames[i+1][0]){a=frames[i];b=frames[i+1];break}}if(position<a[0])return a.map((v,i)=>i===8?0:v);if(position>b[0])return b.map((v,i)=>i===8?0:v);const raw=(position-a[0])/Math.max(.0001,b[0]-a[0]),mix=raw*raw*(3-2*raw);return a.map((v,i)=>i===0?position:v+(b[i]-v)*mix)}
+  function paintStory(){const rect=story.getBoundingClientRect(),travel=Math.max(1,story.offsetHeight-window.innerHeight),progress=Math.max(0,Math.min(1,-rect.top/travel)),position=progress*(sceneTexts.length-1),centers=[.55,2.7,4.55,6],fadeRange=1.85,raw=centers.map(center=>Math.max(0,1-Math.abs(position-center)/fadeRange)),total=raw.reduce((a,b)=>a+b,0)||1;sceneTexts.forEach((el,i)=>{const weight=Math.max(0,1-Math.abs(position-i));el.style.opacity=String(weight);el.style.transform="translate3d(0,calc(-50% + "+((1-weight)*44)+"px),0) rotateX("+((1-weight)*13)+"deg) scale("+(0.96+weight*.04)+")";el.classList.toggle("active",weight>.5);el.setAttribute("aria-hidden",weight>.5?"false":"true")});storyBackdrops.forEach((layer,i)=>{const weight=raw[i]/total,offset=position-centers[i],zoom=1.08+(1-weight)*.12+Math.max(0,Math.sin(progress*Math.PI*4+i)*.035),x=offset*-13,y=Math.sin(progress*Math.PI*3+i)*9,depth=-95+weight*105,ry=offset*(i%2?1.5:-1.5);layer.style.opacity=String(weight);layer.style.transform="translate3d("+x+"px,"+y+"px,"+depth+"px) rotateX("+(offset*.65)+"deg) rotateY("+ry+"deg) scale("+zoom+")";layer.style.filter="brightness("+(.68+weight*.32)+") saturate("+(.76+weight*.38)+") blur("+((1-weight)*4.5)+"px)"});const handoff=Math.max(0,...[1.6,3.62,5.42].map(at=>1-Math.abs(position-at)/.18));storyFilm.style.opacity=String(.82+handoff*.16);tracks.forEach(([el,frames])=>{const [,x,y,z,rx,ry,rz,scale,opacity]=sampleTrack(frames,position);el.style.opacity=String(Math.max(0,Math.min(1,opacity)));el.style.transform="translate3d("+x+"px,"+y+"px,"+z+"px) rotateX("+rx+"deg) rotateY("+ry+"deg) rotateZ("+rz+"deg) scale("+scale+")"});const cutPulse=Math.max(0,1-Math.abs(position-2.42)/.48);hairPieces.forEach(piece=>{const x=Number(piece.dataset.x),y=Number(piece.dataset.y),z=Number(piece.dataset.z),spin=Number(piece.dataset.spin);piece.style.opacity=String(cutPulse);piece.style.transform="translate3d("+(x*cutPulse)+"px,"+(y*cutPulse)+"px,"+(z*cutPulse)+"px) rotateZ("+(spin*cutPulse)+"deg) scale("+(.25+cutPulse*.75)+")"});storySticky.dataset.scene=String(Math.round(position));storyHalo.style.setProperty("--halo-scale",(.86+Math.abs(Math.sin(progress*Math.PI*5))*.22).toFixed(3));storyHalo.style.setProperty("--halo-blur",(Math.max(0,Math.sin(progress*Math.PI*6))*7).toFixed(2)+"px");storyOrbit.style.setProperty("--orbit-angle",(progress*420-35).toFixed(2)+"deg");storySlice.style.setProperty("--slice-angle",(-38+progress*118).toFixed(2)+"deg");storySlice.style.setProperty("--slice-x",((progress*230)%100-50)+"%");storySlice.style.setProperty("--slice-opacity",(.14+Math.abs(Math.sin(progress*Math.PI*6))*.42).toFixed(3));storyCounter.textContent=String(Math.min(sceneTexts.length,Math.floor(position)+1)).padStart(2,"0")+" / "+String(sceneTexts.length).padStart(2,"0");storyProgress.style.width=(progress*100)+"%"}
+  if(motionOK){let raf=0,pointer=[0,0];const paint=()=>{raf=0;const depth=Math.max(-130,Math.min(0,-window.scrollY*.13));photo.style.setProperty("--parallax-y",depth+"px");photo.style.setProperty("--tilt-x",(-pointer[1]*1.3).toFixed(2)+"deg");photo.style.setProperty("--tilt-y",(pointer[0]*1.7+window.scrollY*.004).toFixed(2)+"deg");paintStory()};const schedule=()=>{if(!raf)raf=requestAnimationFrame(paint)};window.addEventListener("scroll",schedule,{passive:true});window.addEventListener("pointermove",e=>{pointer=[e.clientX/window.innerWidth*2-1,e.clientY/window.innerHeight*2-1];schedule()},{passive:true});if("IntersectionObserver"in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("in-view");observer.unobserve(entry.target)}}),{threshold:.15});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el))}else document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in-view"));document.querySelectorAll(".service-card,.cap-card").forEach(card=>{card.addEventListener("pointermove",e=>{const r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;card.style.transform="rotateX("+(-y*4)+"deg) rotateY("+(x*5)+"deg) translateZ(3px)"});card.addEventListener("pointerleave",()=>card.style.transform="")});paintStory()}else document.querySelectorAll(".reveal").forEach(el=>el.classList.add("in-view"));
+  setLang("ru");
+})();
+</script>
+</body>
+</html>

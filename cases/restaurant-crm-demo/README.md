@@ -1,0 +1,21 @@
+# Restaurant CRM demo
+
+**Статус / Status:** Демо / Demo
+
+## RU
+**Что это и зачем.** Демо CRM ресторана для видео-презентации: заявки, меню, рассылки, панель владельца.
+
+**Как работает.** Одна HTML-страница с режимом «Показ» для записи экрана.
+
+**Стек.** HTML, CSS, JavaScript
+
+**Где код и как запустить.** Код будет добавлен.
+
+## EN
+**What it is and why.** A restaurant CRM demo for a video showcase: requests, menu, mailings, owner dashboard.
+
+**How it works.** A single HTML page with a showcase mode for screen recording.
+
+**Stack.** HTML, CSS, JavaScript
+
+**Code and how to run.** Code will be added.

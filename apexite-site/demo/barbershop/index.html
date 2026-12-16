@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample Barber Co. — demo barbershop website by APEXITE</title>
+<meta name="description" content="Demo website for a barbershop, made by APEXITE. Sample content: the shop, address and prices are not real.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<style>
+:root{--ink:#14110d;--ink2:#1d1913;--paper:#f4ede1;--gold:#c9a45c;--muted:#a79c8a;--line:#3a3227;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:16px/1.6 var(--sans)}
+a{color:inherit}
+.demo-bar{background:var(--gold);color:var(--ink);font-size:14px;text-align:center;padding:8px 14px}
+.demo-bar a{font-weight:700}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:rgba(20,17,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-family:var(--serif);font-size:22px;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--gold);font-weight:400}
+nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;color:var(--muted);font-size:15px}nav a:hover{color:var(--paper)}
+.btn{display:inline-block;white-space:nowrap;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px;border:1px solid var(--gold);cursor:pointer;font-size:15px}
+.btn.ghost{background:transparent;color:var(--paper);border-color:var(--line)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:56px 0}
+.kicker{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:13px;margin:0}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.08;margin:12px 0 16px}
+h1{font-size:clamp(38px,6vw,68px)}h2{font-size:clamp(28px,4vw,42px)}
+.lead{color:#d9cfbf;font-size:18px;max-width:520px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero img{width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+.item{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.item b{font-family:var(--serif);font-size:20px;font-weight:400}.item .p{color:var(--gold);font-family:var(--serif);font-size:20px}
+.item span:not(.p){color:var(--muted);font-size:14px;grid-column:1/-1}
+.note{color:var(--muted);font-size:14px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery img{width:100%;height:220px;object-fit:cover;border-radius:12px;background:#000;border:1px solid var(--line)}
+.gallery img.wide{grid-column:span 2}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:9px 0;border-bottom:1px solid var(--line)}.hours td+td{text-align:right;color:#d9cfbf}
+.map{border:1px dashed var(--line);border-radius:16px;min-height:260px;display:grid;place-items:center;text-align:center;color:var(--muted);padding:20px;background:var(--ink2)}
+.book{background:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:16px}
+.pick{display:flex;flex-wrap:wrap;gap:8px}.pick button{background:transparent;border:1px solid var(--line);color:var(--paper);border-radius:999px;padding:9px 14px;cursor:pointer;font:inherit;font-size:14px}
+.pick button[aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.book label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.result{min-height:24px;color:var(--gold)}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+@media (max-width:820px){nav{display:none}.hero,.visit{grid-template-columns:1fr}.hero img{aspect-ratio:16/11}.menu{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:150px}header .btn{margin-left:auto;padding:9px 16px}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo website made by APEXITE. The shop, address and prices are sample content. <a href="/us/">Get a site like this for your shop →</a></div>
+<header><div class="wrap">
+  <a class="logo" href="#top">SAMPLE <b>BARBER CO.</b></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav>
+  <a class="btn" href="#book">Book now</a>
+</div></header>
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <p class="kicker">Barbershop · Your City</p>
+    <h1>Sharp cuts.<br>Clean fades.<br>No guesswork.</h1>
+    <p class="lead">Classic cuts, skin fades, beard work and hot towel shaves. Pick a service, choose a time, and your chair is ready when you walk in.</p>
+    <div class="actions"><a class="btn" href="#book">Book a chair</a><a class="btn ghost" href="#services">See prices</a></div>
+  </div>
+  <img src="/demo/barbershop/img/interior.jpg" alt="Barbershop interior with a leather barber chair and a lit mirror" width="700" height="700">
+</div>
+
+<section id="services"><div class="wrap">
+  <p class="kicker">Menu</p><h2>Services &amp; prices</h2>
+  <div class="menu">
+    <div class="item"><b>Haircut</b><span class="p">$35</span><span>Clipper and scissor work, styled finish · 45 min</span></div>
+    <div class="item"><b>Skin fade</b><span class="p">$40</span><span>Bald or skin fade, blended clean · 45 min</span></div>
+    <div class="item"><b>Haircut &amp; beard</b><span class="p">$55</span><span>Full haircut plus beard shape and line-up · 1 hr</span></div>
+    <div class="item"><b>Beard trim</b><span class="p">$25</span><span>Shape, line-up and hot towel · 30 min</span></div>
+    <div class="item"><b>Hot towel shave</b><span class="p">$40</span><span>Straight razor, warm towels, cool finish · 40 min</span></div>
+    <div class="item"><b>Kids cut (12 &amp; under)</b><span class="p">$25</span><span>Patient, quick and clean · 30 min</span></div>
+  </div>
+  <p class="note">Sample menu. On your site we show your real services, prices and durations.</p>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <p class="kicker">The shop</p><h2>Gallery</h2>
+  <div class="gallery">
+    <img class="wide" src="/demo/barbershop/img/tools.jpg" alt="Clippers, scissors and comb on a marble counter" loading="lazy">
+    <img src="/demo/barbershop/img/chair.jpg" alt="Leather barber chair" loading="lazy">
+    <img src="/demo/barbershop/img/razor.jpg" alt="Straight razor" loading="lazy">
+    <img src="/demo/barbershop/img/clipper.jpg" alt="Hair clipper" loading="lazy">
+    <img src="/demo/barbershop/img/shears.jpg" alt="Barber scissors" loading="lazy">
+    <img class="wide" src="/demo/barbershop/img/comb.jpg" alt="Barber comb" loading="lazy">
+  </div>
+  <p class="note">On your site this is your own work: cuts, the shop, your team. We can also link your Instagram here.</p>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <p class="kicker">Online booking</p><h2>Book your chair</h2>
+  <div class="book" data-book>
+    <label>Service</label>
+    <div class="pick" data-group="service"><button type="button">Haircut — $35</button><button type="button">Skin fade — $40</button><button type="button">Haircut &amp; beard — $55</button><button type="button">Beard trim — $25</button></div>
+    <label>Day</label>
+    <div class="pick" data-group="day"></div>
+    <label>Time</label>
+    <div class="pick" data-group="time"><button type="button">10:00 AM</button><button type="button">12:00 PM</button><button type="button">2:00 PM</button><button type="button">4:00 PM</button><button type="button">6:00 PM</button></div>
+    <div><button type="button" class="btn" data-confirm>Request this time</button></div>
+    <p class="result" role="status" aria-live="polite"></p>
+  </div>
+  <p class="note">In the demo nothing is booked. On your site this button opens the booking app you already use (Booksy, Square, Vagaro, StyleSeat) or sends you a text with the request.</p>
+</div></section>
+
+<section id="visit"><div class="wrap visit">
+  <div>
+    <p class="kicker">Visit</p><h2>Hours &amp; location</h2>
+    <p>123 Main Street, Your City<br><span class="note">Sample address</span></p>
+    <table class="hours"><tbody>
+      <tr><td>Monday</td><td>Closed</td></tr>
+      <tr><td>Tuesday – Friday</td><td>10 AM – 7 PM</td></tr>
+      <tr><td>Saturday</td><td>9 AM – 5 PM</td></tr>
+      <tr><td>Sunday</td><td>10 AM – 3 PM</td></tr>
+    </tbody></table>
+    <div class="actions"><a class="btn" href="#book">Book now</a><a class="btn ghost" href="#visit">Call or text</a></div>
+  </div>
+  <div class="map">Google Map with your address and a "Get directions" button goes here.</div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Sample Barber Co. is a demo. Not a real business.</span><span>Website by <a href="/us/">APEXITE</a></span></div></footer>
+<script>
+(() => {
+  const box = document.querySelector('[data-book]');
+  const days = box.querySelector('[data-group=day]');
+  const d = new Date();
+  for (let i = 1, n = 0; n < 5 && i < 10; i++) {
+    const x = new Date(d); x.setDate(d.getDate() + i);
+    if (x.getDay() === 1) continue; // closed Monday
+    const b = document.createElement('button'); b.type = 'button';
+    b.textContent = x.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+    days.appendChild(b); n++;
+  }
+  box.querySelectorAll('.pick').forEach(g => g.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  }));
+  const out = box.querySelector('.result');
+  box.querySelector('[data-confirm]').addEventListener('click', () => {
+    const pick = n => box.querySelector(`[data-group=${n}] [aria-pressed=true]`)?.textContent;
+    const s = pick('service'), day = pick('day'), t = pick('time');
+    out.textContent = s && day && t
+      ? `Demo: ${s}, ${day} at ${t}. On a real site this goes to the shop's booking app.`
+      : 'Pick a service, a day and a time.';
+  });
+})();
+</script>
+</body>
+</html>

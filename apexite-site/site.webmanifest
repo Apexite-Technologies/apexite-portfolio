@@ -1,0 +1,16 @@
+{
+  "name": "APEXITE Technologies",
+  "short_name": "APEXITE",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070911",
+  "theme_color": "#070911",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "tabs": {
+  "services": {"title": "Услуги", "columns": ["slug","category","order","published",
+    "title_ru","title_en","title_az","short_ru","short_en","short_az","pain_ru","pain_en","pain_az",
+    "solution_ru","solution_en","solution_az","features_ru","features_en","features_az",
+    "deliverables_ru","deliverables_en","deliverables_az","technologies","timeline_ru","timeline_en","timeline_az",
+    "price_mode","currency","price_min","price_max","setup_fee","monthly_fee","api_costs_extra",
+    "price_note_ru","price_note_en","price_note_az","related_cases",
+    "seo_title_ru","seo_title_en","seo_title_az","seo_desc_ru","seo_desc_en","seo_desc_az"]},
+  "categories": {"title": "Категории", "columns": ["slug","order","title_ru","title_en","title_az","summary_ru","summary_en","summary_az"]},
+  "cases": {"title": "Кейсы", "columns": ["slug","product","status","published","title_ru","title_en","title_az","description_ru","description_en","description_az","demo_urls"]},
+  "faq": {"title": "FAQ", "columns": ["service","q_ru","a_ru","q_en","a_en","q_az","a_az"]}
+ },
+ "listColumns": ["features_ru","features_en","features_az","deliverables_ru","deliverables_en","deliverables_az","demo_urls"],
+ "commaColumns": ["technologies","related_cases"]
+}
