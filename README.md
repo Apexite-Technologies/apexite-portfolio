@@ -11,9 +11,9 @@
 
 ---
 
-Это портфолио агентства APEXITE. Здесь собраны наши проекты: работающие сайты, AI-агенты, прототипы и демо. У каждого проекта своя папка в [`cases/`](cases/) с описанием на русском и английском: что это, зачем, как работает, стек и как запустить. Статусы честные: если это демо, так и написано.
+Это портфолио агентства APEXITE. Здесь собраны наши проекты: работающие сайты, AI-агенты, прототипы и демо. У каждого проекта своя папка в [`cases/`](cases/) с описанием на русском и английском: что это, зачем, как работает, стек и как запустить. Демо помечены как демо.
 
-This is the APEXITE agency portfolio: live websites, AI agents, prototypes and demos. Each project has a folder in [`cases/`](cases/) with a Russian and English description: what it is, why, how it works, the stack and how to run it. Statuses are honest: a demo is labelled as a demo.
+This is the APEXITE agency portfolio: live websites, AI agents, prototypes and demos. Each project has a folder in [`cases/`](cases/) with a Russian and English description: what it is, why, how it works, the stack and how to run it. Demos are labelled as demos.
 
 ## Проекты / Projects
 
