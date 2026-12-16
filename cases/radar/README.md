@@ -9,7 +9,7 @@
 
 **Стек.** n8n, JavaScript (Code nodes), Gemini API, Telegram Bot API, Google Sheets, Apps Script
 
-**Где код и как запустить.** Код узлов: [`/radar`](../../radar). Полная схема workflow будет добавлена после чистки от ключей.
+**Где код и как запустить.** Узлы: [`/radar`](../../radar). Экспорт workflow (без credentials, chat id заменён на `REDACTED_CHAT_ID`) и исходники узлов: [`code/`](code/). Импортируйте JSON в n8n как новый неактивный workflow и подключите свои credentials.
 
 ## EN
 **What it is and why.** An n8n agent watches new projects on freelance marketplaces; AI scores them and drafts a reply; a card arrives in Telegram. Replies are sent only after human approval.
@@ -18,4 +18,4 @@
 
 **Stack.** n8n, JavaScript (Code nodes), Gemini API, Telegram Bot API, Google Sheets, Apps Script
 
-**Code and how to run.** Node code: [`/radar`](../../radar). The full workflow export will be added after removing credentials.
+**Code and how to run.** Nodes: [`/radar`](../../radar). Workflow exports (credentials removed, chat id replaced with `REDACTED_CHAT_ID`) and node sources: [`code/`](code/). Import the JSON into n8n as a new inactive workflow and attach your own credentials.

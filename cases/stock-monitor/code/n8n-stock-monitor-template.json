@@ -1,0 +1,80 @@
+{
+ "name": "APEXIDE HoReCa — Stock Monitor (isolated demo template)",
+ "nodes": [
+  {
+   "parameters": {
+    "httpMethod": "POST",
+    "path": "apexide-horeca-stock-demo",
+    "responseMode": "usingRespondToWebhook",
+    "options": {}
+   },
+   "id": "64b76f91-a0a0-4c6b-b8f5-000000000001",
+   "name": "Receive inventory snapshot",
+   "type": "n8n-nodes-base.webhook",
+   "typeVersion": 2,
+   "position": [
+    240,
+    300
+   ]
+  },
+  {
+   "parameters": {
+    "jsCode": "const input = $input.first().json;\nconst body = input.body ?? input;\nconst rows = Array.isArray(body.rows) ? body.rows : [];\nif (!rows.length) throw new Error('Expected JSON body: { tenant_id, restaurant_id, rows: [...] }');\nif (!body.tenant_id || !body.restaurant_id) throw new Error('tenant_id and restaurant_id are required');\nconst seen = new Set();\nconst result = rows.map((r, index) => {\n  const product = String(r.product_id ?? r.name ?? '').trim();\n  const unit = String(r.unit ?? '').trim();\n  const qty = Number(r.qty); const min = Number(r.min);\n  const invalid = !product || !unit || !Number.isFinite(qty) || !Number.isFinite(min) || qty < 0 || min < 0;\n  const key = `${body.tenant_id}|${body.restaurant_id}|${product}|${unit}`.toLowerCase();\n  const duplicate = seen.has(key); seen.add(key);\n  const status = invalid ? 'invalid' : qty === 0 ? 'out_of_stock' : qty < min ? 'below_minimum' : 'normal';\n  return { tenant_id: String(body.tenant_id), restaurant_id: String(body.restaurant_id), product_id: String(r.product_id ?? product), name: product || `Invalid row ${index + 1}`, category: r.category ?? null, unit: unit || null, qty: Number.isFinite(qty) ? qty : null, min: Number.isFinite(min) ? min : null, reorder_to_min: invalid ? null : Math.max(0, min - qty), status, invalid, duplicate, source_updated_at: r.updated_at ?? null, snapshot_at: new Date().toISOString() };\n});\nconst counts = { out_of_stock: 0, below_minimum: 0, normal: 0, invalid: 0, duplicate: 0 };\nfor (const r of result) { if (r.invalid) counts.invalid++; else counts[r.status]++; if (r.duplicate) counts.duplicate++; }\nreturn [{ json: { demo: true, tenant_id: String(body.tenant_id), restaurant_id: String(body.restaurant_id), row_count: result.length, counts, rows: result, notes: ['Reorder quantities are target-to-minimum only; no consumption forecast or pack-size adjustment.', 'Mixed units must not be summed.', 'This template does not persist data, call Gemini, or make purchases.'] } }];"
+   },
+   "id": "64b76f91-a0a0-4c6b-b8f5-000000000002",
+   "name": "Validate and classify (Code)",
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    500,
+    300
+   ]
+  },
+  {
+   "parameters": {
+    "respondWith": "json",
+    "responseBody": "={{ $json }}",
+    "options": {
+     "responseCode": 200
+    }
+   },
+   "id": "64b76f91-a0a0-4c6b-b8f5-000000000003",
+   "name": "Return stock analysis",
+   "type": "n8n-nodes-base.respondToWebhook",
+   "typeVersion": 1.1,
+   "position": [
+    760,
+    300
+   ]
+  }
+ ],
+ "connections": {
+  "Receive inventory snapshot": {
+   "main": [
+    [
+     {
+      "node": "Validate and classify (Code)",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Validate and classify (Code)": {
+   "main": [
+    [
+     {
+      "node": "Return stock analysis",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "active": false,
+ "settings": {
+  "executionOrder": "v1"
+ },
+ "versionId": "64b76f91-a0a0-4c6b-b8f5-000000000004"
+}

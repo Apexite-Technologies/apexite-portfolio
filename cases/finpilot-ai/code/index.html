@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#0b1120" />
+  <title>FinPilot AI — Личный</title>
+  <style>
+    :root {
+      --bg: #0b1120; --card: #111827; --card-dark: #060a14; --border: #1e293b;
+      --text: #f8fafc; --muted: #94a3b8; --green: #10b981; --amber: #f59e0b;
+      --red: #f43f5e; --purple: #a855f7; --blue: #38bdf8;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding-bottom: 84px; user-select: none; }
+    button, input, select { font-family: inherit; cursor: pointer; touch-action: manipulation; }
+    .header { position: sticky; top: 0; z-index: 30; background: rgba(11, 17, 32, 0.96); border-bottom: 1px solid var(--border); padding: 10px 14px; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+    .brand { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .logo { width: 34px; height: 34px; border-radius: 10px; background: rgba(16, 185, 129, 0.16); border: 1px solid rgba(16, 185, 129, 0.4); color: var(--green); font-weight: 800; font-size: 17px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .title { font-weight: 700; font-size: 14px; }
+    .title span { color: var(--green); }
+    .status { font-size: 10px; color: var(--muted); display: flex; align-items: center; gap: 5px; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 140px; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--amber); display: inline-block; flex-shrink: 0; }
+    .dot.ok { background: var(--green); }
+    .dot.err { background: var(--red); }
+    .controls { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+    .btn-sm { background: #1e293b; border: 1px solid #334155; color: var(--amber); padding: 6px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; }
+    .btn-sm.active { background: rgba(16, 185, 129, 0.16); border-color: rgba(16, 185, 129, 0.45); color: #6ee7b7; }
+    select.month-sel, select.cat-sel { background: #1e293b; border: 1px solid #334155; color: var(--text); padding: 6px 8px; border-radius: 10px; font-size: 11px; outline: none; }
+    select.cat-sel { width: 100%; padding: 9px 10px; font-size: 12px; background: var(--card-dark); }
+    .icon-btn { background: #1e293b; border: 1px solid #334155; color: var(--text); width: 28px; height: 28px; border-radius: 10px; font-size: 13px; display: flex; align-items: center; justify-content: center; }
+    .container { max-width: 460px; margin: 0 auto; padding: 12px 14px; display: flex; flex-direction: column; gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.28); }
+    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .label-cap { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: var(--green); }
+    .input-row { display: flex; gap: 8px; align-items: center; }
+    .mic-btn { width: 46px; height: 46px; border-radius: 14px; border: none; background: var(--green); color: #052e16; font-size: 20px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .mic-btn.listening { background: var(--red); color: #fff; animation: pulse 1.2s infinite; }
+    @keyframes pulse { 0% { transform: scale(0.95); } 50% { transform: scale(1.04); } 100% { transform: scale(0.95); } }
+    .input-wrap { position: relative; flex: 1; }
+    .text-in { width: 100%; background: var(--card-dark); border: 1px solid #334155; border-radius: 14px; padding: 12px 44px 12px 12px; color: #fff; font-size: 14px; outline: none; }
+    .text-in:focus { border-color: var(--green); }
+    .send-btn { position: absolute; right: 5px; top: 5px; width: 34px; height: 34px; border-radius: 10px; border: none; background: var(--green); color: #052e16; font-weight: 800; font-size: 16px; }
+    .cat-box { margin-top: 10px; background: var(--card-dark); border: 1px solid var(--border); border-radius: 14px; padding: 10px; }
+    .cat-row-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 11px; color: var(--muted); }
+    .cat-rem { font-size: 12px; font-weight: 700; color: var(--green); margin-top: 8px; }
+    .cat-rem.warn { color: var(--amber); }
+    .cat-rem.over { color: var(--red); }
+    .cat-adv { font-size: 11px; color: #cbd5e1; line-height: 1.4; margin-top: 4px; }
+    .hint { margin-top: 9px; font-size: 12px; color: #6ee7b7; background: rgba(6, 78, 59, 0.45); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 10px; padding: 8px 10px; display: none; }
+    .chips { display: flex; gap: 7px; overflow-x: auto; padding-top: 11px; scrollbar-width: none; }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip { flex-shrink: 0; padding: 7px 11px; border-radius: 11px; font-size: 12px; font-weight: 600; border: 1px solid; background: transparent; }
+    .chip.green { color: #6ee7b7; border-color: rgba(16,185,129,0.35); background: rgba(16,185,129,0.12); }
+    .chip.amber { color: #fcd34d; border-color: rgba(245,158,11,0.35); background: rgba(245,158,11,0.12); }
+    .chip.blue { color: #7dd3fc; border-color: rgba(56,189,248,0.35); background: rgba(56,189,248,0.12); }
+    .chip.purple { color: #d8b4fe; border-color: rgba(168,85,247,0.35); background: rgba(168,85,247,0.12); }
+    .bal-row { display: flex; justify-content: space-between; align-items: flex-start; }
+    .bal-big { font-size: 30px; font-weight: 800; margin-top: 2px; }
+    .badge { font-size: 11px; background: #1e293b; color: #cbd5e1; padding: 3px 8px; border-radius: 99px; margin-left: 6px; vertical-align: middle; }
+    .prog-wrap { margin-top: 12px; }
+    .prog-head { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-bottom: 5px; }
+    .prog-bg { width: 100%; height: 8px; background: #1e293b; border-radius: 99px; overflow: hidden; }
+    .prog-fill { height: 100%; background: var(--green); width: 0%; transition: width 0.25s; }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+    .stat-box { background: var(--card-dark); border: 1px solid var(--border); border-radius: 12px; padding: 9px; }
+    .stat-lbl { font-size: 10px; color: var(--muted); }
+    .stat-val { font-size: 14px; font-weight: 700; margin-top: 2px; }
+    .tx-item { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+    .tx-note { font-size: 13px; font-weight: 600; color: #e2e8f0; }
+    .tx-meta { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .tx-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .del-btn { background: none; border: none; color: #64748b; font-size: 14px; padding: 4px; }
+    .nav { position: fixed; bottom: 0; left: 0; right: 0; z-index: 30; background: rgba(11, 17, 32, 0.97); border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(3, 1fr); padding: 8px 0; }
+    .nav-btn { background: none; border: none; color: var(--muted); display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11px; font-weight: 600; }
+    .nav-btn.active { color: var(--green); }
+    .hidden { display: none !important; }
+    .modal-bg { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,0.78); display: flex; align-items: center; justify-content: center; padding: 16px; }
+    .modal-box { background: var(--card); border: 1px solid #334155; border-radius: 18px; padding: 16px; width: 100%; max-width: 380px; }
+    .modal-actions { display: flex; gap: 8px; margin-top: 12px; }
+    .btn-primary { flex: 1; background: var(--green); color: #052e16; border: none; padding: 10px; border-radius: 11px; font-weight: 700; font-size: 13px; }
+    .btn-sec { background: #1e293b; color: #cbd5e1; border: none; padding: 10px 14px; border-radius: 11px; font-size: 13px; }
+    .check-row { display: flex; justify-content: space-between; align-items: center; background: var(--card-dark); border: 1px solid var(--border); padding: 10px 12px; border-radius: 12px; margin-top: 8px; }
+    .chk-box { width: 20px; height: 20px; border-radius: 6px; border: 1px solid #475569; display: inline-flex; align-items: center; justify-content: center; margin-right: 9px; font-size: 12px; }
+    .chk-box.done { background: var(--green); border-color: var(--green); color: #052e16; font-weight: 800; }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="logo">₼</div>
+      <div>
+        <div class="title">FinPilot <span>AI</span></div>
+        <div id="syncStatus" class="status"><span class="dot"></span> Готово</div>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="apiKeyBtn" class="btn-sm" onclick="openApiModal()">🔑 AI</button>
+      <button id="webhookBtn" class="btn-sm active" onclick="openWebhookModal()" title="Ссылка вебхука таблицы">🔗</button>
+      <select id="monthSelect" class="month-sel" onchange="changeMonth(this.value)">
+        <option value="2026-11">Ноя 2026</option>
+        <option value="2026-12">Дек 2026</option>
+        <option value="2027-01">Янв 2027</option>
+        <option value="2027-02">Фев 2027</option>
+      </select>
+      <button class="icon-btn" onclick="syncOfflineQueue(true)" title="Синхронизировать">↻</button>
+    </div>
+  </header>
+
+  <div id="apiModal" class="modal-bg hidden">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <strong style="font-size:14px;">Ключ Gemini API</strong>
+        <button onclick="closeModal('apiModal')" style="background:none;border:none;color:#94a3b8;font-size:16px;">✕</button>
+      </div>
+      <p style="font-size:12px;color:#94a3b8;line-height:1.4;margin-bottom:10px;">
+        Ключ из Google AI Studio (AIzaSy...). При слабой сети таймаут 2 сек, и фраза сразу разбирается локально.
+      </p>
+      <input id="apiKeyInput" type="text" class="text-in" style="padding-right:12px;" placeholder="AIzaSy..." />
+      <div class="modal-actions">
+        <button class="btn-primary" onclick="saveApiKey()">Сохранить</button>
+        <button class="btn-sec" onclick="closeModal('apiModal')">Отмена</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="webhookModal" class="modal-bg hidden">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+        <strong style="font-size:14px;">Вебхук Google Таблицы</strong>
+        <button onclick="closeModal('webhookModal')" style="background:none;border:none;color:#94a3b8;font-size:16px;">✕</button>
+      </div>
+      <p style="font-size:12px;color:#94a3b8;line-height:1.4;margin-bottom:10px;">
+        URL веб-приложения Apps Script (.../exec) для отправки записей в таблицу.
+      </p>
+      <input id="webhookInput" type="text" class="text-in" style="padding-right:12px;" placeholder="https://script.google.com/macros/s/.../exec" />
+      <div class="modal-actions">
+        <button class="btn-primary" onclick="saveWebhookUrl()">Сохранить URL</button>
+        <button class="btn-sec" onclick="closeModal('webhookModal')">Отмена</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="tab-home" style="display:flex;flex-direction:column;gap:14px;">
+      <div class="card">
+        <div class="card-top">
+          <span id="parserModeLabel" class="label-cap">● Мульти-ввод + контроль лимита</span>
+          <span id="queueBadge" style="font-size:11px;color:#fcd34d;display:none;">⏳ Очередь: 0</span>
+        </div>
+
+        <div class="input-row">
+          <button id="micBtn" class="mic-btn" onclick="toggleVoice()">🎙️</button>
+          <div class="input-wrap">
+            <input id="smartInput" class="text-in" type="text" placeholder="Сто манат заработал 15 потратил на чай..." oninput="updateCategoryHelperFromText()" onkeydown="if(event.key==='Enter') handleSmartSubmit()" />
+            <button id="sendBtn" class="send-btn" onclick="handleSmartSubmit()">→</button>
+          </div>
+        </div>
+
+        <div class="cat-box">
+          <div class="cat-row-top">
+            <span>Категория расхода (для контроля лимита):</span>
+            <span id="catBadgeAuto" style="color:#6ee7b7;">Авто / выбор</span>
+          </div>
+          <select id="expenseCategorySelect" class="cat-sel" onchange="onExpenseCategoryChange()">
+            <option value="auto">Авто-определение по фразе</option>
+            <option value="Продукты">Продукты (лимит 500 ₼)</option>
+            <option value="Мясо">Мясо (лимит 100 ₼)</option>
+            <option value="Онлайн-учёба">Онлайн-учёба (лимит 365 ₼)</option>
+            <option value="Дети и памперсы">Дети и памперсы (лимит 150 ₼)</option>
+            <option value="Быт, авто и связь">Быт, авто и связь (лимит 105 ₼)</option>
+          </select>
+          <div id="catRemainingText" class="cat-rem">Остаток в категории «Продукты»: 500 ₼ из 500 ₼</div>
+          <div id="catAdviceText" class="cat-adv">Совет: держи продукты в пределах 500 ₼ и мясо в пределах 100 ₼, чтобы не сбить цель +300 ₼ в кармане.</div>
+        </div>
+
+        <div id="voiceHint" class="hint"></div>
+
+        <div class="chips">
+          <button class="chip green" onclick="quickAdd('income','Детские выплаты','75 000 ₽ с детских',1550,'75000 ₽')">+ Детские 1550 ₼</button>
+          <button class="chip amber" onclick="quickAdd('debt','Кредитор A IT (долг)','Платёж Кредитору A IT',500,'500 ₼')">- Кредитор A IT 500 ₼</button>
+          <button class="chip amber" onclick="quickAdd('debt','Кредитор B (долг)','Перевод Кредитору B 15 000 ₽',310,'15000 ₽')">- Кредитор B 310 ₼</button>
+          <button class="chip blue" onclick="quickAdd('expense','Онлайн-учёба','Оплата онлайн-учёбы',365,'365 ₼')">- Учёба 365 ₼</button>
+          <button class="chip purple" onclick="quickAdd('rosca','Касса взаимопомощи','Взнос в кассу',200,'200 ₼')">- Касса 200 ₼</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="bal-row">
+          <div>
+            <div style="font-size:12px;color:#94a3b8;">Остаток в кармане за месяц</div>
+            <div style="margin-top:2px;">
+              <span id="pocketBalance" class="bal-big">0 ₼</span>
+              <span id="goalBadge" class="badge">Цель: +300 ₼</span>
+            </div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-size:11px;color:#94a3b8;">Резерв (Касса)</div>
+            <div id="roscaTotal" style="font-size:16px;font-weight:700;color:#c084fc;margin-top:2px;">0 ₼</div>
+          </div>
+        </div>
+
+        <div class="prog-wrap">
+          <div class="prog-head">
+            <span>Прогресс до цели +300 ₼ в кармане</span>
+            <span id="goalPercent" style="color:#10b981;font-weight:700;">0%</span>
+          </div>
+          <div class="prog-bg"><div id="goalBar" class="prog-fill"></div></div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-lbl">Доходы</div>
+            <div id="sumIncome" class="stat-val" style="color:#10b981;">+0 ₼</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-lbl">Жизнь + Учёба</div>
+            <div id="sumLife" class="stat-val" style="color:#f43f5e;">-0 ₼</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-lbl">Долги + Касса</div>
+            <div id="sumDebts" class="stat-val" style="color:#f59e0b;">-0 ₼</div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div style="display:flex;justify-content:space-between;padding:0 4px 8px;font-size:11px;color:#94a3b8;">
+          <span style="font-weight:700;text-transform:uppercase;">Последние операции</span>
+          <span id="txCount">0 записей</span>
+        </div>
+        <div id="txList"></div>
+      </div>
+    </section>
+
+    <section id="tab-limits" class="hidden" style="display:flex;flex-direction:column;gap:10px;">
+      <div class="card">
+        <strong style="font-size:14px;">Лимиты расходов на месяц</strong>
+        <p style="font-size:12px;color:#94a3b8;margin-top:4px;">Продукты 500 ₼ • Мясо 100 ₼ • Учёба 365 ₼ • Дети 150 ₼ • Быт/авто 105 ₼</p>
+      </div>
+      <div id="limitsContainer" style="display:flex;flex-direction:column;gap:10px;"></div>
+    </section>
+
+    <section id="tab-debts" class="hidden" style="display:flex;flex-direction:column;gap:14px;">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+          <strong style="font-size:14px;">Основные долги</strong>
+          <button onclick="resetDebtsPrompt()" style="background:none;border:none;color:#94a3b8;font-size:12px;text-decoration:underline;">Править</button>
+        </div>
+
+        <div style="background:#060a14;border:1px solid #1e293b;border-radius:12px;padding:12px;margin-bottom:10px;">
+          <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;">
+            <span style="color:#fcd34d;">Кредитор A IT (машина + айти)</span>
+            <span id="hasanRemaining">10 000 ₼</span>
+          </div>
+          <div class="prog-bg" style="margin:8px 0;"><div id="hasanBar" class="prog-fill" style="background:#f59e0b;"></div></div>
+          <div style="display:flex;justify-content:space-between;font-size:11px;color:#94a3b8;">
+            <span>Старт: 10 000 ₼</span>
+            <span id="hasanMonths">Осталось ~36 мес. по 500 ₼</span>
+          </div>
+        </div>
+
+        <div style="background:#060a14;border:1px solid #1e293b;border-radius:12px;padding:12px;">
+          <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;">
+            <span style="color:#fcd34d;">Кредитор B (долг в рублях)</span>
+            <span id="bahaRemaining">500 000 ₽</span>
+          </div>
+          <div class="prog-bg" style="margin:8px 0;"><div id="bahaBar" class="prog-fill" style="background:#f59e0b;"></div></div>
+          <div style="display:flex;justify-content:space-between;font-size:11px;color:#94a3b8;">
+            <span>Старт: 500 000 ₽</span>
+            <span id="bahaMonths">Осталось ~57 мес. по 15 000 ₽</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <strong style="font-size:14px;">Закрытие мелких долгов с техники</strong>
+        <div id="smallDebtsList"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="nav">
+    <button id="nav-home" class="nav-btn active" onclick="switchTab('home')"><span>🏠</span><span>Учёт</span></button>
+    <button id="nav-limits" class="nav-btn" onclick="switchTab('limits')"><span>📊</span><span>Лимиты</span></button>
+    <button id="nav-debts" class="nav-btn" onclick="switchTab('debts')"><span>💰</span><span>Долги</span></button>
+  </nav>
+
+  <script>
+    var RUB_TO_AZN = 0.0207;
+    var DEFAULT_WEBHOOK_URL = 'https://script.google.com/macros/s/YOUR_APPS_SCRIPT_DEPLOYMENT_ID/exec';
+    var LOCAL_KEY = 'finpilot_personal_v8';
+    var QUEUE_KEY = 'finpilot_personal_queue_v8';
+
+    var CATEGORY_LIMITS = [
+      { key: 'Продукты', limit: 500, color: '#3b82f6' },
+      { key: 'Мясо', limit: 100, color: '#f97316' },
+      { key: 'Онлайн-учёба', limit: 365, color: '#38bdf8' },
+      { key: 'Дети и памперсы', limit: 150, color: '#818cf8' },
+      { key: 'Быт, авто и связь', limit: 105, color: '#10b981' }
+    ];
+
+    var appState = {
+      currentMonth: '2026-11',
+      geminiApiKey: '',
+      webhookUrl: DEFAULT_WEBHOOK_URL,
+      transactions: [],
+      debts: { hasanInitial: 10000, hasanPaid: 0, bahaInitialRub: 500000, bahaPaidRub: 0 },
+      smallDebts: [
+        { id: 'hasan_nb', label: 'Кредитор A (ноутбук)', amount: 900, paid: false },
+        { id: 'emin', label: 'Человек C (машина)', amount: 1000, paid: false },
+        { id: 'shukran', label: 'Человек D', amount: 510, paid: false },
+        { id: 'ruslan', label: 'Человек E', amount: 150, paid: false }
+      ]
+    };
+
+    var offlineQueue = [];
+    var isSyncing = false;
+    var selectedExpenseCategory = 'auto';
+
+    function setSyncStatus(state, text) {
+      var el = document.getElementById('syncStatus');
+      var cls = state === 'ok' ? 'ok' : (state === 'err' ? 'err' : '');
+      el.innerHTML = '<span class="dot ' + cls + '"></span> ' + text;
+    }
+
+    function updateBadges() {
+      var btn = document.getElementById('apiKeyBtn');
+      var lbl = document.getElementById('parserModeLabel');
+      if (appState.geminiApiKey) {
+        btn.className = 'btn-sm active';
+        btn.textContent = '✨ AI';
+        lbl.textContent = '● Gemini AI + контроль лимита';
+      } else {
+        btn.className = 'btn-sm';
+        btn.textContent = '🔑 AI';
+        lbl.textContent = '● Быстрый RU-парсер + лимиты';
+      }
+      var wb = document.getElementById('webhookBtn');
+      wb.className = appState.webhookUrl ? 'btn-sm active' : 'btn-sm';
+    }
+
+    function updateQueueBadge() {
+      var b = document.getElementById('queueBadge');
+      if (offlineQueue.length > 0) { b.style.display = 'inline'; b.textContent = '⏳ Очередь: ' + offlineQueue.length; }
+      else { b.style.display = 'none'; }
+    }
+
+    function initApp() {
+      try {
+        var c = localStorage.getItem(LOCAL_KEY);
+        if (c) { var p = JSON.parse(c); for (var k in p) appState[k] = p[k]; }
+        if (!appState.webhookUrl) appState.webhookUrl = DEFAULT_WEBHOOK_URL;
+        var q = localStorage.getItem(QUEUE_KEY);
+        if (q) offlineQueue = JSON.parse(q) || [];
+      } catch (e) {}
+
+      document.getElementById('monthSelect').value = appState.currentMonth;
+      updateBadges();
+      updateQueueBadge();
+      renderAll();
+
+      setTimeout(function() {
+        if (appState.webhookUrl && offlineQueue.length > 0 && navigator.onLine) {
+          syncOfflineQueue(true);
+        } else {
+          setSyncStatus(appState.webhookUrl ? 'ok' : '', appState.webhookUrl ? 'Вебхук готов' : 'Локальный кэш');
+        }
+      }, 200);
+      window.addEventListener('online', function() { syncOfflineQueue(true); });
+    }
+
+    function enqueueAndSync(newTxList) {
+      if (newTxList && newTxList.length > 0) {
+        for (var i = 0; i < newTxList.length; i++) offlineQueue.push(newTxList[i]);
+        localStorage.setItem(QUEUE_KEY, JSON.stringify(offlineQueue));
+      }
+      localStorage.setItem(LOCAL_KEY, JSON.stringify(appState));
+      updateQueueBadge();
+      syncOfflineQueue(false);
+    }
+
+    function syncOfflineQueue(force) {
+      if (!appState.webhookUrl) { setSyncStatus('', 'Сохранено в памяти'); return; }
+      if (!navigator.onLine || isSyncing) { setSyncStatus('err', 'Оффлайн • Очередь: ' + offlineQueue.length); return; }
+      var batch = offlineQueue.slice();
+      if (batch.length === 0 && !force) return;
+
+      isSyncing = true;
+      setSyncStatus('sync', 'Отправка...');
+      fetch(appState.webhookUrl, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ transactions: batch, state: appState })
+      }).then(function() {
+        isSyncing = false;
+        var sent = {};
+        for (var i = 0; i < batch.length; i++) sent[batch[i].id] = true;
+        offlineQueue = offlineQueue.filter(function(t) { return !sent[t.id]; });
+        localStorage.setItem(QUEUE_KEY, JSON.stringify(offlineQueue));
+        for (var j = 0; j < appState.transactions.length; j++) {
+          if (sent[appState.transactions[j].id]) appState.transactions[j].pending = false;
+        }
+        localStorage.setItem(LOCAL_KEY, JSON.stringify(appState));
+        updateQueueBadge();
+        renderAll();
+        setSyncStatus('ok', 'Отправлено в таблицу');
+      }).catch(function() {
+        isSyncing = false;
+        setSyncStatus('err', 'Ошибка отправки');
+      });
+    }
+
+    function getCategoryLimitObj(catKey) {
+      for (var i = 0; i < CATEGORY_LIMITS.length; i++) {
+        if (CATEGORY_LIMITS[i].key === catKey) return CATEGORY_LIMITS[i];
+      }
+      return CATEGORY_LIMITS[0];
+    }
+
+    function getCategorySpentInMonth(catKey, monthTxs) {
+      return monthTxs.filter(function(t) {
+        return t.type === 'expense' && t.category === catKey;
+      }).reduce(function(s, t) { return s + (Number(t.amountAZN) || 0); }, 0);
+    }
+
+    function detectExpenseCategoryFromText(lowerText) {
+      if (/(мяс|говядин|баранин|куриц|фарш|стейк)/.test(lowerText)) return 'Мясо';
+      if (/(учеб|учёб|курс|обучен)/.test(lowerText)) return 'Онлайн-учёба';
+      if (/(дет|памперс|подгуз|ребен|ребён|игруш|сад|школ)/.test(lowerText)) return 'Дети и памперсы';
+      if (/(бензин|авто|машин|связ|интернет|коммунал|свет|газ|вод|аптек|быт|хоз)/.test(lowerText)) return 'Быт, авто и связь';
+      if (/(еда|продукт|хлеб|овощ|фрукт|кофе|чай|обед|ужин|магазин|базар|маркет|молок|сыр|масл|рис|макарон)/.test(lowerText)) return 'Продукты';
+      return null;
+    }
+
+    function onExpenseCategoryChange() {
+      selectedExpenseCategory = document.getElementById('expenseCategorySelect').value;
+      updateCategoryHelperFromText();
+    }
+
+    function updateCategoryHelperFromText() {
+      var inputVal = (document.getElementById('smartInput').value || '').toLowerCase();
+      var detected = detectExpenseCategoryFromText(inputVal);
+      var activeCat = selectedExpenseCategory !== 'auto' ? selectedExpenseCategory : (detected || 'Продукты');
+
+      var monthTxs = appState.transactions.filter(function(t) { return t.month === appState.currentMonth; });
+      var catObj = getCategoryLimitObj(activeCat);
+      var spent = Math.round(getCategorySpentInMonth(activeCat, monthTxs) * 100) / 100;
+      var remaining = Math.round((catObj.limit - spent) * 100) / 100;
+
+      var income = 0, life = 0, debts = 0;
+      for (var i = 0; i < monthTxs.length; i++) {
+        var t = monthTxs[i];
+        if (t.type === 'income') income += t.amountAZN;
+        else if (t.type === 'rosca' || t.type === 'debt') debts += t.amountAZN;
+        else life += t.amountAZN;
+      }
+      var pocket = Math.round((income - life - debts) * 100) / 100;
+
+      var remEl = document.getElementById('catRemainingText');
+      var advEl = document.getElementById('catAdviceText');
+      var badgeEl = document.getElementById('catBadgeAuto');
+
+      badgeEl.textContent = selectedExpenseCategory === 'auto' ? (detected ? 'Авто: ' + detected : 'Авто: Продукты') : 'Выбрано: ' + activeCat;
+
+      if (remaining > 0) {
+        remEl.className = 'cat-rem' + (remaining <= catObj.limit * 0.2 ? ' warn' : '');
+        remEl.textContent = 'Остаток в категории «' + activeCat + '»: ' + remaining + ' ₼ из ' + catObj.limit + ' ₼ (потрачено ' + spent + ' ₼)';
+      } else {
+        remEl.className = 'cat-rem over';
+        remEl.textContent = 'Перелимит в «' + activeCat + '»: +' + Math.abs(remaining) + ' ₼ сверх ' + catObj.limit + ' ₼ (потрачено ' + spent + ' ₼)';
+      }
+
+      if (remaining < 0) {
+        advEl.textContent = 'Рекомендация: лимит «' + activeCat + '» уже исчерпан — бери следующие покупки из остатка в кармане (' + pocket + ' ₼), не создавая новых долгов.';
+      } else if (pocket < 300) {
+        advEl.textContent = 'Рекомендация: в «' + activeCat + '» осталось ' + remaining + ' ₼, но остаток в кармане пока ' + pocket + ' ₼ (до цели +300 ₼ нужно ещё ' + Math.max(0, Math.round(300 - pocket)) + ' ₼) — трать только необходимое.';
+      } else {
+        advEl.textContent = 'Рекомендация: в «' + activeCat + '» свободно ' + remaining + ' ₼, цель +300 ₼ в кармане уже закрыта (' + pocket + ' ₼). Придерживайся лимита, чтобы сохранить запас.';
+      }
+    }
+
+    function normalizeNumbersText(str) {
+      var clean = str.replace(/(\d)[\.\s](\d{3})(?=[^0-9]|$)/g, '$1$2');
+      clean = clean.replace(/^что\s+(?:манат|манас|ман)\b/i, '100 манат');
+
+      var wordMap = [
+        ['тысяча', 1000], ['тысячи', 1000], ['тысяч', 1000],
+        ['пятьсот', 500], ['четыреста', 400], ['триста', 300], ['двести', 200],
+        ['сто', 100],
+        ['девяносто', 90], ['восемьдесят', 80], ['семьдесят', 70], ['шестьдесят', 60],
+        ['пятьдесят', 50], ['сорок', 40], ['тридцать', 30], ['двадцать', 20],
+        ['пятнадцать', 15], ['четырнадцать', 14], ['тринадцать', 13], ['двенадцать', 12], ['одиннадцать', 11],
+        ['десять', 10], ['девять', 9], ['восемь', 8], ['семь', 7], ['шесть', 6],
+        ['пять', 5], ['четыре', 4], ['три', 3], ['два', 2], ['две', 2], ['один', 1], ['одна', 1], ['одно', 1]
+      ];
+
+      for (var i = 0; i < wordMap.length; i++) {
+        var w = wordMap[i][0];
+        var val = wordMap[i][1];
+        var rx = new RegExp('(^|[^а-яёa-z0-9])' + w + '(?=[^а-яёa-z0-9]|$)', 'gi');
+        clean = clean.replace(rx, '$1' + val);
+      }
+
+      clean = clean.replace(/\b(100|200|300|400|500)\s+(\d{1,2})\b/g, function(_, h, d) {
+        return String(Number(h) + Number(d));
+      });
+      clean = clean.replace(/\b(20|30|40|50|60|70|80|90)\s+(\d)\b/g, function(_, t, u) {
+        return String(Number(t) + Number(u));
+      });
+
+      return clean;
+    }
+
+    function parseWithGeminiAI(text) {
+      var controller = new AbortController();
+      var timer = setTimeout(function() { controller.abort(); }, 2000);
+      var prompt = 'Разбери фразу на отдельные финансовые операции (валюта AZN, 1 RUB = ' + RUB_TO_AZN + ' AZN). Фраза: "' + text + '". Верни ТОЛЬКО JSON-массив объектов с полями: type ("income"|"expense"|"debt"|"rosca"), category ("Детские выплаты"|"Личный заработок"|"Продукты"|"Мясо"|"Онлайн-учёба"|"Дети и памперсы"|"Быт, авто и связь"|"Кредитор A IT (долг)"|"Кредитор B (долг)"|"Касса взаимопомощи"), note, amountAZN, rawAmount, rawRub.';
+      var url = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=' + encodeURIComponent(appState.geminiApiKey);
+      return fetch(url, {
+        method: 'POST',
+        signal: controller.signal,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.1, responseMimeType: 'application/json' } })
+      }).then(function(r) {
+        clearTimeout(timer);
+        if (!r.ok) throw new Error('HTTP');
+        return r.json();
+      }).then(function(d) {
+        var raw = (d.candidates && d.candidates[0] && d.candidates[0].content.parts[0].text) || '[]';
+        var arr = JSON.parse(raw);
+        return Array.isArray(arr) ? arr : [arr];
+      }).catch(function(err) {
+        clearTimeout(timer);
+        throw err;
+      });
+    }
+
+    function classifySegment(segText) {
+      var lower = segText.toLowerCase();
+      var m = lower.match(/(\d+(?:,\d+)?)/);
+      if (!m) return null;
+      var num = parseFloat(m[1].replace(',', '.'));
+      if (isNaN(num) || num <= 0) return null;
+
+      var isRub = /(^|[^а-яёa-z])(руб|₽|rub|р)(?=[^а-яёa-z]|$)/.test(lower);
+      var amountAZN = isRub ? Math.round(num * RUB_TO_AZN * 100) / 100 : num;
+      var rawAmount = isRub ? (num + ' ₽') : (num + ' ₼');
+
+      var type = 'expense';
+      if (/(заработал|пришло|приход|получил|доход|аванс|клиент|фриланс|продал|детские|плюс|\+)/.test(lower)) type = 'income';
+      else if (/(касс|лотере|резерв|отложил|в кассу)/.test(lower)) type = 'rosca';
+      else if (/(кредитор a|кредитор b|кредитору b|долг|вернул|отдал)/.test(lower)) type = 'debt';
+
+      var category = 'Продукты';
+      if (type === 'income') category = /(детск)/.test(lower) ? 'Детские выплаты' : 'Личный заработок';
+      else if (type === 'rosca') category = 'Касса взаимопомощи';
+      else if (type === 'debt') category = /(кредитор a)/.test(lower) ? 'Кредитор A IT (долг)' : (/(бах)/.test(lower) ? 'Кредитор B (долг)' : 'Погашение долга');
+      else {
+        var detectedCat = detectExpenseCategoryFromText(lower);
+        category = selectedExpenseCategory !== 'auto' ? selectedExpenseCategory : (detectedCat || 'Продукты');
+      }
+
+      return { type: type, category: category, note: segText.trim(), amountAZN: amountAZN, rawAmount: rawAmount, rawRub: isRub ? num : 0 };
+    }
+
+    function parseNaturalFallback(text) {
+      var normalized = normalizeNumbersText(text);
+      var splitText = normalized.replace(/(^|[^а-яёa-z0-9])(заработал|пришло|приход|получил|доход|аванс|потратил|ушло|расход|отдал|вернул|в кассу)(?=[^а-яёa-z0-9]|$)/gi, '$1 | $2');
+      var parts = splitText.split(/(?:\s*\|\s*|\s+и\s+|,|\s+а\s+ещё\s+|\s+плюс\s+|\s+потом\s+)/i);
+      var results = [];
+      var leftover = '';
+
+      for (var i = 0; i < parts.length; i++) {
+        var piece = parts[i].trim();
+        if (!piece) continue;
+        var candidate = leftover ? (leftover + ' ' + piece).trim() : piece;
+        var parsed = classifySegment(candidate);
+        if (parsed) {
+          results.push(parsed);
+          leftover = '';
+        } else {
+          leftover = candidate;
+        }
+      }
+
+      if (leftover) {
+        var lastParsed = classifySegment(leftover);
+        if (lastParsed) results.push(lastParsed);
+      }
+
+      if (results.length === 0) {
+        var fallbackOne = classifySegment(normalized);
+        if (fallbackOne) results.push(fallbackOne);
+      }
+
+      return results;
+    }
+
+    function handleSmartSubmit() {
+      var input = document.getElementById('smartInput');
+      var sendBtn = document.getElementById('sendBtn');
+      var text = input.value.trim();
+      if (!text) return;
+      sendBtn.disabled = true; sendBtn.textContent = '...';
+
+      var finish = function(items) {
+        sendBtn.disabled = false; sendBtn.textContent = '→';
+        if (!items || items.length === 0) { showHint('Не нашёл число. Пример: «100 манат заработал 15 потратил на чай»'); return; }
+        var nowStr = new Date().toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+        var created = items.map(function(item, idx) {
+          var finalCat = item.category || 'Продукты';
+          if ((item.type === 'expense' || !item.type) && selectedExpenseCategory !== 'auto') {
+            finalCat = selectedExpenseCategory;
+          }
+          return { id: Date.now() + '_' + idx, month: appState.currentMonth, date: nowStr, type: item.type || 'expense', category: finalCat, note: item.note || text, amountAZN: Number(item.amountAZN) || 0, rawAmount: item.rawAmount || (item.amountAZN + ' ₼'), rawRub: Number(item.rawRub) || 0, pending: !!appState.webhookUrl };
+        });
+        applyBatchTransactions(created);
+        input.value = '';
+        updateCategoryHelperFromText();
+      };
+
+      if (appState.geminiApiKey && navigator.onLine) {
+        showHint('AI (до 2 сек)...');
+        parseWithGeminiAI(text).then(function(items) {
+          hideHint();
+          finish(items);
+        }).catch(function() {
+          showHint('Разобрано локально (связь слабая)');
+          finish(parseNaturalFallback(text));
+        });
+      } else {
+        finish(parseNaturalFallback(text));
+      }
+    }
+
+    function quickAdd(type, category, note, amountAZN, rawAmount) {
+      var isRub = rawAmount.indexOf('₽') !== -1;
+      var rawRub = isRub ? parseFloat(rawAmount.replace(/[^\d.]/g, '')) : 0;
+      applyBatchTransactions([{ id: Date.now() + '_0', month: appState.currentMonth, date: new Date().toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }), type: type, category: category, note: note, amountAZN: amountAZN, rawAmount: rawAmount, rawRub: rawRub, pending: !!appState.webhookUrl }]);
+    }
+
+    function applyBatchTransactions(txList) {
+      for (var i = txList.length - 1; i >= 0; i--) {
+        var tx = txList[i];
+        appState.transactions.unshift(tx);
+        if (tx.type === 'debt') {
+          if (tx.category.indexOf('Кредитор A') !== -1) appState.debts.hasanPaid = (appState.debts.hasanPaid || 0) + tx.amountAZN;
+          else if (tx.category.indexOf('Кредитор B') !== -1) appState.debts.bahaPaidRub = (appState.debts.bahaPaidRub || 0) + (tx.rawRub > 0 ? tx.rawRub : Math.round(tx.amountAZN / RUB_TO_AZN));
+        }
+      }
+      renderAll();
+      enqueueAndSync(txList);
+    }
+
+    function deleteTx(id) {
+      var idx = -1;
+      for (var i = 0; i < appState.transactions.length; i++) { if (appState.transactions[i].id === id) { idx = i; break; } }
+      if (idx === -1) return;
+      var tx = appState.transactions[idx];
+      if (tx.type === 'debt') {
+        if (tx.category.indexOf('Кредитор A') !== -1) appState.debts.hasanPaid = Math.max(0, (appState.debts.hasanPaid || 0) - tx.amountAZN);
+        else if (tx.category.indexOf('Кредитор B') !== -1) appState.debts.bahaPaidRub = Math.max(0, (appState.debts.bahaPaidRub || 0) - (tx.rawRub > 0 ? tx.rawRub : Math.round(tx.amountAZN / RUB_TO_AZN)));
+      }
+      appState.transactions.splice(idx, 1);
+      offlineQueue = offlineQueue.filter(function(q) { return q.id !== id; });
+      localStorage.setItem(QUEUE_KEY, JSON.stringify(offlineQueue));
+      updateQueueBadge();
+      renderAll();
+      enqueueAndSync([]);
+    }
+
+    function toggleSmallDebt(id) {
+      for (var i = 0; i < appState.smallDebts.length; i++) { if (appState.smallDebts[i].id === id) { appState.smallDebts[i].paid = !appState.smallDebts[i].paid; break; } }
+      renderAll(); enqueueAndSync([]);
+    }
+
+    function changeMonth(val) { appState.currentMonth = val; renderAll(); enqueueAndSync([]); }
+
+    function resetDebtsPrompt() {
+      var h = prompt('Остаток долга Кредитору A IT (AZN):', Math.max(0, appState.debts.hasanInitial - appState.debts.hasanPaid));
+      if (h !== null && !isNaN(parseFloat(h))) { appState.debts.hasanInitial = parseFloat(h); appState.debts.hasanPaid = 0; }
+      var b = prompt('Остаток долга Кредитору B (RUB):', Math.max(0, appState.debts.bahaInitialRub - appState.debts.bahaPaidRub));
+      if (b !== null && !isNaN(parseFloat(b))) { appState.debts.bahaInitialRub = parseFloat(b); appState.debts.bahaPaidRub = 0; }
+      renderAll(); enqueueAndSync([]);
+    }
+
+    function openApiModal() { document.getElementById('apiKeyInput').value = appState.geminiApiKey || ''; document.getElementById('apiModal').classList.remove('hidden'); }
+    function openWebhookModal() { document.getElementById('webhookInput').value = appState.webhookUrl || DEFAULT_WEBHOOK_URL; document.getElementById('webhookModal').classList.remove('hidden'); }
+    function closeModal(id) { document.getElementById(id).classList.add('hidden'); }
+    function saveApiKey() { appState.geminiApiKey = document.getElementById('apiKeyInput').value.trim(); updateBadges(); closeModal('apiModal'); enqueueAndSync([]); }
+    function saveWebhookUrl() { appState.webhookUrl = document.getElementById('webhookInput').value.trim(); updateBadges(); closeModal('webhookModal'); syncOfflineQueue(true); }
+
+    function renderAll() {
+      var monthTxs = appState.transactions.filter(function(t) { return t.month === appState.currentMonth; });
+      var income = 0, life = 0, debts = 0;
+      for (var i = 0; i < monthTxs.length; i++) {
+        var t = monthTxs[i];
+        if (t.type === 'income') income += t.amountAZN;
+        else if (t.type === 'rosca' || t.type === 'debt') debts += t.amountAZN;
+        else life += t.amountAZN;
+      }
+      var pocket = Math.round((income - life - debts) * 100) / 100;
+      var roscaAll = appState.transactions.filter(function(t) { return t.type === 'rosca'; }).reduce(function(a, b) { return a + b.amountAZN; }, 0);
+
+      var pb = document.getElementById('pocketBalance');
+      pb.textContent = pocket + ' ₼';
+      pb.style.color = pocket >= 300 ? '#10b981' : (pocket < 0 ? '#f43f5e' : '#f8fafc');
+      document.getElementById('roscaTotal').textContent = roscaAll + ' ₼';
+
+      var pct = Math.max(0, Math.min(100, Math.round((pocket / 300) * 100)));
+      document.getElementById('goalPercent').textContent = pct + '%';
+      document.getElementById('goalBar').style.width = pct + '%';
+      document.getElementById('goalBadge').textContent = pocket >= 300 ? 'Цель достигнута!' : ('До цели: ' + Math.max(0, Math.round(300 - pocket)) + ' ₼');
+
+      document.getElementById('sumIncome').textContent = '+' + Math.round(income) + ' ₼';
+      document.getElementById('sumLife').textContent = '-' + Math.round(life) + ' ₼';
+      document.getElementById('sumDebts').textContent = '-' + Math.round(debts) + ' ₼';
+
+      document.getElementById('txCount').textContent = monthTxs.length + ' записей';
+      var listEl = document.getElementById('txList');
+      if (monthTxs.length === 0) {
+        listEl.innerHTML = '<div style="text-align:center;padding:24px;font-size:12px;color:#64748b;background:#111827;border-radius:16px;border:1px solid #1e293b;">Пока нет операций за месяц.</div>';
+      } else {
+        listEl.innerHTML = monthTxs.map(function(t) {
+          var isPlus = t.type === 'income';
+          var col = isPlus ? '#10b981' : (t.type === 'rosca' ? '#c084fc' : (t.type === 'debt' ? '#f59e0b' : '#f43f5e'));
+          return '<div class="tx-item"><div><div class="tx-note">' + escapeHtml(t.note) + (t.pending ? ' ⏳' : '') + '</div><div class="tx-meta">' + t.category + ' • ' + t.date + '</div></div><div class="tx-right"><div style="text-align:right;"><div style="font-size:14px;font-weight:700;color:' + col + ';">' + (isPlus ? '+' : '-') + t.amountAZN + ' ₼</div></div><button class="del-btn" onclick="deleteTx(\'' + t.id + '\')">✕</button></div></div>';
+        }).join('');
+      }
+
+      document.getElementById('limitsContainer').innerHTML = CATEGORY_LIMITS.map(function(cat) {
+        var spent = getCategorySpentInMonth(cat.key, monthTxs);
+        var rem = Math.round((cat.limit - spent) * 100) / 100;
+        var ratio = Math.min(100, Math.round((spent / cat.limit) * 100));
+        var over = spent > cat.limit;
+        return '<div class="card"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:4px;"><span>' + cat.key + '</span><span style="color:' + (over ? '#f43f5e' : '#cbd5e1') + ';">' + Math.round(spent) + ' / ' + cat.limit + ' ₼</span></div><div style="font-size:11px;color:' + (over ? '#f43f5e' : '#10b981') + ';margin-bottom:8px;">' + (over ? ('Перелимит: +' + Math.abs(Math.round(rem)) + ' ₼') : ('Осталось: ' + Math.round(rem) + ' ₼')) + '</div><div class="prog-bg"><div class="prog-fill" style="width:' + ratio + '%;background:' + (over ? '#f43f5e' : cat.color) + ';"></div></div></div>';
+      }).join('');
+
+      var hasanRem = Math.max(0, Math.round(appState.debts.hasanInitial - appState.debts.hasanPaid));
+      var hasanPct = Math.min(100, Math.round((appState.debts.hasanPaid / Math.max(1, appState.debts.hasanInitial)) * 100));
+      document.getElementById('hasanRemaining').textContent = hasanRem.toLocaleString('ru-RU') + ' ₼';
+      document.getElementById('hasanBar').style.width = hasanPct + '%';
+      document.getElementById('hasanMonths').textContent = 'Осталось ~' + Math.ceil(hasanRem / 500) + ' мес. по 500 ₼';
+
+      var bahaRem = Math.max(0, Math.round(appState.debts.bahaInitialRub - appState.debts.bahaPaidRub));
+      var bahaPct = Math.min(100, Math.round((appState.debts.bahaPaidRub / Math.max(1, appState.debts.bahaInitialRub)) * 100));
+      document.getElementById('bahaRemaining').textContent = bahaRem.toLocaleString('ru-RU') + ' ₽';
+      document.getElementById('bahaBar').style.width = bahaPct + '%';
+      document.getElementById('bahaMonths').textContent = 'Осталось ~' + Math.ceil(bahaRem / 15000) + ' мес. по 15 000 ₽';
+
+      document.getElementById('smallDebtsList').innerHTML = appState.smallDebts.map(function(d) {
+        return '<div class="check-row" onclick="toggleSmallDebt(\'' + d.id + '\')"><div style="display:flex;align-items:center;"><span class="chk-box ' + (d.paid ? 'done' : '') + '">' + (d.paid ? '✓' : '') + '</span><span style="font-size:12px;' + (d.paid ? 'text-decoration:line-through;color:#64748b;' : '') + '">' + d.label + '</span></div><span style="font-size:12px;font-weight:700;color:' + (d.paid ? '#10b981' : '#fcd34d') + ';">' + d.amount + ' ₼</span></div>';
+      }).join('');
+
+      updateCategoryHelperFromText();
+    }
+
+    var recognition = null, isListening = false;
+    function toggleVoice() {
+      var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) { showHint('Нажми на поле ввода и используй микрофон на клавиатуре.'); document.getElementById('smartInput').focus(); return; }
+      if (isListening && recognition) { recognition.stop(); return; }
+      recognition = new SR();
+      recognition.lang = 'ru-RU';
+      recognition.onstart = function() { isListening = true; document.getElementById('micBtn').classList.add('listening'); showHint('Слушаю...'); };
+      recognition.onresult = function(e) { document.getElementById('smartInput').value = e.results[0][0].transcript; updateCategoryHelperFromText(); hideHint(); handleSmartSubmit(); };
+      recognition.onerror = function() { isListening = false; document.getElementById('micBtn').classList.remove('listening'); showHint('Голос в браузере сбойнул — нажми микрофон на клавиатуре телефона.'); document.getElementById('smartInput').focus(); };
+      recognition.onend = function() { isListening = false; document.getElementById('micBtn').classList.remove('listening'); };
+      recognition.start();
+    }
+
+    function showHint(m) { var e = document.getElementById('voiceHint'); e.textContent = m; e.style.display = 'block'; }
+    function hideHint() { document.getElementById('voiceHint').style.display = 'none'; }
+
+    function switchTab(tab) {
+      var tabs = ['home', 'limits', 'debts'];
+      for (var i = 0; i < tabs.length; i++) {
+        var t = tabs[i];
+        document.getElementById('tab-' + t).classList.toggle('hidden', t !== tab);
+        document.getElementById('nav-' + t).classList.toggle('active', t === tab);
+      }
+    }
+
+    function escapeHtml(s) { return String(s).replace(/[&<>"']/g, function(m) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]; }); }
+    initApp();
+  </script>
+</body>
+</html>

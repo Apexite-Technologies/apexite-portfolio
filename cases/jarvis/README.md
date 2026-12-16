@@ -9,7 +9,7 @@
 
 **Стек.** Telegram Bot API, n8n, Gemini API
 
-**Где код и как запустить.** Код будет добавлен.
+**Где код и как запустить.** Telegram-бот для локальной модели Ollama (long polling, без открытых портов, не выполняет команды): [`code/telegram-ollama-bot/`](code/telegram-ollama-bot/). Токен вводится локально через `configure.py`, в репозитории его нет.
 
 ## EN
 **What it is and why.** Internal AI assistant: a Telegram bot, local models, voice experiments.
@@ -18,4 +18,4 @@
 
 **Stack.** Telegram Bot API, n8n, Gemini API
 
-**Code and how to run.** Code will be added.
+**Code and how to run.** A Telegram bot for a local Ollama model (long polling, no open ports, cannot run commands): [`code/telegram-ollama-bot/`](code/telegram-ollama-bot/). The token is entered locally via `configure.py` and is not in the repo.

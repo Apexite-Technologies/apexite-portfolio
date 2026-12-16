@@ -1,0 +1,25 @@
+restaurant,name,category,unit,qty,min
+Mangal Steakhouse · DEMO,Говядина вырезка,Мясо,кг,8.4,12
+Mangal Steakhouse · DEMO,Куриное филе,Мясо,кг,18,10
+Mangal Steakhouse · DEMO,Баранина,Мясо,кг,5,8
+Mangal Steakhouse · DEMO,Картофель,Овощи,кг,42,20
+Mangal Steakhouse · DEMO,Томаты,Овощи,кг,6,9
+Mangal Steakhouse · DEMO,Лук репчатый,Овощи,кг,15,8
+Mangal Steakhouse · DEMO,Сыр сулугуни,Молочное,кг,3.2,5
+Mangal Steakhouse · DEMO,Сливки 20%,Молочное,л,0,4
+Mangal Steakhouse · DEMO,Масло сливочное,Молочное,кг,7,4
+Mangal Steakhouse · DEMO,Лаваш,Выпечка,шт,24,30
+Mangal Steakhouse · DEMO,Рис басмати,Бакалея,кг,26,15
+Mangal Steakhouse · DEMO,Оливковое масло,Бакалея,л,11,6
+Mangal Steakhouse · DEMO,Минеральная вода,Напитки,бут,38,24
+Mangal Steakhouse · DEMO,Гранатовый сок,Напитки,л,4,8
+Mangal Steakhouse · DEMO,Чёрный чай,Напитки,кг,2,2
+Old City Cafe · DEMO,Говядина для тушения,Мясо,кг,4,7
+Old City Cafe · DEMO,Куриное филе,Мясо,кг,13,9
+Old City Cafe · DEMO,Картофель,Овощи,кг,0,18
+Old City Cafe · DEMO,Огурцы,Овощи,кг,10,7
+Old City Cafe · DEMO,Мацони,Молочное,л,2,5
+Old City Cafe · DEMO,Сыр фета,Молочное,кг,8,4
+Old City Cafe · DEMO,Лаваш,Выпечка,шт,40,25
+Old City Cafe · DEMO,Рис,Бакалея,кг,14,12
+Old City Cafe · DEMO,Чай чёрный,Напитки,кг,1,3

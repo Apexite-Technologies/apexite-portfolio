@@ -9,7 +9,7 @@
 
 **Стек.** —
 
-**Где код и как запустить.** Код будет добавлен.
+**Где код и как запустить.** Шаблон n8n (Webhook → Code → Respond) и демо-CSV: [`code/`](code/). Импортируйте JSON в n8n как новый неактивный workflow.
 
 ## EN
 **What it is and why.** Stock control by branch: CSV import, filters, error report, export.
@@ -18,4 +18,4 @@
 
 **Stack.** —
 
-**Code and how to run.** Code will be added.
+**Code and how to run.** n8n template (Webhook → Code → Respond) and demo CSV: [`code/`](code/). Import the JSON into n8n as a new inactive workflow.

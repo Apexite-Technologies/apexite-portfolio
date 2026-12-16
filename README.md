@@ -43,6 +43,9 @@ This is the APEXITE agency portfolio: live websites, AI agents, prototypes and d
 | [Stock Monitor](cases/stock-monitor/) | Рабочий прототип / Working prototype | — |
 | [HoReCa Intelligence](cases/horeca-intelligence/) | Демо / пилот / Demo / pilot | — |
 | [Payment Monitor](cases/payment-monitor/) | Концепт MVP / Concept MVP | n8n, Google Sheets, Gemini API |
+| [MJGen AI — лендинги и офферы для барбершопов / landing and outreach generator](cases/mjgen-ai/) | Работает, лидов не принёс / Works, no leads | HTML, Tailwind, JavaScript, Gemini |
+| [TeePublic POD — генератор дизайнов / design generator](cases/teepublic-pod/) | Внутренний инструмент / Internal tool | n8n, OpenAI (GPT-4o, Image) |
+| [FinPilot AI — личный учёт финансов / personal finance tracker](cases/finpilot-ai/) | Личный прототип / Personal prototype | HTML, JavaScript, Gemini API, Google Apps Script |
 | [Car seat covers store — site prototype](cases/car-seat-covers-store/) | Прототип / Prototype | HTML, CSS, JavaScript |
 
 ### 🎨 Демо / Demos
@@ -81,7 +84,7 @@ flowchart LR
 - [`agency/`](agency/) — штаб из 13 агентов / the 13-agent HQ
 - [`radar/`](radar/) — код узлов n8n для Радара / Radar n8n node code
 - [`demos/`](demos/) — демо-страницы, открываются в браузере / demo pages that open in a browser
-- [`cases/`](cases/) — описания всех проектов / descriptions of every project
+- [`cases/`](cases/) — описания всех проектов; код лежит в `cases/<проект>/code` / descriptions of every project; code is in `cases/<project>/code`
 
 ## Безопасность / Security
 Ключи, токены, id таблиц и адреса вебхуков заменены заглушками (`YOUR_...`). Секреты задаются через `.env` или `wrangler secret`. Данные клиентов не публикуются.

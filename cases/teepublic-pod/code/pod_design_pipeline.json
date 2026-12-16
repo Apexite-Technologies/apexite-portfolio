@@ -1,0 +1,228 @@
+{
+ "updatedAt": "2026-10-31T20:01:32.875Z",
+ "createdAt": "2026-10-30T11:48:27.279Z",
+ "name": "AI Content & Design Pipeline",
+ "description": null,
+ "active": false,
+ "isArchived": false,
+ "nodes": [
+  {
+   "parameters": {},
+   "type": "n8n-nodes-base.manualTrigger",
+   "typeVersion": 1,
+   "position": [
+    0,
+    0
+   ],
+   "name": "When clicking ‘Execute workflow’"
+  },
+  {
+   "parameters": {
+    "resource": "image",
+    "modelId": {
+     "__rl": true,
+     "value": "gpt-image-2.5-flare",
+     "mode": "list",
+     "cachedResultName": "GPT-IMAGE-2.5-FLARE"
+    },
+    "prompt": "={{ $json.image_prompt }}",
+    "options": {
+     "size": "=1024x1792"
+    }
+   },
+   "type": "@n8n/n8n-nodes-langchain.openAi",
+   "typeVersion": 2.3,
+   "position": [
+    1072,
+    32
+   ],
+   "name": "Generate an image"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Собираем все пришедшие от модели элементы (пачку)\nconst items = $input.all();\nconst results = [];\n\nfor (let item of items) {\n  let rawData = item.json;\n  let textData = '';\n  \n  if (typeof rawData.message === 'string') {\n    textData = rawData.message;\n  } else if (typeof rawData.output === 'string') {\n    textData = rawData.output;\n  } else if (rawData.text) {\n    textData = rawData.text;\n  } else {\n    textData = JSON.stringify(rawData);\n  }\n\n  let parsed = {};\n  try {\n    const cleanJson = String(textData)\n      .replace(/```json/g, '')\n      .replace(/```/g, '')\n      .trim();\n    parsed = JSON.parse(cleanJson);\n  } catch (e) {\n    parsed = {};\n  }\n\n  const title = parsed.title || \"Timeless Wisdom\";\n  const quote = parsed.quote || \"Patience brings victory\";\n  const author = parsed.author || \"Ali ibn Abi Talib\";\n  const description = parsed.description || \"Streetwear aesthetic design with Persian rug pattern and Arabic typography\";\n  const tags = parsed.tags || \"streetwear, persian rug, arabic calligraphy, hoodie design\";\n  const imagePrompt = parsed.image_prompt || \"A trendy streetwear apparel design element. A rectangular vintage Persian red rug pattern background with rich ornamental details. On top of the rug, a large bold Arabic letter or stylized quote text in high contrast.\";\n\n  // Проверка безопасности\n  const forbiddenWords = [\"allah\", \"god\", \"muhammad\", \"mohamed\", \"prophet\", \"messenger\", \"аллах\", \"бог\", \"пророк\", \"посланник\"];\n  const fullText = (quote + \" \" + author).toLowerCase();\n  let isClean = !forbiddenWords.some(word => fullText.includes(word));\n\n  let finalQuote = isClean ? quote : \"Patience is a virtue\";\n  let finalAuthor = isClean ? author : \"Umar ibn al-Khattab\";\n  let finalPrompt = isClean ? imagePrompt : \"A trendy streetwear apparel design element. A rectangular vintage Persian red rug pattern background with rich ornamental details. On top of the rug, a large bold Arabic letter or stylized quote text in high contrast.\";\n\n  results.push({\n    json: {\n      title: title,\n      quote: finalQuote,\n      author: finalAuthor,\n      description: description,\n      tags: tags,\n      image_prompt: finalPrompt,\n      csv_row: `\"${title}\",\"${finalQuote}\",\"${finalAuthor}\",\"${description}\",\"${tags}\"`\n    }\n  });\n}\n\nreturn results;"
+   },
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    832,
+    16
+   ],
+   "name": "Code in JavaScript"
+  },
+  {
+   "parameters": {
+    "modelId": {
+     "__rl": true,
+     "value": "gpt-4o",
+     "mode": "list",
+     "cachedResultName": "GPT-4O"
+    },
+    "responses": {
+     "values": [
+      {
+       "role": "system",
+       "content": "Generate a unique and distinct streetwear design concept each time. Vary between Persian red carpets, royal blue oriental rugs, and antique golden carpets. Use different quotes, Arabic letters, or sayings of historical scholars (like Ali ibn Abi Talib, Umar ibn al-Khattab) so every item in the batch is completely original. \nYou are an expert AI designer for streetwear apparel (TeePublic, hoodies, t-shirts).\nCreate a JSON object for a design featuring a vintage oriental/Persian rug background combined with Arabic calligraphy or bold letters and quotes.\n\nSTRICT RULES (Content & Safety Policy):\n1. NO mention of Allah, God, or any Prophets (Muhammad, Isa, Musa, etc.). Do NOT use phrases like \"The prophet said\".\n2. ALLOWED authors: Only recognized historical caliphs, scholars or philosophers with exact attribution (e.g., \"Ali ibn Abi Talib\", \"Umar ibn al-Khattab\"), OR clean motivational wisdom without religious attribution.\n3. NO profanity, NO 18+ content, NO politics, NO violence.\n4. Focus on aesthetics: Persian/Arabic rug patterns, streetwear style, wisdom, patience (Sabr), resilience, or single powerful Arabic words (like Hubb, Sabr, Hikmah).\n\nOutput format (Strict JSON only):\n{\n  \"title\": \"Short catchy title for TeePublic\",\n  \"quote\": \"The quote or Arabic concept\",\n  \"author\": \"Author name (e.g. Ali ibn Abi Talib)\",\n  \"description\": \"Apparel description mentioning streetwear style, rug pattern aesthetic.\",\n  \"tags\": \"streetwear, arabic calligraphy, persian rug, vintage, aesthetic\",\n  \"image_prompt\": \"A trendy streetwear apparel design element. A rectangular vintage Persian rug pattern background with rich ornamental details. On top of the rug, a large bold Arabic letter or stylized quote text in high contrast.\"\n} Strict Rules for Image Prompt Generation:\n\nNever include or reference any copyrighted characters, famous trademarks, brand logos, movie/game titles, or protected intellectual property (IP).\n\nAvoid recognizable pop-culture aesthetics, franchises, or specific artist names.\n\nGenerate strictly original, abstract, geometric, traditional, or generic aesthetic concepts (such as typography, patterns, ornaments, and minimalist vector styles).\n\nEnsure all visual descriptions use entirely generic descriptors to guarantee compliance with commercial marketplace moderation."
+      }
+     ]
+    },
+    "builtInTools": {},
+    "options": {}
+   },
+   "type": "@n8n/n8n-nodes-langchain.openAi",
+   "typeVersion": 2.3,
+   "position": [
+    448,
+    0
+   ],
+   "name": "Message a model"
+  },
+  {
+   "parameters": {
+    "jsCode": "// Создаем массив на 5 элементов для пакетной генерации\nreturn [\n  { json: { id: 1 } },\n  { json: { id: 2 } },\n  { json: { id: 3 } },\n  { json: { id: 4 } },\n  { json: { id: 5 } }\n];"
+   },
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    224,
+    0
+   ],
+   "name": "Code in JavaScript1"
+  },
+  {
+   "parameters": {
+    "jsCode": "const items = $input.all();\nconst binaryFiles = {};\n\nitems.forEach((item, index) => {\n  if (item.binary && item.binary.data) {\n    const name = `design_${index + 1}.png`;\n    // Копируем полный бинарный объект вместе с контентом и меняем имя\n    binaryFiles[name] = {\n      ...item.binary.data,\n      fileName: name\n    };\n  }\n});\n\nreturn [{\n  json: { total: items.length },\n  binary: binaryFiles\n}];"
+   },
+   "type": "n8n-nodes-base.code",
+   "typeVersion": 2,
+   "position": [
+    1520,
+    32
+   ],
+   "name": "Code in JavaScript2"
+  },
+  {
+   "parameters": {
+    "operation": "compress",
+    "binaryPropertyName": "design_1.png, design_2.png, design_3.png, design_4.png, design_5.png",
+    "fileName": "designs.zip"
+   },
+   "type": "n8n-nodes-base.compression",
+   "typeVersion": 1.1,
+   "position": [
+    1744,
+    32
+   ],
+   "name": "Compression"
+  },
+  {
+   "parameters": {
+    "operation": "resize",
+    "width": 1600,
+    "height": 2400,
+    "options": {}
+   },
+   "type": "n8n-nodes-base.editImage",
+   "typeVersion": 1,
+   "position": [
+    1296,
+    32
+   ],
+   "name": "Edit Image"
+  }
+ ],
+ "connections": {
+  "When clicking ‘Execute workflow’": {
+   "main": [
+    [
+     {
+      "node": "Code in JavaScript1",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Code in JavaScript": {
+   "main": [
+    [
+     {
+      "node": "Generate an image",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Message a model": {
+   "main": [
+    [
+     {
+      "node": "Code in JavaScript",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Generate an image": {
+   "main": [
+    [
+     {
+      "node": "Edit Image",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Code in JavaScript1": {
+   "main": [
+    [
+     {
+      "node": "Message a model",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Code in JavaScript2": {
+   "main": [
+    [
+     {
+      "node": "Compression",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  },
+  "Edit Image": {
+   "main": [
+    [
+     {
+      "node": "Code in JavaScript2",
+      "type": "main",
+      "index": 0
+     }
+    ]
+   ]
+  }
+ },
+ "settings": {
+  "executionOrder": "v1",
+  "binaryMode": "separate",
+  "availableInMCP": false
+ },
+ "nodeGroups": [],
+ "versionId": "8a768b04-ff23-48d0-8fa7-3a6fcdd80b7c",
+ "activeVersionId": null,
+ "versionCounter": 155,
+ "triggerCount": 0,
+ "sourceWorkflowId": null,
+ "versionMetadata": {
+  "name": null,
+  "description": null
+ }
+}

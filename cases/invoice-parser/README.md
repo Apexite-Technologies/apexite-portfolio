@@ -9,7 +9,7 @@
 
 **Стек.** n8n, Gemini API, Google Sheets
 
-**Где код и как запустить.** Код будет добавлен.
+**Где код и как запустить.** Код workflow распознавания пока не опубликован. В [`demo/`](demo/) лежат скрипты, которыми мы делаем тестовый счёт и демо-ролик.
 
 ## EN
 **What it is and why.** Reads invoices (PDF and images) with Gemini: supplier, number, date, currency, total. Records them in Google Sheets, detects duplicates, runs basic validation.
@@ -18,4 +18,4 @@
 
 **Stack.** n8n, Gemini API, Google Sheets
 
-**Code and how to run.** Code will be added.
+**Code and how to run.** The recognition workflow code is not published yet. [`demo/`](demo/) holds the scripts we use to make a test invoice and the demo reel.

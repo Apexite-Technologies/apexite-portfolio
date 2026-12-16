@@ -9,7 +9,7 @@
 
 **Стек.** —
 
-**Где код и как запустить.** Описание: https://apexite.site/products/horeca-intelligence/
+**Где код и как запустить.** Демо-страница, smoke-тест, исследование рынка и дорожная карта: [`code/`](code/). Откройте `code/index.html` в браузере.
 
 ## EN
 **What it is and why.** Restaurant analytics: architecture and demo.
@@ -18,4 +18,4 @@
 
 **Stack.** —
 
-**Code and how to run.** Overview: https://apexite.site/en/products/horeca-intelligence/
+**Code and how to run.** Demo page, smoke test, market research and roadmap: [`code/`](code/). Open `code/index.html` in a browser.
