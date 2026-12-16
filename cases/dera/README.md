@@ -9,7 +9,7 @@
 
 **Что умеет.**
 - Чёрный премиальный дизайн, полноэкранный слайдер с увеличением.
-- Каталог: 4 модели в наличии с ценами (Pilot LT-11, NMN-2303, Pilot LT-12 и другие), сгенерированные фото чехлов на автомобильных сиденьях.
+- Каталог: 4 модели в наличии с ценами (Pilot LT-11, NMN-2303, Pilot LT-12 и другие), фото чехлов на автомобильных сиденьях.
 - Выбор цвета кружками: выбранный цвет подставляется в сообщение WhatsApp.
 - Заказ в одно нажатие через WhatsApp с готовым сообщением, а также звонок.
 - Переключение языка AZ / RU.
@@ -25,7 +25,7 @@
 
 **What it does.**
 - Black premium design and a full-screen slider with zoom.
-- Catalogue: 4 models in stock with prices (Pilot LT-11, NMN-2303, Pilot LT-12 and more), generated photos of covers on car seats.
+- Catalogue: 4 models in stock with prices (Pilot LT-11, NMN-2303, Pilot LT-12 and more), photos of covers on car seats.
 - Colour choice with circles: the chosen colour goes into the WhatsApp message.
 - One-tap ordering via WhatsApp with a ready message, plus a phone call.
 - AZ / RU language switch.
