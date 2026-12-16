@@ -1,20 +1,20 @@
-# JARVIS — internal assistant
+# JARVIS — AI-ассистент / AI assistant
 
-**Статус / Status:** Внутренний прототип / Internal prototype
+**Статус / Status:** Работает / Working
 
 ## RU
-**Что это и зачем.** Внутренний AI-ассистент: Telegram-бот, локальные модели, эксперименты с голосом.
+**Что это и зачем.** AI-ассистент: Telegram-бот, который отвечает на сообщения, работает с локальными моделями и умеет голосовые сценарии.
 
-**Как работает.** Прототип для внутренних задач.
+**Как работает.** Бот принимает сообщения в Telegram и отвечает с помощью модели; функции дорабатываются.
 
 **Стек.** Telegram Bot API, n8n, Gemini API
 
 **Где код и как запустить.** Telegram-бот для локальной модели Ollama (long polling, без открытых портов, не выполняет команды): [`code/telegram-ollama-bot/`](code/telegram-ollama-bot/). Токен вводится локально через `configure.py`, в репозитории его нет.
 
 ## EN
-**What it is and why.** Internal AI assistant: a Telegram bot, local models, voice experiments.
+**What it is and why.** An AI assistant: a Telegram bot that answers messages, works with local models and supports voice scenarios.
 
-**How it works.** A prototype for internal tasks.
+**How it works.** The bot takes messages in Telegram and replies using a model; features are being extended.
 
 **Stack.** Telegram Bot API, n8n, Gemini API
 

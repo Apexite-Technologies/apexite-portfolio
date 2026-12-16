@@ -33,15 +33,15 @@ This is the APEXITE agency portfolio: live websites, AI agents, prototypes and d
 |---|---|---|
 | [Agency — team of 13 AI agents](cases/agency/) | Внутренний проект / Internal project | Python, FastAPI, SQLite, Docker Compose, Gemini API, n8n, pytest |
 | [RADAR — freelance job monitor (n8n)](cases/radar/) | Внутренний проект / Internal project | n8n, JavaScript (Code nodes), Gemini API, Telegram Bot API, Google Sheets, Apps Script |
-| [JARVIS — internal assistant](cases/jarvis/) | Внутренний прототип / Internal prototype | Telegram Bot API, n8n, Gemini API |
+| [JARVIS — AI-ассистент / AI assistant](cases/jarvis/) | Работает / Working | Telegram Bot API, n8n, Gemini API |
 
 ### 🧪 Прототипы / Prototypes
 
 | Проект / Project | Статус / Status | Стек / Stack |
 |---|---|---|
-| [APEXITE Invoice Parser](cases/invoice-parser/) | Рабочий прототип / Working prototype | n8n, Gemini API, Google Sheets |
-| [Stock Monitor](cases/stock-monitor/) | Рабочий прототип / Working prototype | — |
-| [HoReCa Intelligence](cases/horeca-intelligence/) | Демо / пилот / Demo / pilot | — |
+| [APEXITE Invoice Parser](cases/invoice-parser/) | Работает / Working | n8n, Gemini API, Google Sheets |
+| [Stock Monitor](cases/stock-monitor/) | Прототип / Prototype | — |
+| [HoReCa Intelligence](cases/horeca-intelligence/) | Прототип / Prototype | — |
 | [Payment Monitor](cases/payment-monitor/) | Концепт MVP / Concept MVP | n8n, Google Sheets, Gemini API |
 | [MJGen AI — лендинги и офферы для барбершопов / landing and outreach generator](cases/mjgen-ai/) | Работает / Working tool | HTML, Tailwind, JavaScript, Gemini |
 | [TeePublic POD — генератор дизайнов / design generator](cases/teepublic-pod/) | Внутренний инструмент / Internal tool | n8n, OpenAI (GPT-4o, Image) |
