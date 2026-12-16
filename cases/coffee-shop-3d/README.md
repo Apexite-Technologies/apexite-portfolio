@@ -9,7 +9,7 @@
 
 **Стек.** Three.js, JavaScript
 
-**Где код и как запустить.** Код будет добавлен.
+**Где код и как запустить.** Демо: [`demos/coffee-shop-3d/`](../../demos/coffee-shop-3d/). Открыть `index.html` в браузере (Three.js грузится с CDN).
 
 ## EN
 **What it is and why.** An isometric 3D coffee shop for a promo video: walls, guests, waiters, captions on automation value.
@@ -18,4 +18,4 @@
 
 **Stack.** Three.js, JavaScript
 
-**Code and how to run.** Code will be added.
+**Code and how to run.** Demo: [`demos/coffee-shop-3d/`](../../demos/coffee-shop-3d/). Open `index.html` in a browser (Three.js loads from a CDN).

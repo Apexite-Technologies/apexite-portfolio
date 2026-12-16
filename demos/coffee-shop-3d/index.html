@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Кофейня — изометрия</title>
+<style>
+:root{--bg:#14100d;--ink:#f3e9dd;--acc:#ff9a3c;--card:rgba(32,24,18,.92);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+canvas{display:block;width:100%;height:100%;cursor:pointer}
+#hint{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));font-size:13px;opacity:.6;letter-spacing:.04em}
+#card{position:fixed;left:0;top:0;min-width:150px;padding:12px 14px;border:1px solid var(--acc);border-radius:10px;background:var(--card);opacity:0;pointer-events:none;transition:opacity .25s;transform:translate(-50%,-120%)}
+#card b{display:block;color:var(--acc);font-size:14px;margin-bottom:6px}
+#card div{display:flex;justify-content:space-between;gap:16px;font-size:13px;padding:2px 0}
+#card div span:last-child{font-variant-numeric:tabular-nums;font-weight:600}
+#cta{position:fixed;left:50%;bottom:calc(8% + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);opacity:0;pointer-events:none;text-align:center;padding:22px 30px;border:1px solid var(--acc);border-radius:16px;background:var(--card);max-width:min(88vw,380px);box-shadow:0 0 60px rgba(255,154,60,.25)}
+#cta p{margin:0 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+#cta h2{margin:0 0 14px;font-size:22px;line-height:1.25}
+#cta a{display:inline-block;padding:11px 22px;border-radius:999px;background:var(--acc);color:#1a110a;font-weight:700;text-decoration:none}
+#cap{position:fixed;left:50%;top:calc(5% + env(safe-area-inset-top,0px));transform:translate(-50%,-14px);width:min(90vw,520px);text-align:center;opacity:0;pointer-events:none}
+#cap span{display:block;color:var(--acc);font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+#cap h1{margin:0;font-size:clamp(20px,5.2vw,30px);line-height:1.25;font-weight:700;text-shadow:0 2px 18px #000}
+body.reel{--sw:min(100vw,56.25vh)}
+body.reel canvas{width:auto;height:100%;max-width:100%;aspect-ratio:9/16;margin:0 auto}
+body.reel #hint{display:none}
+body.reel #cap{top:13%;width:calc(var(--sw)*.84)}
+body.reel #cap h1{font-size:calc(var(--sw)*.062)}
+body.reel #cap span{font-size:calc(var(--sw)*.03)}
+body.reel #cta{bottom:20%;width:calc(var(--sw)*.84);max-width:none;padding:calc(var(--sw)*.05)}
+body.reel #cta h2{font-size:calc(var(--sw)*.055)}
+body.reel #cta p{font-size:calc(var(--sw)*.028)}
+body.reel #cta a{font-size:calc(var(--sw)*.045)}
+body.reel #card b,body.reel #card div{font-size:calc(var(--sw)*.034)}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hint">Нажмите на объект — карточка с цифрами</div>
+<div id="card"></div>
+<div id="cap"><span id="capk"></span><h1 id="capt"></h1></div>
+<div id="cta"><p>Хотите такой же мир для своего бизнеса?</p><h2>Интерактивный 3D-сайт — ваш бизнес как живой</h2><a href="https://apexite.site" target="_blank" rel="noopener">apexite.site →</a></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function(){
+var T=48, ACC=0xff9a3c, TAU=Math.PI*2, REEL=location.hash.indexOf('#reel')===0, AZ=location.hash==='#reel-az', SW=innerWidth;document.body.classList.toggle('reel',REEL);
+var canvas=document.getElementById('c');
+var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.shadowMap.enabled=true;
+var scene=new THREE.Scene();
+scene.background=new THREE.Color(0x14100d);
+scene.fog=new THREE.Fog(0x14100d,16,34);
+var cam=new THREE.OrthographicCamera(-1,1,1,-1,-50,80);
+var V=8.5;
+function resize(){var h=innerHeight,w=REEL?Math.min(innerWidth,Math.round(h*9/16)):innerWidth,a=w/h;SW=w;renderer.setSize(w,h,false);var v=REEL?V*2.05:a<1?V*1.5:V;cam.left=-v*a;cam.right=v*a;cam.top=v+(REEL?.22*v:0);cam.bottom=-v+(REEL?.22*v:0);cam.updateProjectionMatrix();}
+addEventListener('resize',resize);resize();
+
+function mat(c,o){o=o||{};return new THREE.MeshStandardMaterial(Object.assign({color:c,roughness:.8,metalness:.05},o));}
+var wood=mat(0x6b4a30),dark=mat(0x2a211b),cream=mat(0xe9dccb),accM=mat(ACC,{emissive:ACC,emissiveIntensity:.6});
+function box(w,h,d,m,x,y,z,p){var s=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);s.position.set(x,y,z);s.castShadow=s.receiveShadow=true;(p||scene).add(s);return s;}
+function cyl(rt,rb,h,m,x,y,z,p,seg){var s=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,seg||20),m);s.position.set(x,y,z);s.castShadow=s.receiveShadow=true;(p||scene).add(s);return s;}
+
+// lights
+scene.add(new THREE.AmbientLight(0x6a5a4c,.55));
+var sun=new THREE.DirectionalLight(0xffd9a8,.55);sun.position.set(6,10,5);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
+var sc=sun.shadow.camera;sc.left=-10;sc.right=10;sc.top=10;sc.bottom=-10;scene.add(sun);
+
+// floor
+box(13,.3,13,mat(0x261d17),0,-.15,0.6);
+var walls=[];
+function wall(w,d,x,z,nx,nz){var m=mat(0x3a2c22,{transparent:true}),tm=new THREE.MeshStandardMaterial({color:ACC,emissive:ACC,emissiveIntensity:.6,transparent:true}),g=new THREE.Group();
+ var b=new THREE.Mesh(new THREE.BoxGeometry(w,3.4,d),m);b.position.y=1.7;b.receiveShadow=true;g.add(b);
+ var t=new THREE.Mesh(new THREE.BoxGeometry(w,.08,d+.04),tm);t.position.y=3.42;g.add(t);
+ g.position.set(x,0,z);scene.add(g);var e={g:g,ms:[m,tm],nx:nx,nz:nz};walls.push(e);return e;}
+function deco(w,geo,c,x,y,z,em){var m=new THREE.MeshStandardMaterial({color:c,roughness:.7,transparent:true,emissive:em||0,emissiveIntensity:em?.6:0});var s=new THREE.Mesh(geo,m);s.position.set(x,y,z);w.g.add(s);w.ms.push(m);return s;}
+var WB=wall(13.6,.3,0,-6.05,0,-1),WF=wall(13.6,.3,0,7.25,0,1),WL=wall(.3,13.6,-6.65,.6,-1,0),WR=wall(.3,13.6,6.65,.6,1,0);
+[-2.2,3.2].forEach(function(z){deco(WL,new THREE.BoxGeometry(.06,1.5,2),0xffb066,.16,1.9,z,0xffb066);deco(WR,new THREE.BoxGeometry(.06,1.5,2),0xffb066,-.16,1.9,z,0xffb066);});
+deco(WB,new THREE.BoxGeometry(5,.08,.4),0x6b4a30,3,1.9,.2);
+for(var k=0;k<5;k++)deco(WB,new THREE.CylinderGeometry(.12,.09,.2,14),0xe9dccb,1.4+k*.7,2.04,.2);
+var sg=document.createElement('canvas');sg.width=512;sg.height=128;var sx=sg.getContext('2d');sx.fillStyle='#ff9a3c';sx.font='700 84px system-ui,sans-serif';sx.textAlign='center';sx.textBaseline='middle';sx.fillText('COFFEE',256,64);
+var sm2=new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sg),transparent:true});var sp=new THREE.Mesh(new THREE.PlaneGeometry(3.2,.8),sm2);sp.position.set(-2.5,2.7,.16);WB.g.add(sp);WB.ms.push(sm2);
+for(var i=-6;i<=6;i++){for(var j=-6;j<=6;j++){if((i+j)%2===0)box(1,.02,1,mat(0x2f241c),i,.01,j+.6);}}
+box(13,.12,.12,accM,0,.06,6.9);
+
+// counter
+var counter=new THREE.Group();counter.userData.card={t:'Стойка',r:[['Посадочных мест','4'],['Чашек в час','60'],['Кофемашина','2 группы']]};
+box(6,1.1,1.1,dark,0,.55,0,counter);box(6.2,.12,1.3,wood,0,1.16,0,counter);
+box(.9,.7,.7,mat(0x8a8f94,{metalness:.7,roughness:.35}),-1.9,1.57,0,counter);box(.9,.08,.7,accM,-1.9,1.96,0,counter);
+counter.position.set(-2,0,-3);scene.add(counter);
+
+// display case
+var vit=new THREE.Group();vit.userData.card={t:'Витрина',r:[['Позиций','14'],['Десертов сегодня','32'],['Температура','6 °C']]};
+box(2.6,.35,1.2,dark,0,.2,0,vit);
+var glass=new THREE.Mesh(new THREE.BoxGeometry(2.6,1.4,1.2),new THREE.MeshStandardMaterial({color:0xcfe8ff,transparent:true,opacity:.18,roughness:.1}));glass.position.y=1.05;vit.add(glass);
+for(var s=0;s<2;s++){box(2.5,.05,1.1,wood,0,.7+s*.6,0,vit);for(var k=0;k<4;k++){cyl(.2,.2,.14,mat(k%2?0xd9a066:0xb9774a),-.9+k*.6,.8+s*.6,0,vit);}}
+box(2.7,.06,1.3,accM,0,1.78,0,vit);
+vit.position.set(2.6,0,-3);scene.add(vit);
+
+// barista
+var bar=new THREE.Group();bar.userData.card={t:'Бариста',r:[['Напитков за смену','184'],['Среднее время','2:10 мин'],['Рейтинг','4,9']]};
+cyl(.28,.32,.9,mat(0x3b3a45),0,.75,0,bar);cyl(.3,.3,.14,accM,0,.95,0,bar);
+var head=new THREE.Mesh(new THREE.SphereGeometry(.22,16,12),mat(0xe0b793));head.position.y=1.4;head.castShadow=true;bar.add(head);
+cyl(.24,.24,.1,mat(0x2c2c34),0,1.58,0,bar);
+var armR=box(.12,.55,.12,mat(0xe0b793),.36,1.05,.1,bar);armR.geometry.translate(0,-.25,0);armR.position.y=1.3;
+var armL=box(.12,.55,.12,mat(0xe0b793),-.36,1.05,.1,bar);armL.geometry.translate(0,-.25,0);armL.position.y=1.3;
+bar.position.set(-2,0,-3.9);scene.add(bar);
+
+// cups + steam
+var steamTex=(function(){var c=document.createElement('canvas');c.width=c.height=64;var x=c.getContext('2d');var g=x.createRadialGradient(32,32,2,32,32,30);g.addColorStop(0,'rgba(255,240,220,.9)');g.addColorStop(1,'rgba(255,240,220,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c);})();
+var steams=[];
+function cup(x,y,z){cyl(.13,.1,.18,cream,x,y+.09,z);cyl(.115,.115,.02,mat(0x3a2314),x,y+.17,z);
+ for(var i=0;i<8;i++){var sp=new THREE.Sprite(new THREE.SpriteMaterial({map:steamTex,transparent:true,depthWrite:false,opacity:0}));scene.add(sp);steams.push({sp:sp,x:x,y:y+.2,z:z,ph:i/8,ws:i*1.7});}}
+cup(-3.6,1.22,-2.9);cup(-.4,1.22,-3.05);
+
+// tables
+var tableData=[[-3.4,1.4,'Столик 1',2,'4,5 ₼'],[0,2.1,'Столик 2',4,'7,8 ₼'],[3.4,1.4,'Столик 3',2,'5,2 ₼']];
+var clickable=[counter,vit,bar];
+tableData.forEach(function(d){
+ var g=new THREE.Group();g.userData.card={t:d[2],r:[['Мест',''+d[3]],['Средний чек',d[4]],['Занят','68 %']]};
+ cyl(.7,.7,.08,wood,0,.85,0,g,28);cyl(.07,.07,.8,dark,0,.42,0,g);cyl(.35,.4,.05,dark,0,.03,0,g);
+ [[-1,0],[1,0]].forEach(function(o,i){var c=new THREE.Group();box(.5,.08,.5,mat(0x40332a),0,.5,0,c);box(.5,.55,.07,accM,0,.8,-.22,c);[[-.2,-.2],[.2,-.2],[-.2,.2],[.2,.2]].forEach(function(l){box(.05,.5,.05,dark,l[0],.25,l[1],c);});
+  c.position.set(o[0]*1.05,0,0);c.rotation.y=o[0]>0?-Math.PI/2:Math.PI/2;g.add(c);});
+ g.position.set(d[0],0,d[1]);scene.add(g);clickable.push(g);
+ cup(d[0]+.1,.89,d[1]+.05);
+ var lamp=new THREE.PointLight(0xffb066,.9,6);lamp.position.set(d[0],3,d[1]);scene.add(lamp);
+ var bulb=new THREE.Mesh(new THREE.SphereGeometry(.14,12,10),new THREE.MeshBasicMaterial({color:0xffc27a}));bulb.position.copy(lamp.position);scene.add(bulb);
+ cyl(.01,.01,3,dark,d[0],4.5,d[1]);
+});
+
+// people
+function person(shirt,seated){var g=new THREE.Group(),sk=mat(0xd9ad8a),sh=mat(shirt),pn=mat(0x2b2a33),P={g:g};
+ function limb(w,h,m,x,y,z){var b=box(w,h,w,m,x,y,z,g);b.geometry.translate(0,-h/2,0);b.position.set(x,y,z);return b;}
+ var hy=seated?.62:.85;P.hy=hy;
+ box(.42,.55,.26,sh,0,hy+.3,0,g);
+ P.head=new THREE.Mesh(new THREE.SphereGeometry(.15,14,10),sk);P.head.position.y=hy+.72;P.head.castShadow=true;g.add(P.head);
+ box(.3,.08,.28,mat(0x2a1c12),0,hy+.86,-.02,g);
+ P.aL=limb(.1,.5,sh,-.26,hy+.52,0);P.aR=limb(.1,.5,sh,.26,hy+.52,0);
+ if(seated){P.aL.rotation.x=-1.2;P.aR.rotation.x=-1.2;box(.14,.14,.46,pn,-.1,hy,.22,g);box(.14,.14,.46,pn,.1,hy,.22,g);box(.13,.5,.13,pn,-.1,.27,.45,g);box(.13,.5,.13,pn,.1,.27,.45,g);}
+ else{P.lL=limb(.14,.85,pn,-.1,hy,0);P.lR=limb(.14,.85,pn,.1,hy,0);}
+ return P;}
+var custs=[],waiters=[];
+[[0,-1,0x5a7fa8],[0,1,0xa85a6b],[1,-1,0x6b8f5a],[1,1,0xc9a64a],[2,-1,0x8a6bb0]].forEach(function(c,i){
+ var P=person(c[2],true),d=tableData[c[0]];P.g.position.set(d[0]+c[1]*1.05,0,d[1]);P.g.rotation.y=c[1]<0?Math.PI/2:-Math.PI/2;
+ P.g.userData.card={t:'Гость',r:[['Заказ','Капучино'],['Чек','6,5 ₼'],['За столом','24 мин']]};scene.add(P.g);clickable.push(P.g);custs.push(P);});
+[0,1].forEach(function(i){var P=person(0xeee6da,false);P.aR.rotation.x=-1.2;
+ box(.5,.03,.5,mat(0xb8bcc2,{metalness:.6}),.26,1.2,.47,P.g);cyl(.08,.06,.12,cream,.26,1.28,.47,P.g);
+ P.g.userData.card={t:'Официант',r:[['Заказов за смену','96'],['Ср. подача','3 мин'],['Рейтинг','4,8']]};scene.add(P.g);clickable.push(P.g);waiters.push(P);});
+var autoList=[clickable[4],vit,counter,custs[1].g,waiters[0].g,bar];
+
+// card + picking
+var card=document.getElementById('card'),sel=null,ray=new THREE.Raycaster(),m2=new THREE.Vector2(),tmp=new THREE.Vector3();
+canvas.addEventListener('pointerdown',function(e){
+ m2.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(m2,cam);
+ var hit=ray.intersectObjects(clickable,true)[0];
+ lastClick=performance.now();if(!hit){sel=null;card.style.opacity=0;return;}
+ var o=hit.object;while(o&&!o.userData.card)o=o.parent;
+ sel=o;var c=o.userData.card;
+ card.innerHTML='<b>'+c.t+'</b>'+c.r.map(function(r){return '<div><span>'+r[0]+'</span><span>'+r[1]+'</span></div>';}).join('');
+ card.style.opacity=1;
+});
+var lastClick=-1e9;
+function show(o){sel=o;var c=o.userData.card;if(AZ)c={t:tr(c.t),r:c.r.map(function(r){return [tr(r[0]),tr(r[1])];})};card.innerHTML='<b>'+c.t+'</b>'+c.r.map(function(r){return '<div><span>'+r[0]+'</span><span>'+r[1]+'</span></div>';}).join('');card.style.opacity=1;}
+var cap=document.getElementById('cap'),capk=document.getElementById('capk'),capt=document.getElementById('capt'),lastCk=-1;
+var caps=[['Что мы делаем','Создаём 3D-мир вашего бизнеса: кофейня, салон, магазин, офис'],['Как это работает','Клиент заходит на сайт и гуляет по вашему заведению: цены, меню и услуги — в один клик'],['Что вы получаете','Сайт, который запоминают: больше доверия и дольше внимание клиента'],['Результат','Вы выделяетесь среди конкурентов, а клиенты охотнее обращаются']];
+caps[0]=['Представьте','Клиент заходит на ваш сайт — и оказывается внутри вашего заведения'];
+var TR={'Стойка':'Piştaxta','Посадочных мест':'Oturacaq','Чашек в час':'Saatda fincan','Кофемашина':'Qəhvə aparatı','2 группы':'2 qrup','Витрина':'Vitrin','Позиций':'Çeşid','Десертов сегодня':'Bu gün desert','Температура':'Temperatur','Бариста':'Barista','Напитков за смену':'Növbədə içki','Среднее время':'Orta vaxt','2:10 мин':'2:10 dəq','Рейтинг':'Reytinq','Столик 1':'Masa 1','Столик 2':'Masa 2','Столик 3':'Masa 3','Мест':'Yer','Средний чек':'Orta çek','Занят':'Dolu','Гость':'Qonaq','Заказ':'Sifariş','Капучино':'Kapuçino','Чек':'Çek','За столом':'Masa arxasında','24 мин':'24 dəq','Официант':'Ofisiant','Заказов за смену':'Növbədə sifariş','Ср. подача':'Orta təqdim','3 мин':'3 dəq'};
+function tr(s){return TR[s]||s;}
+if(AZ){caps=[['Təsəvvür edin','Müştəri saytınıza daxil olur və özünü sizin məkanınızın içində tapır'],['Necə işləyir','Məkanda gəzir, əşyalara klikləyir: qiymətlər, menyu və xidmətlər — bir kliklə'],['Siz nə əldə edirsiniz','Yadda qalan sayt: daha çox etibar və müştərinin daha uzun diqqəti'],['Nəticə','Rəqiblərdən seçilirsiniz, müştərilər isə sizə daha rahat müraciət edir']];var ce=document.getElementById('cta');ce.querySelector('p').textContent='Biznesiniz üçün belə dünya istəyirsiniz?';ce.querySelector('h2').textContent='İnteraktiv 3D sayt — biznesiniz canlı kimi';}
+function place(){if(!sel)return;tmp.copy(sel.position);tmp.y+=2.2;tmp.project(cam);
+ card.style.left=((tmp.x+1)/2*SW+(innerWidth-SW)/2)+'px';card.style.top=((1-tmp.y)/2*innerHeight)+'px';}
+
+// cta
+var cta=document.getElementById('cta');
+function sm(a,b,x){x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x);}
+
+var clock=new THREE.Clock(),R=16;
+function frame(){
+ var t=clock.getElapsedTime()%T,p=t/T;
+ // slow seamless orbit: one full turn per cycle
+ var a=Math.PI/4+p*TAU;
+ cam.position.set(Math.cos(a)*R,R*.72,Math.sin(a)*R);cam.lookAt(0,.8,0);
+ // barista paces behind counter (3 laps per cycle)
+ bar.position.x=-2+1.8*Math.sin(p*TAU*3);
+ bar.rotation.y=Math.cos(p*TAU*3)>0?0:Math.PI*0;
+ armR.rotation.x=-.6+.5*Math.sin(p*TAU*24);armL.rotation.x=-.3+.4*Math.sin(p*TAU*24+1.5);
+ head.position.y=1.4+.015*Math.sin(p*TAU*24);
+ // steam: 18 rises per cycle -> seamless
+ steams.forEach(function(s){
+  var l=(p*18+s.ph)%1;
+  s.sp.position.set(s.x+.06*Math.sin(l*6+s.ws),s.y+l*.7,s.z+.05*Math.cos(l*5+s.ws));
+  var sz=.15+l*.35;s.sp.scale.set(sz,sz,1);
+  s.sp.material.opacity=.55*Math.sin(l*Math.PI);
+ });
+ custs.forEach(function(c,i){var s=Math.max(0,Math.sin((p*6+i*.37)*TAU));c.aR.rotation.x=-1.2-.9*s;c.head.rotation.x=.12*s;c.head.position.y=c.hy+.72+.01*Math.sin(p*TAU*12+i);});
+ var th=p*TAU*3,s1=Math.sin(th),w1=waiters[0],w2=waiters[1];
+ w1.g.position.set(4.8*s1,0,-1.1);w1.g.rotation.y=Math.cos(th)>0?Math.PI/2:-Math.PI/2;
+ w2.g.position.set(5.3*Math.cos(th),0,1.6+3.6*s1*0+3.6*Math.sin(th));w2.g.rotation.y=Math.atan2(-5.3*Math.sin(th),3.6*Math.cos(th));
+ waiters.forEach(function(w,i){var q=Math.sin(p*TAU*72+i);w.lL.rotation.x=.6*q;w.lR.rotation.x=-.6*q;w.aL.rotation.x=.5*q;});
+ walls.forEach(function(w){var d=w.nx*Math.cos(a)+w.nz*Math.sin(a),o=1-sm(.05,.45,d);w.g.visible=o>.02;w.ms.forEach(function(m){m.opacity=o;});});
+ if(performance.now()-lastClick>9000){var k=Math.floor((p-.03)/.125),f=(p-.03)-k*.125,want=(k>=0&&k<autoList.length&&f<.1)?autoList[k]:null;if(want!==sel){if(want)show(want);else{sel=null;card.style.opacity=0;}}}
+ var ck=Math.floor((p-.02)/.195),cs=.02+ck*.195,co=(ck>=0&&ck<caps.length)?sm(cs,cs+.02,p)*(1-sm(cs+.155,cs+.175,p)):0;
+ if(ck>=0&&ck<caps.length&&ck!==lastCk){capk.textContent=caps[ck][0];capt.textContent=caps[ck][1];lastCk=ck;}
+ cap.style.opacity=co;cap.style.transform='translate(-50%,'+(-14*(1-co))+'px)';
+ // CTA window near end of cycle
+ var v=sm(.80,.86,p)*(1-sm(.95,.99,p));
+ cta.style.opacity=v;cta.style.transform='translate(-50%,'+(30*(1-v))+'px)';cta.style.pointerEvents=v>.6?'auto':'none';
+ place();
+ renderer.render(scene,cam);
+ requestAnimationFrame(frame);
+}
+frame();
+})();
+</script>
+</body>
+</html>

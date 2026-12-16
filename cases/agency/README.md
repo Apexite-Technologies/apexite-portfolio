@@ -9,7 +9,7 @@
 
 **Стек.** Python, FastAPI, SQLite, Docker Compose, Gemini API, n8n, pytest
 
-**Где код и как запустить.** Код: [`/agency`](../../agency). Запуск: `cp .env.example .env`, вписать `GEMINI_API_KEY` и `DASHBOARD_TOKEN`, затем `docker compose up -d` и открыть http://localhost:8000. Тесты: `pytest`.
+**Где код и как запустить.** Код: [`agency/`](../../agency/). Запуск: `cd agency && docker compose up -d`, дашборд на http://127.0.0.1:8000. Без ключа Gemini работает в демо-режиме. Страница штаба: [`demos/agents-hq/`](../../demos/agents-hq/).
 
 ## EN
 **What it is and why.** A team of 13 agents (chief, controller, scout, copywriter, SEO, designer, analyst and more) that takes jobs from Radar and prepares draft replies and reports.
@@ -18,4 +18,4 @@
 
 **Stack.** Python, FastAPI, SQLite, Docker Compose, Gemini API, n8n, pytest
 
-**Code and how to run.** Code: [`/agency`](../../agency). Run: `cp .env.example .env`, set `GEMINI_API_KEY` and `DASHBOARD_TOKEN`, then `docker compose up -d` and open http://localhost:8000. Tests: `pytest`.
+**Code and how to run.** Code: [`agency/`](../../agency/). Run: `cd agency && docker compose up -d`, dashboard at http://127.0.0.1:8000. Without a Gemini key it runs in demo mode. HQ page: [`demos/agents-hq/`](../../demos/agents-hq/).

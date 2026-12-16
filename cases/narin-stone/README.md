@@ -9,7 +9,7 @@
 
 **Стек.** HTML, CSS, Cloudflare Workers, Python
 
-**Где код и как запустить.** Код будет добавлен.
+**Где код и как запустить.** Живой сайт: https://narin-stone.onlytewhid.workers.dev/ . Ранняя версия лендинга: [`demos/narin-stone-landing/`](../../demos/narin-stone-landing/) (телефон заменён заглушкой).
 
 ## EN
 **What it is and why.** APEXITE's own landing page selling decorative garden stone: prices, sizes, ordering via WhatsApp, AZ and RU. Plus price-list and reel generators.
@@ -18,4 +18,4 @@
 
 **Stack.** HTML, CSS, Cloudflare Workers, Python
 
-**Code and how to run.** Code will be added.
+**Code and how to run.** An early version of the landing: [`demos/narin-stone-landing/`](../../demos/narin-stone-landing/) (phone replaced with a placeholder). Live site: https://narin-stone.onlytewhid.workers.dev/

@@ -9,7 +9,7 @@
 
 **Стек.** HTML, CSS, JavaScript
 
-**Где код и как запустить.** Код будет добавлен.
+**Где код и как запустить.** Код не публикуется: сайт сделан для реального барбершопа. Похожий шаблон с вымышленным контентом: [Sample Barber Co.](../demo-barbershop/).
 
 ## EN
 **What it is and why.** Two demo versions of a US barbershop website: services, barbers and calendar booking.
@@ -18,4 +18,4 @@
 
 **Stack.** HTML, CSS, JavaScript
 
-**Code and how to run.** Code will be added.
+**Code and how to run.** Code is not published: the site was made for a real barbershop. A similar template with sample content: [Sample Barber Co.](../demo-barbershop/).

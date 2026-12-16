@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Штаб агентов APEXITE</title>
+<meta name="claude:search" content="Живой штаб ИИ-агентов APEXITE: директор в центре в виде вращающегося мозга-сферы, от бирж к нему и к отделам летят светящиеся капли с реальными событиями из журнала Радара. Карточки отделов, показатели за сегодня, журнал агентов и отклики, которые ждут решения владельца.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070b14;--panel:#0d1322;--panel2:#111a2d;--line:#1d2840;--ink:#e9eef8;--mute:#8d99b0;--acc:#ff5c8a}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(18px,3vw,40px) max(4vw,16px);max-width:1400px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0;font-weight:800}
+header p{margin:6px 0 0;color:var(--mute);max-width:62ch}
+.demo{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:4px 12px;white-space:nowrap}
+.wait{display:inline-flex;gap:8px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-weight:600}
+.wait b{color:var(--acc);font-size:20px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) minmax(0,1fr);gap:16px;align-items:center;margin-top:18px}
+.col{display:grid;gap:14px}
+.cv{position:relative}
+canvas{display:block;width:100%;height:auto}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:border-color .4s,box-shadow .4s}
+.card.hot{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 0 24px -6px var(--c)}
+.card h3{margin:0 0 8px;font-size:16px;display:flex;align-items:center;gap:8px}
+.card h3 i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c);flex:none}
+.card h3 small{margin-left:auto;color:var(--mute);font-weight:400;font-size:13px}
+.ag{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;padding:6px 0;border-top:1px solid var(--line);font-size:14px}
+.ag:first-of-type{border-top:0}
+.dot{width:8px;height:8px;border-radius:50%;background:#3a4560;margin-top:7px;grid-row:span 2}
+.dot.on{background:var(--c);box-shadow:0 0 8px var(--c);animation:p 1.2s ease-in-out infinite}
+.dot.wt{background:var(--acc)}
+.ag b{font-weight:600}
+.ag span{color:var(--mute);font-size:13px;overflow-wrap:anywhere}
+.low{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-top:18px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.box h2{font-size:17px;margin:0 0 12px}
+.kp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kp div{background:var(--panel2);border-radius:10px;padding:12px}
+.kp strong{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1.05;font-weight:800;transition:color .3s}
+.kp strong.up{color:var(--acc)}
+.kp span{color:var(--mute);font-size:13px}
+ol{list-style:none;margin:0;padding:0;max-height:330px;overflow-y:auto}
+ol li{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line);font-size:14px;animation:in .5s ease-out}
+ol li:first-child{border-top:0}
+ol time{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+ol i{width:8px;height:8px;border-radius:50%;background:var(--c);display:inline-block}
+ol p{margin:0}
+ol em{font-style:normal;color:var(--mute)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul li{background:var(--panel2);border-radius:10px;padding:12px;font-size:14px}
+ul li small{display:block;color:var(--mute);font-size:13px}
+.bt{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+button{font:600 14px Manrope,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+button.ok{background:var(--acc);border-color:var(--acc);color:#1a0610}
+button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.empty{color:var(--mute);font-size:14px}
+.fresh{font-size:13px;color:var(--mute)}
+.re{min-height:36px;padding:0 12px;font-size:13px}
+a.lnk{display:inline-flex;align-items:center;font:600 14px Manrope,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);color:var(--ink);text-decoration:none}
+ul li b a{color:var(--ink)}
+ol p a{color:var(--ink)}
+.card h3 small.idle{color:#6f7b93}
+.note{color:var(--mute);font-size:13px;margin-top:14px}
+@keyframes p{50%{opacity:.35}}
+ol li.nw{animation:nw 2.4s ease-out}
+@keyframes nw{from{background:color-mix(in srgb,var(--c) 26%,transparent)}}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+@media(max-width:1020px){.stage{grid-template-columns:1fr}.cv{order:-1}.col{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.low{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="band">
+  <header>
+    <div>
+      <h1>Штаб агентов APEXITE</h1>
+      <p>Директор раздаёт задачи 12 агентам в 6 отделах и показывает тебе только то, что прошло проверку.</p>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <span class="wait">Ждут тебя <b id="wn">0</b></span>
+      <span class="fresh" id="fresh">Загружаю журнал…</span>
+      <button class="re" id="re" type="button">Обновить</button>
+    </div>
+  </header>
+
+  <section class="stage">
+    <div class="col" id="L"></div>
+    <div class="cv"><canvas id="cv" aria-label="Схема: источники, директор в центре и шесть отделов"></canvas></div>
+    <div class="col" id="R"></div>
+  </section>
+
+  <section class="low">
+    <div class="box">
+      <h2>Показатели за сегодня</h2>
+      <div class="kp">
+        <div><strong id="m0">0</strong><span>проектов и лидов найдено</span></div>
+        <div><strong id="m1">0</strong><span>откликов и писем готово</span></div>
+        <div><strong id="m2">0</strong><span>отправлено после твоего «да»</span></div>
+        <div><strong id="m3">0</strong><span>клиентов ответили</span></div>
+      </div>
+    </div>
+    <div class="box">
+      <h2>Журнал агентов</h2>
+      <ol id="log"></ol>
+    </div>
+    <div class="box">
+      <h2>Ждут твоего решения</h2>
+      <ul id="ap"></ul>
+    </div>
+  </section>
+  <p class="note">Капли и журнал берут реальные события из таблицы «Штаб APEXITE — журнал Радара», страница перечитывает её каждые 2 минуты. Сейчас капли несёт Радар: он ищет заказы и пишет отклики. Команда Agency из 13 агентов запущена на твоём ПК, но свои события в таблицу пока не пишет, поэтому её отделы стоят с пометкой «ждёт задач».</p>
+</div>
+
+<script>
+{
+const SHEET='YOUR_SPREADSHEET_ID';
+const S=['Freelancehunt','Freelancer.com','Kwork','Telegram','Gmail'];
+const SRC={'Freelancehunt':0,'Freelancer.com':1,'kwork.ru':2,'Kwork':2,'t.me':3,'Telegram':3};
+const D=[
+ {n:'Поиск клиентов',c:'#3ea8ff',live:1,a:[['Тренд-разведчик','находит темы и форматы для рилсов и постов'],['Мониторинг конкурентов','разбирает конкурентов по переданным данным'],['Исследователь','готовит анализ, документы и отчёты']]},
+ {n:'Отклики и письма',c:'#ff5c8a',live:1,a:[['Копирайтер','пишет хуки, сценарии, подписи, отклики'],['Контролёр','проверяет качество и факты перед отчётом']]},
+ {n:'Рилсы и контент',c:'#ffb84d',a:[['Монтажёр','расписывает рилс по секундам'],['Дизайнер','обложки, карусели, шаблоны']]},
+ {n:'Сайты и демо',c:'#3ddc97',a:[['Разработчик','n8n, боты, скрипты, Apps Script'],['SEO и хэштеги','ключевые слова, хэштеги, описание профиля']]},
+ {n:'Публикации',c:'#b48cff',a:[['Публикатор','план публикаций, только после твоего «да»'],['Комьюнити-менеджер','черновики ответов на комментарии']]},
+ {n:'Аналитика',c:'#4fd1e8',a:[['Аналитик','выводы по реальным метрикам постов']]}
+];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>/^https:\/\//.test(u);
+const link=(u,t)=>okUrl(u)?`<a href="${esc(u)}">${esc(t||'Без названия')}</a>`:esc(t||'Без названия');
+const when=d=>{const t=new Date(d);return isNaN(t)?esc(d):t.toLocaleString('ru-RU',{timeZone:'Asia/Baku',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})};
+const bakuDay=d=>new Date(d).toLocaleDateString('ru-RU',{timeZone:'Asia/Baku'});
+const short=t=>{t=String(t||'Без названия');return t.length>70?t.slice(0,68)+'…':t};
+
+const card=(d,i)=>`<div class="card" id="d${i}" style="--c:${d.c}"><h3><i></i>${esc(d.n)}${d.live?`<small>${d.a.length} ${d.a.length==1?'агент':d.a.length<5?'агента':'агентов'}</small>`:'<small class="idle">ждёт задач</small>'}</h3>${d.a.map((a,j)=>`<div class="ag"><span class="dot" id="s${i}_${j}"></span><b>${esc(a[0])}</b><span id="t${i}_${j}">${esc(a[1])}</span></div>`).join('')}</div>`;
+$('L').innerHTML=D.slice(0,3).map((d,i)=>card(d,i)).join('');
+$('R').innerHTML=D.slice(3).map((d,i)=>card(d,i+3)).join('');
+
+// строка журнала → шаги агентов
+function steps(r){
+  const si=SRC[r.p]??-1,tt=short(r.title),out=[];
+  if(r.st==='Пропущен'){out.push({si,di:0,aj:-1,who:'Радар',text:'нашёл и отсеял (подходит на '+(r.fit||0)+'%): '+tt});return out}
+  if(r.st==='Посмотреть самому'){out.push({si,di:0,aj:-1,who:'Радар',text:'нашёл, оставил тебе посмотреть: '+tt});return out}
+  out.push({si,di:0,aj:-1,who:'Радар',text:'нашёл заказ на '+(r.p||'бирже')+': '+tt});
+  if(r.st==='ИИ не ответил'){out.push({si:-1,di:1,aj:-1,who:'ИИ Радара',text:'не смог написать отклик: '+tt});return out}
+  out.push({si:-1,di:1,aj:-1,who:'ИИ Радара',text:'написал отклик'+(r.price&&!/^0|N\/A/.test(r.price)?' ('+r.price.replace(/ \(минимум.*\)/,'')+')':'')+': '+tt});
+  if(r.dir==='да')out.push({si:-1,di:1,aj:-1,who:'Директор Радара',text:'проверил отклик'+(r.st==='Ждёт тебя'?', ждёт тебя':'')+': '+tt,wait:r.st==='Ждёт тебя'});
+  else if(r.st==='Ждёт тебя')out.push({si:-1,di:1,aj:-1,who:'Директор Радара',text:'не успел проверить, ждёт тебя: '+tt,wait:true});
+  return out;
+}
+
+const timers={};
+// подсветка отдела и агента, когда капля долетела
+function hit(st){
+  const d=D[st.di],c=$('d'+st.di);c.classList.add('hot');clearTimeout(timers['c'+st.di]);timers['c'+st.di]=setTimeout(()=>c.classList.remove('hot'),1400);
+  const s=$('s'+st.di+'_'+st.aj),t=$('t'+st.di+'_'+st.aj);
+  if(!s||!t){hitLog(st);return}
+  t.textContent=st.text;s.className='dot '+(st.wait?'wt':'on');
+  clearTimeout(timers['a'+st.di+st.aj]);
+  timers['a'+st.di+st.aj]=setTimeout(()=>{s.className='dot';t.textContent=d.a[st.aj][1]},st.wait?9000:7000);
+  hitLog(st);
+}
+function hitLog(st){
+  if(st.li){const el=document.querySelector('#log li[data-k="'+st.li+'"]');if(el){el.classList.remove('nw');void el.offsetWidth;el.classList.add('nw')}}
+}
+// холст
+const cv=$('cv'),ctx=cv.getContext('2d');
+let W=0,H=0,dpr=1,cx=0,cy=0,r=0,nodes=[],srcs=[],packs=[],rot=0;
+const P=Array.from({length:460},()=>{const u=Math.random()*2-1,th=Math.random()*Math.PI*2,k=Math.pow(Math.random(),.35);return{x:Math.sqrt(1-u*u)*Math.cos(th)*k,y:u*k,z:Math.sqrt(1-u*u)*Math.sin(th)*k,s:Math.random()*1.2+.4}});
+const ANG=[-150,180,150,-30,0,30].map(a=>a*Math.PI/180);
+const sats=D.map(()=>Array.from({length:6},(_,k)=>({a:k/6*Math.PI*2+Math.random(),d:16+Math.random()*12})));
+function layout(){
+  W=cv.clientWidth;const narrow=W<640;H=Math.round(Math.min(600,Math.max(360,W*(narrow?.95:.9))));
+  dpr=window.devicePixelRatio||1;cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+'px';ctx.setTransform(dpr,0,0,dpr,0,0);
+  const top=narrow?96:62;cx=W/2;cy=top+(H-top)*.47;r=Math.min(W*.15,(H-top)*.2);
+  const rx=Math.min(W*.36,r*3.1),ry=(H-top)*.36;
+  nodes=ANG.map(a=>({x:cx+rx*Math.cos(a),y:cy+ry*Math.sin(a)}));
+  const rows=narrow?[S.slice(0,3),S.slice(3)]:[S];srcs=[];
+  rows.forEach((row,ri)=>row.forEach((n,k)=>{const w=(W-20)/row.length;srcs.push({n,x:10+w*k+w/2,y:16+ri*40,w:w-10})}));
+  draw();
+}
+const q=(a,c,b,t)=>({x:(1-t)**2*a.x+2*(1-t)*t*c.x+t*t*b.x,y:(1-t)**2*a.y+2*(1-t)*t*c.y+t*t*b.y});
+function pathSC(i){const s=srcs[i],a={x:s.x,y:s.y+14},b={x:cx,y:cy-r};return[a,{x:a.x,y:(a.y+b.y)/2+20},b]}
+function pathCN(i){const n=nodes[i],dx=n.x-cx,dy=n.y-cy,l=Math.hypot(dx,dy),a={x:cx+dx/l*r,y:cy+dy/l*r};return[a,{x:(a.x+n.x)/2,y:a.y+(n.y-a.y)*.15},n]}
+function curve(p,col,al,lw){ctx.strokeStyle=col;ctx.globalAlpha=al;ctx.lineWidth=lw;ctx.beginPath();ctx.moveTo(p[0].x,p[0].y);ctx.quadraticCurveTo(p[1].x,p[1].y,p[2].x,p[2].y);ctx.stroke();ctx.globalAlpha=1}
+const flash=D.map(()=>0);
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  ctx.font='600 13px Manrope,system-ui,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+  srcs.forEach((s,i)=>{curve(pathSC(i),'#7f93c4',.22,1);
+    const w=Math.min(s.w,150);ctx.fillStyle='#111a2d';ctx.strokeStyle='#26324d';ctx.lineWidth=1;ctx.beginPath();ctx.roundRect?ctx.roundRect(s.x-w/2,s.y-14,w,28,8):ctx.rect(s.x-w/2,s.y-14,w,28);ctx.fill();ctx.stroke();
+    ctx.fillStyle='#c9d3e6';ctx.fillText(s.n,s.x,s.y,w-12)});
+  D.forEach((d,i)=>curve(pathCN(i),d.c,.35,1.4));
+  // сфера
+  const g=ctx.createRadialGradient(cx,cy,0,cx,cy,r*1.9);g.addColorStop(0,'rgba(150,180,255,.22)');g.addColorStop(1,'rgba(150,180,255,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,r*1.9,0,7);ctx.fill();
+  const cs=Math.cos(rot),sn=Math.sin(rot);
+  for(const p of P){const x=p.x*cs-p.z*sn,z=p.x*sn+p.z*cs,al=.25+.75*(z+1)/2;ctx.globalAlpha=al;ctx.fillStyle='#dfe8ff';ctx.fillRect(cx+x*r,cy+p.y*r,p.s,p.s)}
+  ctx.globalAlpha=1;ctx.fillStyle='#e9eef8';ctx.font='800 15px Manrope,system-ui,sans-serif';ctx.fillText('Директор',cx,cy+r+22);
+  ctx.font='400 12px Manrope,system-ui,sans-serif';ctx.fillStyle='#8d99b0';ctx.fillText('центр управления',cx,cy+r+40);
+  // узлы
+  D.forEach((d,i)=>{const n=nodes[i],f=flash[i];
+    sats[i].forEach(s=>{const a=s.a+rot*2,x=n.x+Math.cos(a)*s.d,y=n.y+Math.sin(a)*s.d;ctx.strokeStyle=d.c;ctx.globalAlpha=.3;ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(n.x,n.y);ctx.lineTo(x,y);ctx.stroke();ctx.globalAlpha=.9;ctx.fillStyle=d.c;ctx.beginPath();ctx.arc(x,y,1.8,0,7);ctx.fill()});
+    ctx.globalAlpha=1;ctx.fillStyle=d.c;ctx.shadowColor=d.c;ctx.shadowBlur=12+f*24;ctx.beginPath();ctx.arc(n.x,n.y,8+f*5,0,7);ctx.fill();ctx.shadowBlur=0;
+    ctx.fillStyle='#0d1322';ctx.beginPath();ctx.arc(n.x,n.y,3.5,0,7);ctx.fill();
+    ctx.font='600 12px Manrope,system-ui,sans-serif';ctx.fillStyle='#c9d3e6';const below=Math.abs(n.y-cy)<10;
+    ctx.fillText(d.n,n.x,below?n.y+34:(n.y<cy?n.y-34:n.y+34),110)});
+  // пакеты
+  for(const k of packs){const p=q(k.p[0],k.p[1],k.p[2],k.t);ctx.fillStyle=k.c;ctx.shadowColor=k.c;ctx.shadowBlur=14;ctx.beginPath();ctx.arc(p.x,p.y,3.6,0,7);ctx.fill();ctx.shadowBlur=0;
+    for(let j=1;j<6;j++){const pp=q(k.p[0],k.p[1],k.p[2],Math.max(0,k.t-j*.025));ctx.globalAlpha=.5-j*.09;ctx.beginPath();ctx.arc(pp.x,pp.y,3-j*.4,0,7);ctx.fill()}ctx.globalAlpha=1}
+}
+function send(si,di,ev,back){
+  if(RM){if(ev)hit(ev);flash[di]=1;draw();flash[di]=0;return}
+  if(!W)return;
+  const toNode=()=>{const p=pathCN(di);packs.push({p:back?[p[2],p[1],p[0]]:p,t:0,c:D[di].c,done:()=>{if(!back){flash[di]=1;if(ev)hit(ev)}}})};
+  if(si>=0)packs.push({p:pathSC(si),t:0,c:'#dfe8ff',done:toNode});else toNode();
+}
+let last=performance.now();
+function tick(t){const dt=Math.min(50,t-last);last=t;rot+=dt*.00025;
+  for(let i=packs.length-1;i>=0;i--){const k=packs[i];k.t+=dt/1100;if(k.t>=1){packs.splice(i,1);k.done()}}
+  flash.forEach((f,i)=>flash[i]=Math.max(0,f-dt/700));draw();requestAnimationFrame(tick)}
+const ro=new ResizeObserver(layout);ro.observe(cv);layout();
+if(!RM)requestAnimationFrame(tick);
+
+
+// данные из таблицы
+let recs=[],drafts=[],seen=null,loop=[],li=0,queue=[];
+function findValues(o,d=0){if(!o||d>5)return null;if(Array.isArray(o.values))return o.values;if(typeof o==='string'){try{return findValues(JSON.parse(o),d+1)}catch{return null}}if(Array.isArray(o.content)){for(const c of o.content){const v=findValues(c.text??c,d+1);if(v)return v}}for(const k of ['content','payload','structuredContent','result']){if(o[k]){const v=findValues(o[k],d+1);if(v)return v}}return null}
+function render(values,storedAt){
+  const [head,...rows]=values||[];
+  if(!head){$('fresh').textContent='Таблица пустая.';return}
+  const ix=n=>head.indexOf(n),g=(r,n)=>ix(n)<0?'':(r[ix(n)]??'');
+  recs=rows.filter(r=>g(r,'ID заказа')).map(r=>({t:g(r,'Время (UTC)'),p:g(r,'Биржа'),id:g(r,'ID заказа'),title:g(r,'Заголовок'),url:g(r,'Ссылка'),b:g(r,'Бюджет'),cur:g(r,'Валюта'),fit:g(r,'Fit'),price:g(r,'Моя цена'),dir:g(r,'Директор проверил'),st:g(r,'Статус'),draft:g(r,'Черновик отклика')})).sort((a,b)=>String(a.t).localeCompare(String(b.t)));
+  const today=bakuDay(Date.now()),isT=r=>bakuDay(r.t)===today;
+  const wrote=r=>!['Пропущен','Посмотреть самому','ИИ не ответил'].includes(r.st);
+  const tr=recs.filter(isT);
+  const M=[tr.length,tr.filter(wrote).length,tr.filter(r=>r.st==='Отправлен').length];
+  M.forEach((v,i)=>{const el=$('m'+i);if(el.textContent!==String(v)&&el.textContent!=='0'){el.classList.add('up');setTimeout(()=>el.classList.remove('up'),900)}el.textContent=v});
+  $('m3').textContent='—';
+  // журнал агентов: последние события, новые сверху
+  const L=[];recs.slice(-40).forEach(r=>steps(r).forEach((s,k)=>L.push({r,s,k:r.p+'|'+r.id+'|'+k})));
+  $('log').innerHTML=L.reverse().slice(0,40).map(({r,s,k})=>{const d=D[s.di];return `<li data-k="${esc(k)}" style="--c:${d.c}"><time>${when(r.t)}</time><i></i><p><b>${esc(s.who||d.a[s.aj][0])}</b> <em>· ${esc(d.n)}</em> — ${esc(s.text.split(': ')[0])}: ${link(r.url,short(r.title))}</p></li>`}).join('')||'<li class="empty">Записей пока нет.</li>';
+  // ждут решения: последние 72 часа
+  const fresh72=r=>{const t=Date.parse(r.t);return !isNaN(t)&&Date.now()-t<72*3600e3};
+  const W8=recs.filter(r=>r.st==='Ждёт тебя'&&fresh72(r)).reverse();
+  $('wn').textContent=W8.length;drafts=W8.slice(0,30).map(r=>r.draft);
+  $('ap').innerHTML=W8.length?W8.slice(0,30).map((r,k)=>`<li><b>${link(r.url,r.title)}</b><small>${esc(r.p)} · подходит на ${esc(r.fit||'–')}% · ${r.price?'моя цена '+esc(r.price.replace(/ \(минимум.*\)/,'')):'цена не указана'} · ${r.dir==='да'?'директор Радара проверил':'директор Радара не проверил'} · ${when(r.t)}</small><div class="bt">${r.draft?`<button class="ok" data-k="${k}">Скопировать отклик</button>`:''}${okUrl(r.url)?`<a class="lnk" href="${esc(r.url)}">Открыть заказ</a>`:''}</div></li>`).join(''):'<li class="empty">Сейчас ничего не ждёт. Агенты работают.</li>';
+  // капли: последние реальные события по кругу, новые строки летят первыми
+  loop=[];recs.slice(-15).forEach(r=>steps(r).forEach((s,k)=>loop.push(Object.assign({li:r.p+'|'+r.id+'|'+k},s))));
+  if(seen){recs.filter(r=>!seen.has(r.p+'|'+r.id)).forEach(r=>steps(r).forEach((s,k)=>queue.push(Object.assign({li:r.p+'|'+r.id+'|'+k},s))))}
+  seen=new Set(recs.map(r=>r.p+'|'+r.id));
+  const at=storedAt?new Date(storedAt):new Date();
+  $('fresh').textContent='Журнал Радара прочитан в '+at.toLocaleTimeString('ru-RU',{timeZone:'Asia/Baku',hour:'2-digit',minute:'2-digit'})+' по Баку';
+}
+function pulse(){const st=queue.length?queue.shift():(loop.length?loop[li++%loop.length]:null);if(st)send(st.si,st.di,st)}
+setInterval(pulse,RM?6000:2600);
+$('ap').addEventListener('click',async e=>{const b=e.target.closest('button[data-k]');if(!b)return;try{await navigator.clipboard.writeText(drafts[+b.dataset.k]||'');b.textContent='Скопировано'}catch{b.textContent='Не вышло, открой таблицу'}});
+let mcp=null,unw=null;
+const INP={spreadsheetId:SHEET,range:'Журнал!A1:M2000'};
+const MSG={needs_reauth:'Google Sheets нужно переподключить: Настройки Claude, Коннекторы.',server_not_connected:'Google Sheets не подключён к этому аккаунту: Настройки Claude, Коннекторы.',approval_required:'Нужно твоё разрешение читать таблицу. Нажми «Обновить».',not_in_manifest:'Чтение таблицы для этой страницы выключено.',blocked_by_policy:'Чтение таблицы сейчас недоступно.'};
+const fail=e=>{$('fresh').textContent=MSG[e&&e.code]||'Не смог прочитать журнал. Нажми «Обновить» чуть позже.'};
+const vals=r=>findValues(r&&r.payload)||findValues(r);
+function watch(){if(unw)return;unw=mcp.watchTool('Google Sheets','get_values',INP,ev=>{if(ev.type==='data')render(vals(ev.result),ev.result&&ev.result.cache&&ev.result.cache.storedAt);else fail(ev.error)},{refetchInterval:120000})}
+async function load(){if(!mcp)return;$('fresh').textContent='Читаю журнал…';try{const r=await mcp.callTool('Google Sheets','get_values',INP);render(vals(r),null);watch()}catch(e){fail(e)}}
+$('re').addEventListener('click',load);
+(async()=>{
+  try{mcp=await claude.use('mcp')}catch(e){mcp=null}
+  if(!mcp){$('fresh').textContent='Журнал недоступен в этом просмотре. Открой страницу в Claude под своим аккаунтом.';return}
+  load();
+})();
+}
+</script>
+</body>
+</html>

@@ -9,7 +9,7 @@
 
 **Стек.** HTML, CSS, JavaScript
 
-**Где код и как запустить.** Код будет добавлен.
+**Где код и как запустить.** Демо: [`demos/restaurant-crm/`](../../demos/restaurant-crm/). Открыть `index.html` в браузере, данные вымышленные.
 
 ## EN
 **What it is and why.** A restaurant CRM demo for a video showcase: requests, menu, mailings, owner dashboard.
@@ -18,4 +18,4 @@
 
 **Stack.** HTML, CSS, JavaScript
 
-**Code and how to run.** Code will be added.
+**Code and how to run.** Demo: [`demos/restaurant-crm/`](../../demos/restaurant-crm/). Open `index.html` in a browser; the data is sample data.
