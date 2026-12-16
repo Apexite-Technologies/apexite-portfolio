@@ -43,7 +43,6 @@ This is the APEXITE agency portfolio: live websites, AI agents, prototypes and d
 | [APEXITE Invoice Parser](cases/invoice-parser/) | Работает / Working | n8n, Gemini API, Google Sheets |
 | [Stock Monitor](cases/stock-monitor/) | Прототип / Prototype | — |
 | [HoReCa Intelligence](cases/horeca-intelligence/) | Прототип / Prototype | — |
-| [Payment Monitor](cases/payment-monitor/) | Концепт MVP / Concept MVP | n8n, Google Sheets, Gemini API |
 | [MJGen AI — лендинги и офферы для барбершопов / landing and outreach generator](cases/mjgen-ai/) | Работает / Working tool | HTML, Tailwind, JavaScript, Gemini |
 | [TeePublic POD — генератор дизайнов / design generator](cases/teepublic-pod/) | Внутренний инструмент / Internal tool | n8n, OpenAI (GPT-4o, Image) |
 | [FinPilot AI — личный учёт финансов / personal finance tracker](cases/finpilot-ai/) | Личный прототип / Personal prototype | HTML, JavaScript, Gemini API, Google Apps Script |
